@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-11-28",
-    "next_scheduled_scan": "2026-11-29",
+    "last_full_scan": "2026-11-29",
+    "next_scheduled_scan": "2026-11-30",
     "scan_type": "DAILY_AUTOMATED"
   },
   "known_trial_ids": [
@@ -174,23 +174,23 @@
     "NCT06465199": "Recruiting (verified 2026-11-10; US) — DFMO + AMXT 1501, age ≤26, includes DIPG"
   },
   "last_run_summary": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "type": "DAILY_REALTIME",
     "changes_detected": false,
     "new_trials_added": 0,
-    "new_developments_added": 1,
+    "new_developments_added": 0,
     "fetched": {
       "clinical_trials": 37,
       "pubmed_papers": 0,
-      "preprints": 1,
+      "preprints": 0,
       "rss_articles": 0
     },
     "key_findings": [
-      "אין ניסויים קליניים חדשים פתוחים או גדולים לילדים בגיל ~29 חודשים עם DMG H3K27M או EGFR ex20.",
-      "אין עדכונים סדירים בחדשות רפואיות או נתונים תעודתיים עבור Zegfrovy או ONC201 בטווח של 14 ימים.",
-      "מחקר קדם-קליני אחד עלה (EZHIP-DNMT) שעלול להיות רלוונטי למנגנוני עמידות אפיגנטית בעתיד, אך זה היברידי קדם-קליני בלבד."
+      "No new trials identified with pediatric eligibility (≤29 months) or specific EGFR exon 20 insertion focus",
+      "No new publications, preprints, or regulatory developments in past 30 days",
+      "All live trials reviewed are either adult-only (min_age ≥18 years), non-brain-tumor focused (ONC201 in endometrial/ovarian/colorectal indications), or non-recruiting phase"
     ],
-    "scan_notes": "סריקה של ClinicalTrials.gov (15 משימות פעילות), PubMed (אפס), medRxiv/bioRxiv (מחקר אחד בחדשות: EZHIP-DNMT), חדשות רפואיות (ללא). אין ניסויים חדשים העומדים בתנאי להיכללות גיל, מיקום חיישן או מוטציות ל-Hili. מחקר קדם-קליני אחד בעל משמעות פוטנציאלית למנגנוני H3K27M בעתיד.",
+    "scan_notes": "Scanned: 15 live ClinicalTrials.gov entries (all non-eligible: NCT05259605 adult observational; NCT07455045 China adult HGG; NCT06000787 unspecified interventions; NCT01106794 molecular analysis only; NCT05542407-NCT04055649 ONC201 in non-CNS adult cancers; NCT06594211 CAR-NK adult; NCT07897968 GD2-CAR pediatric but not DMG/thalamic; NCT04433221 sarcoma; NCT06684639 neuroblastoma GD2-CAR; NCT02992210 GD2 solid tumors; NCT03356808 lung cancer; NCT04429438 lymphoma CAR-T; NCT03721068 GD2-CAR neuroblastoma adult ≥18mo). PubMed last 30 days: 0 results. MedRxiv/bioRxiv last 14 days: 0 results. Medical RSS: 0 results.",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
