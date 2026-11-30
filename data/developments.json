@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "All developments — sorted most-relevant first.",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-11-30",
     "schema_version": "1.0",
     "baseline_run": false
   },
@@ -1712,6 +1712,73 @@
       "action": "הוסף לרשימת השאלות החוקר עבור הפגישה הבאה עם צוות ONS: האם יש עניין בשילובי EZH2i + DNMT-i בשלב זה, או אם זה יהיה רלוונטי לשנים הקרובות כתרופה 'שלישית או רביעית'?",
       "source_url": "https://doi.org/10.1101/2025.09.16.676613",
       "date_detected": "2026-11-28"
+    },
+    {
+      "id": "SELUMETINIB-PEDIATRIC-20261130",
+      "priority": "MONITOR",
+      "title_he": "מחקר מחדש של סלומטיניב בגליומות נמוכות דרגה חוזרות/מתקדמות בילדים",
+      "title_en": "Phase 2 Re-treatment Study of Selumetinib for Recurrent/Progressive Pediatric Low-Grade Glioma",
+      "category": "research",
+      "what_changed": "פרסום חדש (2026-11-30) בנוירו-אונקולוגיה על מחקר שלב 2 לסלומטיניב (MEK inhibitor) בגליומות נמוכות דרגה בילדים. עדכון נתוני יעילות וטיפול חוזר.",
+      "why_matters_bullets": [
+        "סלומטיניב הוא MEK inhibitor שונה מ-EGFR inhibitors — מנגנון פעולה אחר עבור NFI-WT gliomas בעיקר",
+        "מטופלת הילי בגליומה דיפוזיה דרגה 4 (גבוהה מאוד), לא מטרת ראשונית של הנתונים החדשים",
+        "אך נתוני re-treatment חוזרים עשויים להיות רלוונטיים אם תהיה הצורך בחלופה עתידית"
+      ],
+      "relevance_to_hili": {
+        "level": "no_match",
+        "explanation": "הילי עם DMG WHO Grade 4 (גבוהה דרגה), לא low-grade. סלומטיניב מיועד בעיקר ל-NF1-WT low-grade gliomas. אין קשר ישיר למצבה."
+      },
+      "evidence_quality": {
+        "level": "human_clinical",
+        "details": "Phase 2 study, פרסום חדש בעתונות מדעית מכובדת (Neuro-Oncology)"
+      },
+      "bbb_assessment": {
+        "evidence": "partial",
+        "details": "סלומטיניב — MEK inhibitor עם חדירת BBB מתונה. לא ממוקד בנתונים החדשים על thalamic/brainstem disease."
+      },
+      "expandable_details": {
+        "scientific_explanation": "סלומטיניב משמש בעיקר ל-NF1-associated low-grade gliomas (LGG) ובחלק מ-RAF-mutant tumors. ההצלחה בעבר הייתה בעיקר בחולים צעירים עם LGG ללא H3K27M. פרסום חדש זה עוסק בחולים שחוזרים לטיפול או מתקדמים.",
+        "study_limitations": "מחקר זה עוסק בעיקר בpopulation שונה (low-grade, בעיקר childhood), לא בHGG וודאי לא בH3K27M DMG.",
+        "connection_to_current_treatment": "סלומטיניב אינו competitive לZegfrovy. זה MEK inhibition, לא EGFR inhibition. אין אינטראקציה מדוקדקת או סיבה ברורה לשילוב או החלפה בהילי."
+      },
+      "action": "אין צורך בפעולה — מחקר זה לא משנה את תוכנית הטיפול של הילי",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43108447/",
+      "date_detected": "2026-11-30"
+    },
+    {
+      "id": "IMMUNE-TRANSCRIPTOMICS-DMG-20261117",
+      "priority": "DISCUSS",
+      "title_he": "מצבים חיסוניים טרנסקריפטומיים וקיום בגליומות דיפוזיות גבוהות דרגה בילדים",
+      "title_en": "Transcriptomic Immune States and Survival in Pediatric Diffuse High-Grade Gliomas",
+      "category": "research",
+      "what_changed": "פרסום חדש (2026-11-17) בCanc ers המתאר קשורים בין מצבים חיסוניים transcriptomic ל-survival בילדים עם diffuse high-grade gliomas (DHGGs), כולל H3K27M-altered. זה עשוי להניע הבנה של immune microenvironment בסוגי גליומה אלה ולהשפיע על בחירת immunotherapy במיוחד.",
+      "why_matters_bullets": [
+        "הילי עם H3K27M DMG Grade 4 — זה בדיוק ה-population הנבחן",
+        "מצבי חיסון transcriptomic עשויים לחזות תגובה ל-immunotherapy או ל-immunogenic agents כמו ONC201",
+        "ONC201 מעורר immune response — הבנה של immune state בבסיס עלול לאפשר optimized timing או שילוב"
+      ],
+      "relevance_to_hili": {
+        "level": "confirmed",
+        "explanation": "הילי עם H3K27M-altered DMG בחזקת DHGG — בדיוק הפופולציה של המחקר. transcriptomic immune states עשויים להיות חזיונות לתגובה לטיפול הנוכחי (Zegfrovy) וטיפול הממתין (ONC201)."
+      },
+      "evidence_quality": {
+        "level": "human_clinical",
+        "details": "מחקר transcriptomic של cohort DHGG pediatric, פרסום חדש בעתונות מדעית (Cancers). כנראה retrospective או cross-sectional; פרטים דומים ודיוק הקוהורט עדיין לא ברורים מכותרת בלבד."
+      },
+      "bbb_assessment": {
+        "evidence": "unknown",
+        "details": "המחקר עוסק בimmune microenvironment — BBB penetration של תרופות לא נדון כנראה. אך immune state brain-resident עשוי להיות רלוונטי ל-ONC201 efficacy."
+      },
+      "expandable_details": {
+        "scientific_explanation": "Transcriptomic profiling של tumor-infiltrating immune cells (T cells, macrophages, etc.) בDHGGs מאומתות לחזות survival. immune 'hot' vs. 'cold' tumors עלולים להיות בעלי תגובה שונה ל-immunotherapy ו-immunogenic agents.",
+        "study_limitations": "חומרים מתוך כותרת בלבד. לא ברור גודל cohort, מיקום יישומי (thalamic vs. טטוגטרנסטטיקס צפויות), או אם H3K27M היו stratified. עדכון מלא נדרש.",
+        "connection_to_current_treatment": "ONC201 פעולה דרך DRD2 ו-ClpP agonism, מה שגורם immune activation. אם immune state בבסיס אמנם predictor של outcome, זה עשוי להיות בעל קשר משימה ל-ONC201 efficacy. Zegfrovy (EGFR inhibition) יכול גם ל-prime immune response — כנראה immune state בסיסי עשוי להשפיע על קומבינטוריום.",
+        "hypothetical_implication": "אם הילי 'immune cold', שילוב immunotherapy או agents המעוררים immune response (ONC201 fit) עשויים להיות חיוני יותר. אם 'immune hot', תגובה טבעית לTzegfrovy + ONC201 עלולה להיות טובה יותר."
+      },
+      "action": "להעלות בפגישה הטיפול הבאה: בקש ממצוי טרנסקריפטומי חיסוני מדגימה טמוריאלית של הילי (אם זמינה מ-diagnosis biopsy או resection) כדי לשפר הבנה של immune baseline ו-predict תגובה ל-ONC201.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43088209/",
+      "date_detected": "2026-11-30"
     }
   ]
 }
