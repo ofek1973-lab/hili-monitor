@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-11-30",
-    "next_scheduled_scan": "2026-12-01",
+    "last_full_scan": "2026-12-01",
+    "next_scheduled_scan": "2026-12-02",
     "scan_type": "DAILY_AUTOMATED"
   },
   "known_trial_ids": [
@@ -132,7 +132,9 @@
     "MENIN-INHIBITOR-NOVEL-20261125",
     "EZHIP-DNMT-20261128",
     "SELUMETINIB-PEDIATRIC-20261130",
-    "IMMUNE-TRANSCRIPTOMICS-DMG-20261117"
+    "IMMUNE-TRANSCRIPTOMICS-DMG-20261117",
+    "DMG-H3K27-LANDSCAPE-20261201",
+    "PEDIATRIC-IMMUNE-SPATIAL-20261113"
   ],
   "trial_statuses": {
     "NCT05009992": "Recruiting",
@@ -176,23 +178,23 @@
     "NCT06465199": "Recruiting (verified 2026-11-10; US) — DFMO + AMXT 1501, age ≤26, includes DIPG"
   },
   "last_run_summary": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "type": "DAILY_REALTIME",
-    "changes_detected": true,
+    "changes_detected": false,
     "new_trials_added": 0,
     "new_developments_added": 2,
     "fetched": {
       "clinical_trials": 37,
-      "pubmed_papers": 4,
-      "preprints": 0,
+      "pubmed_papers": 2,
+      "preprints": 1,
       "rss_articles": 0
     },
     "key_findings": [
-      "אין trials חדשות eligible בגיל 29 חודשים או עם EGFR exon 20 insertion לפי ClinicalTrials.gov scan חדש",
-      "מחקר transcriptomic על immune states בDHGG pediatric (כולל H3K27M) פורסם לאחרונה — עלול להיות רלוונטי למנבא תגובה ל-ONC201 שמצפה לשמיפור",
-      "אין שינויים רגולטוריים או חדשות על Zegfrovy או ONC201 בחלון 30 יום זה"
+      "אין ניסויים קליניים חדשים שנפתחו או רלוונטיים לגיל הילי וקריטריונים ביולוגיים (H3K27M, EGFR exon 20 insertion) מאז הסקר הקודם.",
+      "שתי עבודות מחקר חדשות פורסמו (ספרות ופרה-הדפסה) העוסקות בהבחנות מולקולריות ו-immune landscape בגידולים פדיאטריים DMG/מוח — סביר שרלוונטי אך עדיין לא סופי.",
+      "אין שינויים ברגולציה, בגישה ל-ONC201 (כבר FDA-approved), או בנתוני בטיחות חדשים של Zegfrovy."
     ],
-    "scan_notes": "סרק ClinicalTrials.gov (15 trials active), PubMed (4 papers ב-30 ימים אחרונים), medRxiv/bioRxiv (0 preprints ב-14 ימים). הפקתי 2 items חדשות: (1) Selumetinib Phase 2 retreatment — not relevant to HGG/H3K27M. (2) Transcriptomic immune states in pediatric DHGG — potentially relevant to Hili's immune microenvironment and ONC201 response prediction. No new trials are eligible for 29-month-old with EGFR exon 20 insertion.",
+    "scan_notes": "סרוק ClinicalTrials.gov (15 ניסויים פעילים), PubMed (2 פריטים בחודש האחרון), bioRxiv/medRxiv (1 preprint ב-14 הימים האחרונים). לא נמצאו ניסויים חדשים שהם גיל-אליגיבל וביולוגיה-תואם לילי. שני מקורות אדמדומים רלוונטיים למולקולריות ו-immune biology אך דורשים קריאה עמוקה.",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
@@ -357,7 +359,9 @@
     "43108447",
     "43064798",
     "43088209",
-    "43059336"
+    "43059336",
+    "43047409",
+    "43090061"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",
@@ -370,7 +374,8 @@
     "medrxiv:10.64898/2026.11.09.26367351",
     "medrxiv:10.64898/2026.11.12.26367794",
     "biorxiv:10.64898/2026.06.15.732361",
-    "biorxiv:10.1101/2025.09.16.676613"
+    "biorxiv:10.1101/2025.09.16.676613",
+    "biorxiv:10.64898/2026.11.13.766471"
   ],
   "known_rss_ids": []
 }

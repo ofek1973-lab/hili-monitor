@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "All developments — sorted most-relevant first.",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "schema_version": "1.0",
     "baseline_run": false
   },
@@ -1779,6 +1779,72 @@
       "action": "להעלות בפגישה הטיפול הבאה: בקש ממצוי טרנסקריפטומי חיסוני מדגימה טמוריאלית של הילי (אם זמינה מ-diagnosis biopsy או resection) כדי לשפר הבנה של immune baseline ו-predict תגובה ל-ONC201.",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43088209/",
       "date_detected": "2026-11-30"
+    },
+    {
+      "id": "DMG-H3K27-LANDSCAPE-20261201",
+      "priority": "DISCUSS",
+      "title_he": "השוואת מאפיינים קליניים ומולקולריים בגידולי קו אמצע מפוזרים H3K27-altered",
+      "title_en": "Clinical and molecular divergences in diffuse midline glioma, H3K27-altered",
+      "category": "research",
+      "what_changed": "פרסום חדש (דצמבר 2026) בהשוואה בין תת-קבוצות מולקולריות של DMG H3K27-altered. עשוי לספק הבחנות חדשות בין גנוטיפים תלומיים לעומת בראינסטם ותחזוקות גנטיות שונות שעשויות להשפיע על בחירת טיפול.",
+      "why_matters_bullets": [
+        "הילי נושאת H3K27M + EGFR exon 20 insertion + TP53 triple-mutant — פנוטיפ נדיר; מאמר זה עשוי להבחין בין קבוצות סיכון או תגובה לתרופות",
+        "משוער שייתן מידע על רלוונטיות ה-EGFR exon 20 insertion לתהליך המחלה בתלמוס/בראינסטם",
+        "עשוי להאיר השפעות TP53 ×3 על פרוגנוזה או תגובה לטיפול מחוייב"
+      ],
+      "relevance_to_hili": {
+        "level": "possible",
+        "explanation": "הילי היא DMG H3K27M בתלמוס ימני + בראינסטם עם EGFR exon 20 insertion ו-TP53 triple-mutant — פנוטיפ מורכב מאוד. מחקר זה עשוי להבדיל בין תת-קבוצות מולקולריות שקשורות לאתולוגיה, התקדמות או תגובת תרופות."
+      },
+      "evidence_quality": {
+        "level": "human_clinical",
+        "details": "פרסום בחוקה (Neuro-oncology Practice, דצמבר 2026) — סקירה השוואתית. עדיין לא ברור גודל הקוהורטה או מדרגת הראיות."
+      },
+      "bbb_assessment": {
+        "evidence": "unknown",
+        "details": "המאמר עוסק בהבחנות מולקולריות ופנוטיפיות, לא בחדירת BBB או PK של תרופות."
+      },
+      "expandable_details": {
+        "scientific_explanation": "DMG H3K27-altered מורכב מתת-קבוצות מתבדלות: סוג H3K27M-mutant (כלול הילי) ו-EZHIP-mutant. טמפרטורה מקום גם משתנה (תלמוס, פונס, בראינסטם). מאמר זה סביר שיחקור משתנים קליניים כמו גיל, אתר, זמן הישרדות, וגנוטיפ מזינה כמו EGFR, TP53, PTEN.",
+        "study_limitations": "לא ידוע גודל קוהורטה. סקירה השוואתית עשויה להיות ממוגבלת לנתוני ספרות או מקרה יחיד / קטן.",
+        "connection_to_current_treatment": "הקשר ל-Zegfrovy (EGFR ex20i) ו-ONC201 (DRD2/ClpP) תלוי בהפעלת EGFR וב-DRD2/ClpP בתת-קבוצות DMG. עשוי להאיר מדוע הילי בחרה ב-EGFR inhibitor לעומת שילובים אחרים."
+      },
+      "action": "להזמין או לקרוא את PMID 43047409 לפני הפגישה הטיפולית הבאה; בקש מצוות הרופא להנחות — האם ממצאים אלה משנים את הבנת סיכון או תגובה צפויה.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43047409/",
+      "date_detected": "2026-12-01"
+    },
+    {
+      "id": "PEDIATRIC-IMMUNE-SPATIAL-20261113",
+      "priority": "MONITOR",
+      "title_he": "מבנה מיקרו-סביבתי חסיני וקוגנטיבי בעומק בגידולים קשישים ופדיאטריים",
+      "title_en": "Spatial transcriptomics reveals age-specific cancer hallmark architecture in pediatric and adult tumors",
+      "category": "research",
+      "what_changed": "preprint חדש (13 נובמבר 2026) תוך שימוש בטרנסקריפטומיקה מרחבית (spatial transcriptomics) כדי להבדיל בין ארכיטקטורות של מיקרו-סביבה בגידולים קשישים לעומת גידולים פדיאטריים. סביר שזה כולל גנטוטיפים גנטיים שונים ותגובות חיסוני.",
+      "why_matters_bullets": [
+        "הילי בגיל 29 חודשים — גידול פדיאטרי עם מאפיינים מלדים. טרנסקריפטומיקה מרחבית עשויה לחשוף הטיות חיסוניות או טלולריות ספציפיות לגידולים קטנים שעשויות להשפיע על בחירת טיפול חדשנית.",
+        "קרוב לוודאי שהמחקר בחן מתכנתות חיסוניות כמו macrophages, T cells, Tregs בהקשר של גנוטיפ וגיל — רלוונטי להבנת סביבה טיולית של DMG ופוטנציאל לטיפול חיסוני.",
+        "דיוק מיקום עשוי לחקור הטיות ספציפיות לתלמוס לעומת brainstem."
+      ],
+      "relevance_to_hili": {
+        "level": "possible",
+        "explanation": "הילי היא DMG H3K27M בתלמוס + בראינסטם גדולה. התאים החיסוניים (ספציפיים לגידול פדיאטרי) ודינמיקה מקומית משפיעים על טיפול חיסוני ותגובה לתרופות. הבנה עמוקה של סביבה זו עשויה להשפיע על בחירות טיפול עתידי, כולל CAR-T או מטבוח קומבינטוריות."
+      },
+      "evidence_quality": {
+        "level": "preprint",
+        "details": "bioRxiv preprint, 13 נובמבר 2026 — טרנסקריפטומיקה מרחבית (high-dimensional). טרם מדווח מנקודת ביקורת (peer review) רשמית או פרסום בקתדרה."
+      },
+      "bbb_assessment": {
+        "evidence": "no",
+        "details": "המאמר עוסק בארכיטקטורה מקומית ודינמיקה חיסונית, לא בחדירת BBB ו-PK של תרופות."
+      },
+      "expandable_details": {
+        "scientific_explanation": "Spatial transcriptomics מחשבת bivariance בין גנים לעומת קואורדינטות מרחביות בתוך הגידול. זה מאפשר זיהוי של 'zones' תוך-טימורליות — למשל, ליבת ניקרוטית, שוליים פעילים, או ערוצי חדירה חיסוניים. בגידולים פדיאטריים (כולל DMG?), פרופיל זה עשוי להיות שונה מאוד משלם בחולים מבוגרים.",
+        "study_limitations": "preprint — טרם ביקורת או דוגמה. לא ברור אם DMG כלול בקוהורטה (ייתכן שהוא מתמקד בגידולים אחרים). גודל מדגם לא מדווח בעדכון.",
+        "connection_to_current_treatment": "קשר עקיף ל-Zegfrovy ו-ONC201: אם המיקרו-סביבה של הילי עשירה במקרופאגים M2 או Tregs רודפות, טיפול חיסוני שילובי (למשל CAR-T + checkpoint) עשוי להיות יעיל יותר. ONC201 פעיל בנתיב DRD2/ClpP; אם דינמיקה מקומית משפיעה על כושר היעד, זה משנה."
+      },
+      "action": "עקוב אחר ההוצאה לאור המלאה של preprint זה; אם DMG כלול, בקש מנתוח מתמקד לתלמוס/בראינסטם. אין צורך בפעולה דחופה במועד זה.",
+      "source_url": "https://doi.org/10.64898/2026.11.13.766471",
+      "date_detected": "2026-12-01"
     }
   ]
 }
