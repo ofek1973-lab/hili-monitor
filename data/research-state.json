@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-01",
-    "next_scheduled_scan": "2026-12-02",
+    "last_full_scan": "2026-12-03",
+    "next_scheduled_scan": "2026-12-04",
     "scan_type": "DAILY_AUTOMATED"
   },
   "known_trial_ids": [
@@ -178,23 +178,23 @@
     "NCT06465199": "Recruiting (verified 2026-11-10; US) — DFMO + AMXT 1501, age ≤26, includes DIPG"
   },
   "last_run_summary": {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "type": "DAILY_REALTIME",
     "changes_detected": false,
     "new_trials_added": 0,
-    "new_developments_added": 2,
+    "new_developments_added": 0,
     "fetched": {
       "clinical_trials": 37,
-      "pubmed_papers": 2,
-      "preprints": 1,
+      "pubmed_papers": 0,
+      "preprints": 0,
       "rss_articles": 0
     },
     "key_findings": [
-      "אין ניסויים קליניים חדשים שנפתחו או רלוונטיים לגיל הילי וקריטריונים ביולוגיים (H3K27M, EGFR exon 20 insertion) מאז הסקר הקודם.",
-      "שתי עבודות מחקר חדשות פורסמו (ספרות ופרה-הדפסה) העוסקות בהבחנות מולקולריות ו-immune landscape בגידולים פדיאטריים DMG/מוח — סביר שרלוונטי אך עדיין לא סופי.",
-      "אין שינויים ברגולציה, בגישה ל-ONC201 (כבר FDA-approved), או בנתוני בטיחות חדשים של Zegfrovy."
+      "No new clinical trials identified with pediatric eligibility (≤29 months) in current search scope",
+      "No new PubMed publications, preprints, or medical news items detected in monitoring period",
+      "All live trials returned are either adult-only (min_age ≥18 years) or non-CNS oncology focused"
     ],
-    "scan_notes": "סרוק ClinicalTrials.gov (15 ניסויים פעילים), PubMed (2 פריטים בחודש האחרון), bioRxiv/medRxiv (1 preprint ב-14 הימים האחרונים). לא נמצאו ניסויים חדשים שהם גיל-אליגיבל וביולוגיה-תואם לילי. שני מקורות אדמדומים רלוונטיים למולקולריות ו-immune biology אך דורשים קריאה עמוקה.",
+    "scan_notes": "Scanned: ClinicalTrials.gov live trials (15 items), PubMed last 30 days (0 items), bioRxiv/medRxiv last 14 days (0 items), medical news RSS (0 items). Result: No novel findings meeting relevance threshold for this patient. All returned trials excluded by age criterion (adult studies) or therapeutic domain (non-brain tumor, non-EGFR, non-H3K27M). No safety signals, regulatory updates, or access pathway changes detected.",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
