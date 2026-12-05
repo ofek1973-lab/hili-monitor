@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-04",
-    "next_scheduled_scan": "2026-12-05",
+    "last_full_scan": "2026-12-05",
+    "next_scheduled_scan": "2026-12-06",
     "scan_type": "DAILY_AUTOMATED"
   },
   "known_trial_ids": [
@@ -178,23 +178,23 @@
     "NCT06465199": "Recruiting (verified 2026-11-10; US) — DFMO + AMXT 1501, age ≤26, includes DIPG"
   },
   "last_run_summary": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "type": "DAILY_REALTIME",
     "changes_detected": false,
     "new_trials_added": 0,
     "new_developments_added": 0,
     "fetched": {
-      "clinical_trials": 37,
-      "pubmed_papers": 1,
+      "clinical_trials": 39,
+      "pubmed_papers": 3,
       "preprints": 1,
       "rss_articles": 0
     },
     "key_findings": [
-      "No new clinical trials matching inclusion criteria (age ≤29 months, CNS H3K27M or EGFR exon 20 focus) identified in live recruiting trials",
-      "No new PubMed publications in last 30 days with direct relevance to H3K27M DMG, EGFR exon 20 insertion, or pediatric thalamic glioma",
-      "Single preprint on COVID-19 pandemic impact on pediatric oncology (administrative, not treatment-specific)"
+      "No new trials identified with pediatric eligibility (≤29 months) or EGFR exon 20-specific CNS targeting",
+      "No new publications in last 30 days directly address H3K27M + EGFR exon 20 insertion interaction or ONC201 efficacy in this molecular subgroup",
+      "No regulatory or access updates regarding Zegfrovy or ONC201 availability in Israel since last scan"
     ],
-    "scan_notes": "Scanned: ClinicalTrials.gov live recruiting trials (15 entries) — none age-eligible or CNS-targeted; PubMed last 30 days (1 regulatory summary on Japanese PMDA anticancer drug precautions — not patient-specific); medRxiv/bioRxiv last 14 days (1 COVID-19 healthcare disruption paper — not treatment-relevant); Medical RSS (0 new items). Total items screened: 17. Result: No new information meeting relevance threshold for Hili's active treatment decisions.",
+    "scan_notes": "Scanned: ClinicalTrials.gov (15 live trials — none pediatric-eligible or thalamic DMG-specific); PubMed last 30 days (3 papers on glioblastoma immunotherapy, mast cell biology, metabolic therapy — none directly relevant to EGFR ex20 or H3K27M in pediatric setting); bioRxiv/medRxiv last 14 days (1 preprint on XCI in T cells/influenza — not brain tumor relevant); RSS medical news (no new items). All trial IDs and development IDs checked against skip list. No new information detected that changes understanding of Hili's current regimen (Zegfrovy) or pending treatment (ONC201 arrival).",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
@@ -362,7 +362,10 @@
     "43059336",
     "43047409",
     "43090061",
-    "42828635"
+    "42828635",
+    "43058036",
+    "42722280",
+    "43118704"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",
@@ -377,7 +380,8 @@
     "biorxiv:10.64898/2026.06.15.732361",
     "biorxiv:10.1101/2025.09.16.676613",
     "biorxiv:10.64898/2026.11.13.766471",
-    "medrxiv:10.64898/2026.11.18.26367724"
+    "medrxiv:10.64898/2026.11.18.26367724",
+    "biorxiv:10.64898/2026.11.20.768059"
   ],
   "known_rss_ids": []
 }
