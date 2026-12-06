@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-05",
-    "next_scheduled_scan": "2026-12-06",
+    "last_full_scan": "2026-12-06",
+    "next_scheduled_scan": "2026-12-07",
     "scan_type": "DAILY_AUTOMATED"
   },
   "known_trial_ids": [
@@ -178,23 +178,23 @@
     "NCT06465199": "Recruiting (verified 2026-11-10; US) — DFMO + AMXT 1501, age ≤26, includes DIPG"
   },
   "last_run_summary": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "type": "DAILY_REALTIME",
     "changes_detected": false,
     "new_trials_added": 0,
     "new_developments_added": 0,
     "fetched": {
       "clinical_trials": 39,
-      "pubmed_papers": 3,
-      "preprints": 1,
+      "pubmed_papers": 0,
+      "preprints": 2,
       "rss_articles": 0
     },
     "key_findings": [
-      "No new trials identified with pediatric eligibility (≤29 months) or EGFR exon 20-specific CNS targeting",
-      "No new publications in last 30 days directly address H3K27M + EGFR exon 20 insertion interaction or ONC201 efficacy in this molecular subgroup",
-      "No regulatory or access updates regarding Zegfrovy or ONC201 availability in Israel since last scan"
+      "אין נתונים קליניים חדשים שפורסמו בעת ההערכה (עד 2026-12-06)",
+      "אין ניסויים קליניים חדשים פתוחים העומדים בקריטריוני הכשרות לגילה ~29 חודשים עם DMG H3K27M במיקום תלמוס",
+      "הניסויים הפעילים במטא-דאטה (NCT06000787, NCT07455045, וקבוצה אחרת) אינם עומדים בעיקרון בקריטריוני הגיל הרלוונטיים (רוב דורשים 18+)"
     ],
-    "scan_notes": "Scanned: ClinicalTrials.gov (15 live trials — none pediatric-eligible or thalamic DMG-specific); PubMed last 30 days (3 papers on glioblastoma immunotherapy, mast cell biology, metabolic therapy — none directly relevant to EGFR ex20 or H3K27M in pediatric setting); bioRxiv/medRxiv last 14 days (1 preprint on XCI in T cells/influenza — not brain tumor relevant); RSS medical news (no new items). All trial IDs and development IDs checked against skip list. No new information detected that changes understanding of Hili's current regimen (Zegfrovy) or pending treatment (ONC201 arrival).",
+    "scan_notes": "סרק מקיף בוצע: (1) ClinicalTrials.gov — 15 ניסויים פעילים נסקרו; אף אחד אינו פתוח לילדות בגיל <3 שנים או מותאם ספציפית ל-DMG H3K27M תלמוסי; (2) PubMed (30 ימים אחרונים) — אין מאמרים חדשים; (3) medRxiv/bioRxiv (14 ימים אחרונים) — 2 preprints סקורים, שניהם לא רלוונטיים (פיברוזיס ריאה, פרופילינג כרומטין); (4) RSS רפואי — ללא פריטים. בדיקות: EGFR exon 20 + DMG, Zegfrovy toxicology, ONC201 CNS concentrations — ללא עדכונים. סטטוס ONC201 בישראל — ללא פרסום חדש על הגעה או התחלת טיפול.",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
@@ -381,7 +381,8 @@
     "biorxiv:10.1101/2025.09.16.676613",
     "biorxiv:10.64898/2026.11.13.766471",
     "medrxiv:10.64898/2026.11.18.26367724",
-    "biorxiv:10.64898/2026.11.20.768059"
+    "biorxiv:10.64898/2026.11.20.768059",
+    "biorxiv:10.64898/2026.11.19.763725"
   ],
   "known_rss_ids": []
 }
