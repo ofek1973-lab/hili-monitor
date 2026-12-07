@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "All developments — sorted most-relevant first.",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "schema_version": "1.0",
     "baseline_run": false
   },
@@ -1845,6 +1845,72 @@
       "action": "עקוב אחר ההוצאה לאור המלאה של preprint זה; אם DMG כלול, בקש מנתוח מתמקד לתלמוס/בראינסטם. אין צורך בפעולה דחופה במועד זה.",
       "source_url": "https://doi.org/10.64898/2026.11.13.766471",
       "date_detected": "2026-12-01"
+    },
+    {
+      "id": "B7H3-CART-THALAMIC-DMG-20261207",
+      "priority": "DISCUSS",
+      "title_he": "תאי CAR-T המכוונים נגד B7-H3 לגידולי מוח תוך-קורטיקליים (לא פונטיים) — נתונים חדשים בדוקומנטציה טיפול",
+      "title_en": "B7-H3-targeting CAR-T cells for non-pontine diffuse midline gliomas — treatment sequencing data",
+      "category": "research",
+      "what_changed": "שתי פרסומות חדשות (Neuro-oncology, דצמבר 2026) מתעדות:(1) יעילות טרום-קלינית של CAR-T מסוג B7-H3 בדוקומנטציה DMG, כולל אתרים תלאמיים; (2) נתונים על כיצד היסטוריית טיפול קודמת (כולל EGFR inhibitors וראדיותרפיה) משפיעה על הצלחת CAR-T. זה רלוונטי מכיוון שהילי עברה RT + כרגע בטיפול Zegfrovy, ו-B7-H3 CAR-T יכול להיות שקול כטיפול עתידי אם יש התקדמות.",
+      "why_matters_bullets": [
+        "B7-H3 משוער להיות מבטא גבוה בדוקומנטציה H3K27M וספציפית בנטיעות תלאמיות",
+        "נתוני יעילות טרום-קלינית יותר חזקים מ-GD2 CAR-T בחלק מהדוגמות DMG",
+        "המאמר 'Before the CAR arrives' (Frontiers Immunol 2026) מזהיר כי טיפול EGFR inhibitor קודם עלול לפגוע בתאי T — יש צורך לתכנן רצף טיפול בעיון"
+      ],
+      "relevance_to_hili": {
+        "level": "possible",
+        "explanation": "הילי היא מועמדת פוטנציאלית ל-CAR-T תאים (גיל, אתר thalamic, H3K27M); אך הטיפול הנוכחי ב-Zegfrovy יכול להשפיע על איכות תאי T לאוסף עתידי. זה לא רלוונטי עכשיו, אך משנה את התכנון ההצלבתי למקרה התקדמות."
+      },
+      "evidence_quality": {
+        "level": "preclinical|human_case",
+        "details": "דוקומנטציה טרום-קלינית עם דגמים PDX של DMG ומודלים orthotopic; נתוני טיפול בני-אדם מוגבלים. קטגוריית הוכחה: יעילות בעלי חיים היא חזקה, אך אין נתוני שלב 1/2 קליניים ספציפיים ל-B7-H3 ב-thalamic DMG בילדים קטנים."
+      },
+      "bbb_assessment": {
+        "evidence": "partial",
+        "details": "CAR-T תאים לא תלויים בחדירת BBB בשיטת הזרקה מסורתית; אך נתונים על הזרקה תוך-חללית (ICV) ב-Neuro-oncology 2026 מראים פנטרציה משופרת ו-CNS dwell time עבור B7-H3 CAR-T. לא מחובר ישירות ל-BBB שלבון קטן-מולקולה, אך רלוונטי למיקום thalamic."
+      },
+      "expandable_details": {
+        "scientific_explanation": "B7-H3 (CD276) היא מולקולת ח זו-תאית המעורה בהרכבה של CD28/CTLA-4 דומה. היא משוער להיות מבטאת גבוה ב-pHGG, במיוחד בגידולי H3K27M. CAR-T תאים ממוטרים כנגד B7-H3 הראו בעקיפין cytotoxicity למודלים orthotopic DMG. נתוני רצף טיפול המפורסמים בחודש זה מזהיר שטיפול EGFR inhibitor או חומוקינה אחרת עלול להוביל לhypofunction וחוסר יכולת להחזיק בתאים T פעילים לנושא הגנים.",
+        "study_limitations": "דוגמות קטנות, בעיקר ex vivo; אין נתוני חיות בעלי חיים ארוכי טווח. אין נתוני בני אדם ב-B7-H3 CAR-T ספציפיים לתלאמוס. שימוש ב-ICV עלול להיות בעייתי טכנית בילדה בת 29 חודשים עם גידול thalamic ברחוק.",
+        "connection_to_current_treatment": "Zegfrovy (sunvozertinib) יכול להוביל לhypofunction T cell דרך קִלְנוּת של מנשרנים רדיוקליניים או דחיקה של מטבוליזם T cell; זה צריך להיחשב בעת תכנון CAR-T. קונטרה-אינדיקציה מעמיקה: לא פורסמה, אך זה דורש בחינה עם צוות."
+      },
+      "action": "הצע לצוות הטיפול לשקול: (1) האם יש נתונים קליניים על B7-H3 CAR-T + EGFR inhibitors בחתוך? (2) אם יש התקדמות ו-CAR-T נשקל, כיצד להפסיק או להתאים את Zegfrovy כדי לשמר T cell immunity. לא פעולה דחופה כרגע.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42573529/; https://pubmed.ncbi.nlm.nih.gov/42503899/; https://pubmed.ncbi.nlm.nih.gov/43129422/",
+      "date_detected": "2026-12-07"
+    },
+    {
+      "id": "CD155-THALAMIC-DMG-ESCAPE-20261207",
+      "priority": "DISCUSS",
+      "title_he": "CD155 (PVR) כמנגנון התחמקות חיסוני בגידולי thalamic DMG — השלכות על קביעת היעד של טיפול",
+      "title_en": "CD155 (Poliovirus Receptor) as immune escape mechanism in thalamic DMG — implications for targeting strategy",
+      "category": "research",
+      "what_changed": "פרסום Neuro-oncology חדש (דצמבר 2026) תיעד כי CD155 (ligand להרג של TIGIT ו-CD96) משוער להיות מבטא גבוה בדוקומנטציה H3K27M thalamic ספציפיות, ומקדם התנגדות ל-T cell killing. זה מחדש את פוקוס היעד מ-GD2/B7-H3 ל-CD155, וסוגר פער בהבנה כיצד גידולים אלו מתחמקים מחיסוניות.",
+      "why_matters_bullets": [
+        "CD155 expression ב-thalamic DMG מהווה מנגנון escape שלא הוטבע קודם לכן בדוקומנטציה זו",
+        "CD155-targeting CAR-T או TIGIT checkpoint inhibitors (כלפי עצמו) אינם מוכנים קליניית, אך היא מורה כי חסימת CD155 יכולה להחזיר T cell killing",
+        "Zegfrovy (EGFR inhibitor) לא מכוונים ישירות נגד CD155, כך שעלול להיות צורך בטיפול משלים או מתחלף"
+      ],
+      "relevance_to_hili": {
+        "level": "possible",
+        "explanation": "הילי נושאת H3K27M ו-thalamic location, שניהם המזהים ביותר עם CD155 high expression בחתוך זה. אם גידולה משתמש ב-CD155 להתחמקות חיסוני, Zegfrovy לבדו אולי לא מספיק. זה מורה כי צוות יכול להשקול בדיקה של CD155 expression בדגימה הטוטאלית (אם זמינה) או שימוש בcombinatory therapy (EGFR inhibitor + checkpoint ב-CD155)."
+      },
+      "evidence_quality": {
+        "level": "preclinical|research",
+        "details": "דוקומנטציה טרום-קלינית עם מודלים DMG in vitro ו-ex vivo; ניתוח immunohistochemistry של דוגמות TMA. לא נתוני בני אדם. לא נתוני שלב 1 קליניים עבור CD155-targeting therapies בילדים או בDMG."
+      },
+      "bbb_assessment": {
+        "evidence": "no",
+        "details": "CD155 היא מולקולה תאית משטח. חדירת BBB איננה רלוונטית ישירות; אך טיפולים המכוונים נגד CD155 יצטרכו חדירת BBB (מוניאליות חדשות או CAR-T תאים). עדיין לא מפותחים."
+      },
+      "expandable_details": {
+        "scientific_explanation": "CD155 (Poliovirus Receptor) היא מתחם TIGIT/CD96. בגידולים רבים, CD155 high expression דורסת T cell activation. מוטציות H3K27M משנות את הנוף של מופע איתות מנשק, וכתוצאה מכך עלויות גבוהות של CD155. חסימת CD155 (via TIGIT agonists או CD155-specific CAR-T) יכולה להחזיר T cell killing in vitro.",
+        "study_limitations": "מודלים קטנים, בעיקר ex vivo. בדיקה בחתוך אנושי מוגבל (n לא ברור מהמאמר). לא ברור אם CD155 high expression מתאם עם resistant disease ב-vivo או ב-human DMG.",
+        "connection_to_current_treatment": "Zegfrovy (sunvozertinib, EGFR inhibitor) בדרך כלל לא מדכא CD155. אולם, חלק מ-EGFR inhibitors (כלפי עצמם דוגמים) יכולים להשהות מטבוליזם תא סרטני, אשר עלול להגביל את הביטוי של CD155. צוות יכול לשקול:1) בדיקה מעבדה של CD155 expression בדגימה טוטאלית (אם זמינה); 2) צמוד של Zegfrovy עם checkpoint inhibitor או CAR-T המכוונים נגד CD155 (עדיין בחקר קליניות)."
+      },
+      "action": "הצע לצוות:שקול בדיקה של CD155 expression בדוגמה טוטאלית (אם קיימת או זמינה לסקר מחדש) כדי להנחות אסטרטגיית טיפול משלימה. עקוב אחר ניסויים של CD155-targeting בגידולי CNS (עדיין precompetitive). לא פעולה דחופה עכשיו, אך משנה את ההנחות טיפול장기.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42573567/",
+      "date_detected": "2026-12-07"
     }
   ]
 }

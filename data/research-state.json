@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-06",
-    "next_scheduled_scan": "2026-12-07",
+    "last_full_scan": "2026-12-07",
+    "next_scheduled_scan": "2026-12-08",
     "scan_type": "DAILY_AUTOMATED"
   },
   "known_trial_ids": [
@@ -134,7 +134,9 @@
     "SELUMETINIB-PEDIATRIC-20261130",
     "IMMUNE-TRANSCRIPTOMICS-DMG-20261117",
     "DMG-H3K27-LANDSCAPE-20261201",
-    "PEDIATRIC-IMMUNE-SPATIAL-20261113"
+    "PEDIATRIC-IMMUNE-SPATIAL-20261113",
+    "B7H3-CART-THALAMIC-DMG-20261207",
+    "CD155-THALAMIC-DMG-ESCAPE-20261207"
   ],
   "trial_statuses": {
     "NCT05009992": "Recruiting",
@@ -178,23 +180,23 @@
     "NCT06465199": "Recruiting (verified 2026-11-10; US) — DFMO + AMXT 1501, age ≤26, includes DIPG"
   },
   "last_run_summary": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "type": "DAILY_REALTIME",
-    "changes_detected": false,
+    "changes_detected": true,
     "new_trials_added": 0,
-    "new_developments_added": 0,
+    "new_developments_added": 2,
     "fetched": {
-      "clinical_trials": 39,
-      "pubmed_papers": 0,
-      "preprints": 2,
+      "clinical_trials": 37,
+      "pubmed_papers": 5,
+      "preprints": 0,
       "rss_articles": 0
     },
     "key_findings": [
-      "אין נתונים קליניים חדשים שפורסמו בעת ההערכה (עד 2026-12-06)",
-      "אין ניסויים קליניים חדשים פתוחים העומדים בקריטריוני הכשרות לגילה ~29 חודשים עם DMG H3K27M במיקום תלמוס",
-      "הניסויים הפעילים במטא-דאטה (NCT06000787, NCT07455045, וקבוצה אחרת) אינם עומדים בעיקרון בקריטריוני הגיל הרלוונטיים (רוב דורשים 18+)"
+      "B7-H3 CAR-T cell therapy ב-DMG (כולל thalamic sites) מראה יעילות טרום-קלינית, אך רצף טיפול עם EGFR inhibitors (כמו Zegfrovy) דורש דיוק כדי לשמר T cell function",
+      "CD155 high expression בגידולי H3K27M thalamic משנה immune escape mechanism; CD155-targeting therapies עלולות להיות משלימות ל-EGFR inhibition אך עדיין precompetitive",
+      "אין ניסויים קליניים חדשים פתוחים או משנים סטטוס שמתמודדים עם EGFR exon 20 insertion או thalamic DMG בילדים קטנים (<30 חודשים)"
     ],
-    "scan_notes": "סרק מקיף בוצע: (1) ClinicalTrials.gov — 15 ניסויים פעילים נסקרו; אף אחד אינו פתוח לילדות בגיל <3 שנים או מותאם ספציפית ל-DMG H3K27M תלמוסי; (2) PubMed (30 ימים אחרונים) — אין מאמרים חדשים; (3) medRxiv/bioRxiv (14 ימים אחרונים) — 2 preprints סקורים, שניהם לא רלוונטיים (פיברוזיס ריאה, פרופילינג כרומטין); (4) RSS רפואי — ללא פריטים. בדיקות: EGFR exon 20 + DMG, Zegfrovy toxicology, ONC201 CNS concentrations — ללא עדכונים. סטטוס ONC201 בישראל — ללא פרסום חדש על הגעה או התחלת טיפול.",
+    "scan_notes": "Scanned: ClinicalTrials.gov (15 active trials — none eligible for 29mo female with EGFR ex20 thalamic DMG), PubMed last 30 days (5 papers, 2 highly relevant to Hili's mutation/location), bioRxiv/medRxiv last 14 days (empty), medical RSS (empty). Key findings: two novel mechanisms (B7-H3 CAR-T + CD155 escape) published Dec 2026 that reframe adjunctive/sequential therapy planning for thalamic DMG post-EGFR inhibition.",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
@@ -365,7 +367,12 @@
     "42828635",
     "43058036",
     "42722280",
-    "43118704"
+    "43118704",
+    "42874134",
+    "42503899",
+    "42573567",
+    "42573529",
+    "43129422"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",
