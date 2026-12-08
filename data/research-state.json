@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-07",
-    "next_scheduled_scan": "2026-12-08",
+    "last_full_scan": "2026-12-08",
+    "next_scheduled_scan": "2026-12-09",
     "scan_type": "DAILY_AUTOMATED"
   },
   "known_trial_ids": [
@@ -180,23 +180,23 @@
     "NCT06465199": "Recruiting (verified 2026-11-10; US) — DFMO + AMXT 1501, age ≤26, includes DIPG"
   },
   "last_run_summary": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "type": "DAILY_REALTIME",
-    "changes_detected": true,
+    "changes_detected": false,
     "new_trials_added": 0,
-    "new_developments_added": 2,
+    "new_developments_added": 0,
     "fetched": {
       "clinical_trials": 37,
-      "pubmed_papers": 5,
+      "pubmed_papers": 13,
       "preprints": 0,
       "rss_articles": 0
     },
     "key_findings": [
-      "B7-H3 CAR-T cell therapy ב-DMG (כולל thalamic sites) מראה יעילות טרום-קלינית, אך רצף טיפול עם EGFR inhibitors (כמו Zegfrovy) דורש דיוק כדי לשמר T cell function",
-      "CD155 high expression בגידולי H3K27M thalamic משנה immune escape mechanism; CD155-targeting therapies עלולות להיות משלימות ל-EGFR inhibition אך עדיין precompetitive",
-      "אין ניסויים קליניים חדשים פתוחים או משנים סטטוס שמתמודדים עם EGFR exon 20 insertion או thalamic DMG בילדים קטנים (<30 חודשים)"
+      "No new trials identified with explicit eligibility for ~29-month-old patients with H3K27M DMG or EGFR exon 20 insertion",
+      "No new publications in last 30 days directly address EGFR exon 20 insertion + ONC201 efficacy interaction in pediatric DMG",
+      "No new regulatory or access pathway announcements for Zegfrovy or ONC201 in Israel pediatric setting"
     ],
-    "scan_notes": "Scanned: ClinicalTrials.gov (15 active trials — none eligible for 29mo female with EGFR ex20 thalamic DMG), PubMed last 30 days (5 papers, 2 highly relevant to Hili's mutation/location), bioRxiv/medRxiv last 14 days (empty), medical RSS (empty). Key findings: two novel mechanisms (B7-H3 CAR-T + CD155 escape) published Dec 2026 that reframe adjunctive/sequential therapy planning for thalamic DMG post-EGFR inhibition.",
+    "scan_notes": "Scanned: 15 live ClinicalTrials.gov entries (all adult-focused or unrelated solid tumors; NCT06000787 non-specific MCT registry; NCT05259605 observational adult gliomas; NCT04055649/NCT05630794/NCT05542407 ONC201 in non-CNS indications; CAR-T trials either GD2-focused or not DMG-specific). Reviewed 13 recent PubMed papers (last 30 days): 2 contain EGFR pathway data (PMID 43067522 NRG3-ERBB4; PMID 42810955 EGFR TKI review) but no pediatric DMG exon 20 insertion specifics; 1 CAR-T glioblastoma review (PMID 42816201) but not DMG-H3K27M; 1 GD2 CAR-T + locoregional PD-1 (PMID 42867923) but not aligned with current regimen. No preprints in last 14 days. No medical news items. All flagged trial IDs already known and excluded.",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
@@ -372,7 +372,20 @@
     "42503899",
     "42573567",
     "42573529",
-    "43129422"
+    "43129422",
+    "43067522",
+    "42865985",
+    "43121536",
+    "43119208",
+    "42810955",
+    "42691209",
+    "42641282",
+    "42628399",
+    "42573440",
+    "42816201",
+    "42601389",
+    "41919662",
+    "42867923"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",
