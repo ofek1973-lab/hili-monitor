@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-08",
-    "next_scheduled_scan": "2026-12-09",
+    "last_full_scan": "2026-12-09",
+    "next_scheduled_scan": "2026-12-10",
     "scan_type": "DAILY_AUTOMATED"
   },
   "known_trial_ids": [
@@ -180,23 +180,23 @@
     "NCT06465199": "Recruiting (verified 2026-11-10; US) — DFMO + AMXT 1501, age ≤26, includes DIPG"
   },
   "last_run_summary": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "type": "DAILY_REALTIME",
     "changes_detected": false,
     "new_trials_added": 0,
     "new_developments_added": 0,
     "fetched": {
-      "clinical_trials": 37,
-      "pubmed_papers": 13,
-      "preprints": 0,
+      "clinical_trials": 39,
+      "pubmed_papers": 5,
+      "preprints": 2,
       "rss_articles": 0
     },
     "key_findings": [
-      "No new trials identified with explicit eligibility for ~29-month-old patients with H3K27M DMG or EGFR exon 20 insertion",
-      "No new publications in last 30 days directly address EGFR exon 20 insertion + ONC201 efficacy interaction in pediatric DMG",
-      "No new regulatory or access pathway announcements for Zegfrovy or ONC201 in Israel pediatric setting"
+      "No new clinical trials identified with pediatric eligibility (<29 months), thalamic/midline glioma focus, or EGFR exon 20-specific data since last scan.",
+      "No new publications or preprints in past 30 days directly address H3K27M + EGFR exon 20 insertion interaction, Zegfrovy CNS pharmacokinetics in pediatric DMG, or ONC201 efficacy in EGFR exon 20-mutant gliomas.",
+      "No new regulatory, access, or safety updates detected for Sunvozertinib (Zegfrovy) or Dordaviprone (ONC201) in pediatric neuro-oncology."
     ],
-    "scan_notes": "Scanned: 15 live ClinicalTrials.gov entries (all adult-focused or unrelated solid tumors; NCT06000787 non-specific MCT registry; NCT05259605 observational adult gliomas; NCT04055649/NCT05630794/NCT05542407 ONC201 in non-CNS indications; CAR-T trials either GD2-focused or not DMG-specific). Reviewed 13 recent PubMed papers (last 30 days): 2 contain EGFR pathway data (PMID 43067522 NRG3-ERBB4; PMID 42810955 EGFR TKI review) but no pediatric DMG exon 20 insertion specifics; 1 CAR-T glioblastoma review (PMID 42816201) but not DMG-H3K27M; 1 GD2 CAR-T + locoregional PD-1 (PMID 42867923) but not aligned with current regimen. No preprints in last 14 days. No medical news items. All flagged trial IDs already known and excluded.",
+    "scan_notes": "Scanned: 15 live clinical trials (ClinicalTrials.gov), 5 recent PubMed papers (last 30 days), 2 preprints (last 14 days), RSS medical news feeds (empty). Excluded 32 known trials and 30 known development IDs per protocol. No items passed relevance filter: live trials are non-pediatric, non-glioma, or non-CNS; PubMed papers address radiation toxicity, healthcare policy, unrelated encephalitis, ependymoma reirradiation, and SLFN11/cisplatin (no EGFR/H3K27M relevance); preprints address MRI spectra and olfactory organoids (not applicable). Age cutoff (29 months) is highly restrictive; most trials require ≥18 years.",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
@@ -385,7 +385,12 @@
     "42816201",
     "42601389",
     "41919662",
-    "42867923"
+    "42867923",
+    "43142408",
+    "43132389",
+    "43115949",
+    "42690676",
+    "42686854"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",
@@ -402,7 +407,9 @@
     "biorxiv:10.64898/2026.11.13.766471",
     "medrxiv:10.64898/2026.11.18.26367724",
     "biorxiv:10.64898/2026.11.20.768059",
-    "biorxiv:10.64898/2026.11.19.763725"
+    "biorxiv:10.64898/2026.11.19.763725",
+    "medrxiv:10.64898/2026.11.24.26368829",
+    "biorxiv:10.64898/2026.11.24.769047"
   ],
   "known_rss_ids": []
 }
