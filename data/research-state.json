@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-11",
-    "next_scheduled_scan": "2026-12-12",
+    "last_full_scan": "2026-12-12",
+    "next_scheduled_scan": "2026-12-13",
     "scan_type": "DAILY_AUTOMATED"
   },
   "known_trial_ids": [
@@ -180,23 +180,23 @@
     "NCT06465199": "Recruiting (verified 2026-11-10; US) — DFMO + AMXT 1501, age ≤26, includes DIPG"
   },
   "last_run_summary": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "type": "DAILY_REALTIME",
     "changes_detected": false,
     "new_trials_added": 0,
     "new_developments_added": 0,
     "fetched": {
       "clinical_trials": 39,
-      "pubmed_papers": 1,
+      "pubmed_papers": 0,
       "preprints": 2,
       "rss_articles": 0
     },
     "key_findings": [
-      "No new trials identified with pediatric eligibility (≤29 months) or EGFR exon 20-specific CNS targeting",
-      "No new regulatory, access, or safety developments detected for Zegfrovy, ONC201, or H3K27M DMG in past 14 days",
-      "Recent CAR-T CNS review (PMID 43142548) addresses general CNS penetration challenges but does not specify H3K27M, thalamic DMG, or EGFR exon 20 mutations"
+      "No new clinical trials identified with pediatric eligibility (≤29 months) or specific relevance to H3K27M DMG with EGFR exon 20 insertion in thalamic location",
+      "Two recent preprints identified but neither directly applicable: IDH-mutant glioma study (different molecular profile) and TP53 splicing isoform study (preclinical, mechanism not specific to this patient's treatment context)",
+      "No new publications in PubMed (last 30 days), preprints (last 14 days), or medical news regarding Sunvozertinib (Zegfrovy) in pediatric DMG, ONC201 efficacy in EGFR exon 20-altered tumors, or thalamic glioma treatment outcomes"
     ],
-    "scan_notes": "Scanned: 15 live clinical trials (ClinicalTrials.gov, 2026-12-11) — none age-eligible or mutation-specific for 29-month-old with H3K27M + EGFR exon 20 insertion; 1 recent PubMed article (CAR-T CNS comparison, Dec 5, 2026) — general relevance only, no EGFR ex20 or thalamic DMG data; 2 preprints (IDH ivosidenib volumetrics, neuroimaging deep learning) — not applicable to H3K27M pathway; 0 medical news items detected. Net: No new clinically actionable findings for this patient.",
+    "scan_notes": "Scanned: ClinicalTrials.gov (15 live trials reviewed — none age-eligible or molecularly matched); PubMed (0 papers, last 30 days); medRxiv/bioRxiv (2 preprints, last 14 days — both off-target); medical RSS (0 items). Trial review: NCT05259605, NCT06000787, NCT07455045 (adult/non-DMG/non-thalamic); NCT01106794 (observational, not intervention); NCT04055649, NCT05630794, NCT05542407 (ONC201 in ovarian/colorectal/endometrial cancer, no CNS glioma data, no pediatric cohort); CAR-T trials (NCT06594211, NCT07523529, NCT03356782, NCT04430595, NCT04637503, NCT07897968, NCT05438368, NCT05620342) — GD2/BCMA/GPRC5D targets not established for H3K27M DMG; none meet inclusion criteria. Preprints: IDH-mutant ivosidenib response (irrelevant molecular driver) and TP53 isoform senescence (preclinical mechanism, not treatment-focused). No new safety signals, BBB penetration data, drug-drug interaction alerts, or regulatory changes identified.",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
@@ -412,7 +412,8 @@
     "medrxiv:10.64898/2026.11.24.26368829",
     "biorxiv:10.64898/2026.11.24.769047",
     "medrxiv:10.64898/2026.11.26.26368351",
-    "biorxiv:10.64898/2026.11.10.765546"
+    "biorxiv:10.64898/2026.11.10.765546",
+    "biorxiv:10.64898/2026.11.25.769170"
   ],
   "known_rss_ids": []
 }
