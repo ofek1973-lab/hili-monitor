@@ -1,38 +1,55 @@
 {
   "_meta": {
     "description": "All developments — sorted most-relevant first.",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-14",
     "schema_version": "1.0",
     "baseline_run": false
   },
   "developments": [
     {
+      "id": "ELIGIBILITY-CORRECTION-20261214",
+      "priority": "ORANGE",
+      "is_new": true,
+      "title_he": "תיקון: שני הניסויים שסומנו כדחופים אינם פתוחים כרגע להילי",
+      "title_en": "Correction: PNOC022 frontline window closed; LIFT excludes prior targeted therapy",
+      "category": "trial_status",
+      "what_changed": "PNOC022: חלון הגיוס שאחרי הקרנה נסגר, ו-Cohort 6 הוא כעת DNX-2401. LIFT: נפתח ב-4.12.2026, אך טיפול ממוקד קודם פוסל.",
+      "why_matters_bullets": [
+        "כרגע לא זוהה ניסוי בישראל שפתוח להילי בשלב הנוכחי",
+        "NCT07949448 (CAR-T נגד B7-H3, ארה\"ב) טרם מגייס; מעורבות פונס עלולה לפסול"
+      ],
+      "action": "להעלות מול הצוות המטפל: אישור אי-ההתאמה ל-LIFT, ותוכנית לאפשרויות ניסוי במקרה של התקדמות.",
+      "evidence_level": "A",
+      "date_detected": "2026-12-14",
+      "last_verified": "2026-12-14",
+      "source_url": "https://clinicaltrials.gov/study/NCT07796061"
+    },
+    {
       "id": "PNOC022-SHEBA",
-      "priority": "RED",
+      "priority": "WATCH",
       "is_new": false,
-      "title_he": "ניסוי PNOC022 — ONC201 + פקסאליסיב — מגייס בשיבא ובשערי צדק",
+      "title_he": "PNOC022 — חלון הגיוס שאחרי הקרנה נסגר",
       "title_en": "PNOC022: ONC201 (dordaviprone) ± paxalisib at Sheba Medical Center & Shaare Zedek",
       "nct_id": "NCT05009992",
-      "what_changed": "ניסוי פאזה 2/3 בינלאומי שמקצה טיפולים על בסיס אדפטיבי — ONC201 בלבד או בשילוב עם פקסאליסיב (מעכב PI3K) — מגייס באופן פעיל בשיבא תל השומר ובשערי צדק ירושלים. הניסוי כולל זרוע לגילאי 2–39 עם DMG H3K27-altered, לאחר הקרנה.",
+      "what_changed": "עדכון 14.12.2026: קוהורטים 1–4 סגורים לגיוס. חלון 4–14 השבועות אחרי הקרנה נסגר בערך ב-14.11.2026. Cohort 6 הוא היום DNX-2401 ולא ONC201 ± פקסאליסיב. בהתקדמות (Cohort 5) נדרש שינוי ב-BRAF/PDGFRA/FGFR1/NF1.",
       "why_matters_bullets": [
-        "ONC201 (Modeyso) קיבלה אישור FDA מואץ באוגוסט 2025 ל-H3K27M+ DMG — זהו הטיפול המאושר היחיד למחלה זו",
-        "הניסוי מגייס במוסד המטפל של הילי עצמו (שיבא) — אין צורך בנסיעה לחו\"ל לגשת לתרופה דרך הניסוי",
-        "גיל מינימלי 2 שנים — הילי (גיל 4) עומדת בדרישת הגיל; הניסוי כולל שלב לאחר הקרנה"
+        "הניסוי אינו מסלול כניסה פתוח כעת (אלא אם כבר קיימת הרשמה)",
+        "אתרי שיבא ושערי צדק עדיין רשומים כמגייסים לקוהורטים אחרים"
       ],
-      "key_limitation": "זיהום Staphylococcus epidermidis פעיל ב-shunt (נכון ל-26.07.2026) עלול להיות קריטריון אי-הכללה בניסוי — יש לאמת מול צוות הניסוי. יש לבדוק האם כרגע הזיהום תחת שליטה. כמו כן, יש לוודא שקיימת זרוע מתאימה לשלב המחלה הנוכחי.",
-      "action": "📞 שיבא: ד\"ר מיכל ילון — ilanit.redinsky@sheba.health.gov.il (03-530-9022) | שערי צדק: ד\"ר איריס פריד — ishonet@gmail.com / einat.l@szmc.org.il (077-775-9734). לשאול: (1) Cohort 6 (תלמי/פונטיני) פתוח לגיוס? (2) גידול תלמי אחד-צדדי כשיר? (3) האם ניתן להוסיף זרוע EGFR-ממוקדת בגלל מוטציית exon 20 insertion? (4) חלון גיוס נסגר בסביבות 1 נובמבר 2026 — ~10 ימים!",
+      "key_limitation": "חלון הזמן שאחרי הקרנה עבר.",
+      "action": "לוודא מול הצוות בשיבא אם קיימת הרשמה. אחרת, אין פעולה עד שינוי במצב המחלה.",
       "evidence_level": "B",
-      "match_score": 88,
+      "match_score": 30,
       "access": "Recruiting",
       "location": "Israel — Sheba Medical Center (Tel Hashomer) + Shaare Zedek (Jerusalem)",
       "age_eligibility": "2–39 שנים",
       "date_published": "2021 (פתיחה); מעודכן 12/2025",
       "date_detected": "2026-10-21",
-      "last_verified": "2026-10-21",
+      "last_verified": "2026-12-14",
       "source_url": "https://clinicaltrials.gov/study/NCT05009992",
       "technical_details": "Phase II/III adaptive platform trial. Arms: ONC201 alone; RT + ONC201; paxalisib + ONC201. Estimated enrollment ~360 patients. Sponsor: Pacific Pediatric Neuro-Oncology Consortium. Israeli sites: Sheba Medical Center (Ramat Gan), Shaare Zedek Medical Center (Jerusalem). Paxalisib = PI3K/mTOR inhibitor. Newly diagnosed arm (post-RT) is relevant for Hili's current disease stage. The trial design assigns treatment based on adaptive criteria including molecular profile — EGFR-altered status of this patient should be declared to the screening team as it may affect arm assignment. Last ClinicalTrials.gov update: December 2025.",
-      "eligibility_status": "POSSIBLE MATCH — INFORMATION MISSING",
-      "eligibility_notes": "Age: ✅ 4 years (minimum 2). Diagnosis: ✅ H3K27-altered DMG. Disease stage: ✅ Post-radiation arm exists. Active shunt infection: ❓ UNKNOWN — verify whether active/recent CNS infection is an exclusion. Steroid use: ❓ Dexamethasone tapering — verify restrictions. EGFR-altered status: ❓ Notify screening team, may affect arm or stratification."
+      "eligibility_status": "NOT ELIGIBLE FOR NEW ENROLLMENT",
+      "eligibility_notes": "מבוסס על קריטריוני ClinicalTrials.gov שעודכנו ב-10.12.2026."
     },
     {
       "id": "BIOMEDE2-EUROPE",
@@ -112,7 +129,8 @@
       "last_verified": "2026-10-21",
       "source_url": "https://clinicaltrials.gov/study/NCT05580562",
       "technical_details": "Randomized 1:1:1 design: placebo vs once-weekly dordaviprone vs twice-weekly dordaviprone. Population: newly diagnosed H3K27M-mutant diffuse glioma who completed frontline radiotherapy. Estimated ~450 patients. Primary endpoints: OS + PFS by BICR. Estimated primary completion was August 2026 — may have been extended or may have closed enrollment. This is the confirmatory trial that will determine whether dordaviprone's accelerated FDA approval becomes full approval.",
-      "eligibility_status": "POSSIBLE MATCH — INFORMATION MISSING"
+      "eligibility_status": "POSSIBLE MATCH — INFORMATION MISSING",
+      "update_20261214": "Jazz מסרה (לפי סיכום חיפוש, לא אומת מול ההודעה המקורית) שניתוח ביניים של ACTION צפוי במחצית הראשונה של 2027."
     },
     {
       "id": "GD2-CART-STANFORD-NCT04196413",
@@ -371,32 +389,30 @@
     },
     {
       "id": "LIFT-THALAMIC-NCT07796061",
-      "priority": "ORANGE",
+      "priority": "WATCH",
       "is_new": false,
-      "title_he": "ניסוי חדש LIFT (Children's National) — מקבל DMG תלמי עד 22 שבועות אחרי הקרנה",
+      "title_he": "LIFT (Children's National) — נפתח, אך פוסל טיפול ממוקד קודם",
       "title_en": "New LIFT trial (Children's National) accepts newly diagnosed thalamic DMG up to 22 weeks post-RT",
       "nct_id": "NCT07796061",
-      "what_changed": "ניסוי פאזה 1 חדש (נרשם ב-31.8.2026, גיוס החל באוקטובר 2026): פתיחת מחסום דם-מוח באולטרסאונד ממוקד (Exablate LIFU) בשילוב עירוי תאי T. Group B מיועד ל-DMG תלמי חדש לאחר הקרנה, עם חלון של 4–22 שבועות מסיום ה-RT.",
+      "what_changed": "עדכון 14.12.2026: הניסוי נפתח בפועל ב-4.12.2026. בקריאת קריטריוני אי-ההכללה: טיפול ממוקד, כימותרפי או אימונותרפי קודם פוסל (למעט temozolomide בזמן הקרנה ו-bevacizumab).",
       "why_matters_bullets": [
-        "אחד הניסויים הבודדים שמקבלים במפורש DMG תלמי",
-        "החלון (עד ~9.1.2027) עדיין פתוח עבור הילי",
-        "גיל 3–25 — הילי עומדת",
-        "לא תלוי ב-ONC201 — רלוונטי בשל מוטציית EGFR exon 20"
+        "לפי הרשומות הילי מקבלת מעכב EGFR, ולכן כנראה אינה כשירה",
+        "אם לא התקבל טיפול ממוקד: דגימת הדם נדרשת עד ~9.1.2027"
       ],
-      "key_limitation": "פאזה 1, אתר יחיד בארה\"ב (וושינגטון). דרישת היקף ראש ≥49 ס\"מ. כנראה לא ניתן לשלב עם PNOC022/ACTION.",
-      "action": "להעלות מול הצוות המטפל כחלופה/השלמה ל-PNOC022. לאמת היקף ראש, סוג shunt ומינון סטרואידים.",
+      "key_limitation": "טיפול ממוקד קודם פוסל.",
+      "action": "לאשר מול הצוות המטפל לפני כל פנייה לניסוי.",
       "evidence_level": "D",
-      "match_score": 70,
+      "match_score": 25,
       "access": "Open clinical trial — Recruiting",
       "location": "USA — Washington D.C.",
       "age_eligibility": "3–25 — כשירה",
       "date_published": "2026-08-31 (ClinicalTrials.gov first posted)",
       "date_detected": "2026-10-24",
-      "last_verified": "2026-10-24",
+      "last_verified": "2026-12-14",
       "source_url": "https://clinicaltrials.gov/study/NCT07796061",
       "technical_details": "Exablate MR-guided low-intensity focused ultrasound with microbubbles for BBB disruption, combined with T-cell infusion. Group A: pontine DMG (4–14 wk post-RT); Group B: thalamic DMG, tissue diagnosis required (4–22 wk post-RT). Enrollment target 45.",
-      "eligibility_status": "POSSIBLE",
-      "eligibility_notes": "Head circumference ≥49 cm; Lansky ≥60; steroids weanable to ≤0.4 mg/m²/day."
+      "eligibility_status": "LIKELY NOT ELIGIBLE",
+      "eligibility_notes": "Previous molecularly targeted therapy is an exclusion criterion (screening and treatment)."
     },
     {
       "id": "EGFR-DORDAVIPRONE-AUTOPSY-OSIMERTINIB",
