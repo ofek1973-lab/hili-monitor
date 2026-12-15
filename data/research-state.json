@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-14",
-    "next_scheduled_scan": "2026-12-15",
+    "last_full_scan": "2026-12-15",
+    "next_scheduled_scan": "2026-12-16",
     "scan_type": "DAILY_AUTOMATED"
   },
   "known_trial_ids": [
@@ -71,7 +71,9 @@
     "NCT07949448",
     "NCT05835687",
     "NCT07326566",
-    "NCT05256290"
+    "NCT05256290",
+    "NCT07949071",
+    "NCT04978727"
   ],
   "known_development_ids": [
     "PNOC022-SHEBA",
@@ -184,42 +186,27 @@
     "NCT05835687": "Active, not recruiting (St. Jude B7-H3 CAR-T; checked 2026-12-14)",
     "NCT07326566": "Recruiting — adults only (silevertinib, GBM)",
     "NCT05256290": "Recruiting — adults only (silevertinib)",
-    "NCT07949448": "Not yet recruiting (UNC B7-H3 CAR-T) — non-pontine DMG only"
+    "NCT07949448": "Not yet recruiting (UNC B7-H3 CAR-T) — non-pontine DMG only",
+    "NCT07949071": "Recruiting (UF) — recurrent pHGG only; non-pontine midline eligible (checked 2026-12-15)",
+    "NCT04978727": "Recruiting (COG SurVaxM) — progressive/relapsed HGG or newly diagnosed pontine DIPG; relapse only (checked 2026-12-15)"
   },
   "last_run_summary": {
-    "date": "2026-12-14",
-    "type": "DAILY_REALTIME",
-    "changes_detected": false,
-    "new_trials_added": 0,
+    "date": "2026-12-15",
+    "type": "DAILY_AUTOMATED",
+    "changes_detected": true,
+    "new_trials_added": 2,
     "new_developments_added": 0,
-    "fetched": {
-      "clinical_trials": 38,
-      "pubmed_papers": 1,
-      "preprints": 0,
-      "rss_articles": 0
-    },
-    "key_findings": [
-      "אין ניסויים קליניים חדשים שמתאימים לגיל הילי (<30 חודשים) או למצבה הספציפי (DMG H3K27M + EGFR exon 20 insertion בתלמוס)",
-      "פרסום אחד חדש (43173926, Cancers, Dec 2, 2026) על סיווג מולקולרי של גליומות ילדים — פוטנציאלית רלוונטי אך דורש בדיקה",
-      "אין שינויים בנתונים הרגולטוריים, בגישה לתרופות או בחיזוי לסיכון של Zegfrovy/ONC201"
-    ],
-    "scan_notes": "סרוק ClinicalTrials.gov (15 ניסויים פעילים): אין אחד עם כושר הכללה לגיל 29 חודשים או DMG מדווח. ניסויים ב-CAR-T GD2 (טיפול נוירובלסטומה) מינימום גיל 1 שנה אך בלי הצגת נתוני CNS ל-DMG או בחירה מולקולרית של H3K27M. סרוק PubMed (30 ימים אחרונים): מאמר אחד חדש על סיווג גליומות — לא מתייחס באופן ישיר ל-EGFR ex20 או לעדכון כלי בחירה טיפול. סרוק medRxiv/bioRxiv (14 ימים): אפס preprints. סרוק חדשות רפואיות: אפס עדכונים. — סך הכל: שום שינוי קליני מיידי או זמן-רגיש שזוהה.",
+    "items_found": 26,
     "sources_checked": [
-      "ClinicalTrials.gov API v2 (live)",
-      "WHO ICTRP (international trials)",
-      "PubMed E-utilities (last 30 days)",
-      "medRxiv API (last 14 days)",
-      "bioRxiv API (last 14 days)",
-      "Neuro-Oncology Journal RSS",
-      "Lancet Oncology RSS",
-      "Nature Medicine RSS",
-      "JCO / ASCO RSS",
-      "Cancer Discovery RSS",
-      "NCI News RSS",
-      "Pediatric Blood Cancer Journal RSS",
-      "NEJM RSS",
-      "FDA Drug Approvals RSS",
-      "SNO News RSS"
+      "ClinicalTrials.gov API v2 (H3K27M, DMG, DIPG, pediatric HGG, imipridones; updates since 2026-12-10; status of all known IDs)",
+      "Web search: DMG/H3K27M news, dordaviprone/ACTION, EGFR exon 20/BLU-5082",
+      "Not checked directly: jRCT, UMIN, ChiCTR, CRIS, EUCTR, WHO ICTRP, cancer.org.il, Israeli hospital sites, PubMed"
+    ],
+    "key_findings": [
+      "נוספו 2 ניסויים להישנות בלבד: NCT07949071 (RNA-LP, פלורידה) ו-NCT04978727 (SurVaxM, COG)",
+      "אין שינוי סטטוס בניסויים הידועים; NCT04808245 נשאר Completed",
+      "NCT07796061 (LIFT) ו-NCT05009992 עודכנו ב-10.12 ללא שינוי סטטוס",
+      "לא נמצאו חדשות על BLU-5082, ACTION או אישורי EGFR exon 20 חדשים"
     ]
   },
   "known_pmids": [

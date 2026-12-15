@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Clinical trials with full eligibility analysis for this specific patient. One record per trial.",
-    "last_updated": "2026-12-14",
+    "last_updated": "2026-12-15",
     "schema_version": "1.0",
     "patient_rt_completed_approx": "2026-08-08",
     "weeks_post_rt_at_last_run": 18
@@ -1407,6 +1407,59 @@
         "סימני הרניאציה או לחץ על חוט השדרה"
       ],
       "last_verified": "2026-12-14"
+    },
+    {
+      "nct_id": "NCT07949071",
+      "title_he": "חלקיקי שומן עם RNA (אוניברסיטת פלורידה) — HGG חוזר ילדים",
+      "title_en": "RNA Lipid Particles Targeting Pediatric Recurrent Intracranial Malignancies - High Grade Glioma",
+      "phase": "Phase I/II",
+      "match_category": "follow",
+      "priority": "WATCH",
+      "score": 50,
+      "age_eligible": true,
+      "recruiting_status": "Recruiting",
+      "location_he": "ארצות הברית (פלורידה)",
+      "summary_he": "חיסון RNA-LP אישי מרקמת גידול. מיועד להישנות/התקדמות אחרי ניתוח/ביופסיה והקרנה. גליומה בקו האמצע שאינה בתוך הפונס מתאימה.",
+      "key_inclusion": [
+        "HGG ילדים חוזר אחרי הקרנה",
+        "קו אמצע שאינו פונטיני מותר",
+        "Lansky ≥60",
+        "נדרשת רקמת גידול לייצור החיסון"
+      ],
+      "egfr_note": null,
+      "bbb_note": null,
+      "action_he": "רלוונטי רק בהישנות; לשמור ברשימה ולברר מול הצוות אם הדבר יידרש.",
+      "source_url": "https://clinicaltrials.gov/study/NCT07949071",
+      "key_exclusion": [
+        "לא רלוונטי בפרוגרסיה לפני הישנות",
+        "דורש ניתוח/ביופסיה לאיסוף רקמה"
+      ],
+      "last_verified": "2026-12-15"
+    },
+    {
+      "nct_id": "NCT04978727",
+      "title_he": "SurVaxM (COG) — גליומות ילדים בהישנות / DIPG חדש",
+      "title_en": "SurVaxM in Children and Young Adults With Progressive or Relapsed Brain Tumors and Newly Diagnosed DIPG",
+      "phase": "Phase I",
+      "match_category": "follow",
+      "priority": "WATCH",
+      "score": 40,
+      "age_eligible": true,
+      "recruiting_status": "Recruiting",
+      "location_he": "ארצות הברית",
+      "summary_he": "חיסון survivin לילדים. שכבת התקדמות/הישנות פתוחה לגליומה בדרגה גבוהה; שכבת DIPG חדשה דורשת גידול פונטיני ללא טיפול קודם.",
+      "key_inclusion": [
+        "התקדמות/הישנות של HGG עם רקמה",
+        "DIPG חדש (פונטי) — לא רלוונטי למטופלת"
+      ],
+      "egfr_note": null,
+      "bbb_note": null,
+      "action_he": "רלוונטי רק בהישנות; לעקוב.",
+      "source_url": "https://clinicaltrials.gov/study/NCT04978727",
+      "key_exclusion": [
+        "שכבת DIPG: גידול פונטי, לא תלמי"
+      ],
+      "last_verified": "2026-12-15"
     }
   ]
 }
