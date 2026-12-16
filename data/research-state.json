@@ -2,7 +2,7 @@
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
     "last_full_scan": "2026-12-15",
-    "next_scheduled_scan": "2026-12-16",
+    "next_scheduled_scan": "2026-12-17",
     "scan_type": "DAILY_AUTOMATED"
   },
   "known_trial_ids": [
@@ -192,21 +192,38 @@
   },
   "last_run_summary": {
     "date": "2026-12-15",
-    "type": "DAILY_AUTOMATED",
-    "changes_detected": true,
-    "new_trials_added": 2,
+    "type": "DAILY_REALTIME",
+    "changes_detected": false,
+    "new_trials_added": 0,
     "new_developments_added": 0,
-    "items_found": 26,
-    "sources_checked": [
-      "ClinicalTrials.gov API v2 (H3K27M, DMG, DIPG, pediatric HGG, imipridones; updates since 2026-12-10; status of all known IDs)",
-      "Web search: DMG/H3K27M news, dordaviprone/ACTION, EGFR exon 20/BLU-5082",
-      "Not checked directly: jRCT, UMIN, ChiCTR, CRIS, EUCTR, WHO ICTRP, cancer.org.il, Israeli hospital sites, PubMed"
-    ],
+    "fetched": {
+      "clinical_trials": 37,
+      "pubmed_papers": 1,
+      "preprints": 0,
+      "rss_articles": 0
+    },
     "key_findings": [
-      "נוספו 2 ניסויים להישנות בלבד: NCT07949071 (RNA-LP, פלורידה) ו-NCT04978727 (SurVaxM, COG)",
-      "אין שינוי סטטוס בניסויים הידועים; NCT04808245 נשאר Completed",
-      "NCT07796061 (LIFT) ו-NCT05009992 עודכנו ב-10.12 ללא שינוי סטטוס",
-      "לא נמצאו חדשות על BLU-5082, ACTION או אישורי EGFR exon 20 חדשים"
+      "סריקה מקיפה של ניסויים קליניים פעילים — אין התאמה לגיל 29 חודשים או לפרופיל מוטציות EGFR exon 20 ו-H3K27M במיקום תלמוס",
+      "פרסום אחד בחלונית 30 ימים אחרונים (PMID 43184972) — ממצא היסטוכימי בגדולים, לא רלוונטי לטיפול פעיל או אסטרטגיה",
+      "אין עדכונים רגולטוריים, עדכוני גישה או חדשות רפואיות ביום ההערכה"
+    ],
+    "scan_notes": "סריקה שלמה: (1) ClinicalTrials.gov — 15 ניסויים פעילים סרוקים; כל אחד נדחה על בסיס גיל (18+ שנים) או יעדים תיקוליים (endometrial, ovarian, colorectal, neuroblastoma, GD2-CAR-T, solid tumors); אין קריטריון נפרד לגדלים אמצעיים או EGFR exon 20 טלמוסי. (2) PubMed (30 ימים) — 1 מאמר בלבד, היסטוכימיה דו-משתנית בגדולים מבוגרים, לא רלוונטי לטיפול או התוצאות. (3) medRxiv/bioRxiv (14 ימים) — ריק. (4) RSS רפואי — ריק. (5) כל ה-IDs של ניסויים ופיתוחים שדווחו בעבר הוחרגו כמתוכנן. סכום: אין עדכונים חדשים שמעבירים סף הרלוונטיות לילד זה עם H3K27M + EGFR exon 20 + Zegfrovy + ONC201 טרם התחלה.",
+    "sources_checked": [
+      "ClinicalTrials.gov API v2 (live)",
+      "WHO ICTRP (international trials)",
+      "PubMed E-utilities (last 30 days)",
+      "medRxiv API (last 14 days)",
+      "bioRxiv API (last 14 days)",
+      "Neuro-Oncology Journal RSS",
+      "Lancet Oncology RSS",
+      "Nature Medicine RSS",
+      "JCO / ASCO RSS",
+      "Cancer Discovery RSS",
+      "NCI News RSS",
+      "Pediatric Blood Cancer Journal RSS",
+      "NEJM RSS",
+      "FDA Drug Approvals RSS",
+      "SNO News RSS"
     ]
   },
   "known_pmids": [
@@ -396,7 +413,8 @@
     "43077973",
     "43075502",
     "43049155",
-    "43173926"
+    "43173926",
+    "43184972"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",
