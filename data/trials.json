@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Clinical trials with full eligibility analysis for this specific patient. One record per trial.",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-16",
     "schema_version": "1.0",
     "patient_rt_completed_approx": "2026-08-08",
     "weeks_post_rt_at_last_run": 18
@@ -1460,6 +1460,33 @@
         "שכבת DIPG: גידול פונטי, לא תלמי"
       ],
       "last_verified": "2026-12-15"
+    },
+    {
+      "nct_id": "NCT07455045",
+      "title_he": "FZ-AD005 (נוגדן-תרופה נגד DLL3) — גליומה בדרגה גבוהה כולל DMG",
+      "title_en": "A Study of FZ-AD005 in Patients With High-Grade Glioma (HGG)",
+      "phase": "Phase I",
+      "match_category": "follow",
+      "priority": "WATCH",
+      "score": 15,
+      "age_eligible": false,
+      "recruiting_status": "Recruiting",
+      "location_he": "סין",
+      "summary_he": "ADC נגד DLL3. קבוצה A: DMG עם שינוי H3 K27 כטיפול אחזקה 2–6 שבועות אחרי הקרנה; קבוצה B: HGG בהישנות. גיל 18–70 בלבד.",
+      "key_inclusion": [
+        "גיל 18–70",
+        "רקמת גידול חיובית ל-DLL3",
+        "קבוצה A: DMG H3K27, 2–6 שבועות אחרי הקרנה"
+      ],
+      "key_exclusion": [
+        "מתחת לגיל 18 — הילי אינה זכאית",
+        "חלון 2–6 שבועות אחרי הקרנה עבר"
+      ],
+      "egfr_note": null,
+      "bbb_note": null,
+      "action_he": "לא רלוונטי כעת (מבוגרים בלבד). לעקוב אם תיפתח זרוע ילדים; ייתכן שכדאי לבדוק ביטוי DLL3 ברקמה הקיימת.",
+      "source_url": "https://clinicaltrials.gov/study/NCT07455045",
+      "last_verified": "2026-12-16"
     }
   ]
 }

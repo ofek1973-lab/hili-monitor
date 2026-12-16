@@ -1,11 +1,37 @@
 {
   "_meta": {
     "description": "All developments — sorted most-relevant first.",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-16",
     "schema_version": "1.0",
     "baseline_run": false
   },
   "developments": [
+    {
+      "id": "BNCT-BEVACIZUMAB-RECURRENT-DIPG-20261216",
+      "priority": "WATCH",
+      "is_new": true,
+      "title_he": "BNCT בשילוב בבציזומאב להישנות DIPG — שרידות ארוכה יותר במחקר רטרוספקטיבי מטייוואן",
+      "title_en": "Salvage BNCT + bevacizumab vs conventional therapies for recurrent DIPG — retrospective cohort (J Neurooncol, Dec 2026)",
+      "category": "research",
+      "what_changed": "מחקר רטרוספקטיבי מטייפה (34 חולים, H3 K27): BNCT עם בבציזומאב באותו יום הראה חציון שרידות 256 יום לעומת 104 יום בטיפולי הצלה רגילים (HR≈0.19). לא היה הבדל בזמן עד התקדמות (76 לעומת 75 יום).",
+      "why_matters_bullets": [
+        "אפשרות טיפולית עתידית במקרה של הישנות — BNCT זמין ביפן ובטייוואן",
+        "מחקר קטן, לא אקראי, וכלל גידולי פונס בלבד; לא ברור אם רלוונטי לגידול תלמי"
+      ],
+      "relevance_to_hili": {
+        "level": "possible",
+        "explanation": "רלוונטי רק לתכנון במקרה של התקדמות; הילי כרגע בטיפול פעיל."
+      },
+      "evidence_quality": {
+        "level": "retrospective",
+        "details": "Retrospective non-randomized cohort, n=34"
+      },
+      "action": "לשמור כאפשרות לדיון עם הצוות רק במקרה של הישנות. אין פעולה עכשיו.",
+      "evidence_level": "C",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43193770/",
+      "date_detected": "2026-12-16",
+      "last_verified": "2026-12-16"
+    },
     {
       "id": "ELIGIBILITY-CORRECTION-20261214",
       "priority": "ORANGE",
