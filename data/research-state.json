@@ -195,23 +195,38 @@
   },
   "last_run_summary": {
     "date": "2026-12-16",
-    "type": "DAILY_AUTOMATED",
-    "changes_detected": true,
-    "new_trials_added": 1,
-    "new_developments_added": 1,
-    "items_found": 73,
-    "sources_checked": [
-      "ClinicalTrials.gov API v2 (H3K27M, DMG, DIPG, pediatric HGG, ONC201; updates since 2026-12-12; status of all 69 known IDs)",
-      "PubMed E-utilities (DMG/H3K27M/DIPG/ONC201, entries 2026-12-13 to 2026-12-16)",
-      "Web search: dordaviprone/ACTION, BLU-5082/EGFR exon 20, new pediatric DMG trials",
-      "Not checked directly: jRCT, UMIN, ChiCTR, CRIS, EUCTR, WHO ICTRP, cancer.org.il, Israeli hospital sites"
-    ],
+    "type": "DAILY_REALTIME",
+    "changes_detected": false,
+    "new_trials_added": 0,
+    "new_developments_added": 0,
+    "fetched": {
+      "clinical_trials": 34,
+      "pubmed_papers": 9,
+      "preprints": 0,
+      "rss_articles": 0
+    },
     "key_findings": [
-      "ניסוי חדש NCT07455045 (FZ-AD005, ADC נגד DLL3, סין) כולל קבוצת DMG אחרי הקרנה — מבוגרים בלבד, הילי לא זכאית",
-      "אין שינויי סטטוס באף אחד מ-69 הניסויים המוכרים",
-      "פרסום חדש: BNCT + בבציזומאב בהישנות DIPG — שרידות ארוכה יותר (256 לעומת 104 יום), מחקר רטרוספקטיבי קטן",
-      "לא נמצאו חדשות על BLU-5082, ACTION או אישורים רגולטוריים חדשים",
-      "סקירות חדשות: Curr Opin Pediatr על DMG; Cancer Treat Rev על חדירת BBB ועמידות ב-DMG"
+      "No new clinical trials identified with pediatric eligibility (≤29 months) and relevance to DMG H3K27M + EGFR exon 20 insertion in thalamic location",
+      "No new regulatory, access, or safety developments detected since last scan",
+      "Recent literature (last 30 days) covers general glioblastoma/glioma topics and drug delivery platforms; none specifically address H3K27M-altered DMG, EGFR exon 20 insertion, or BBB penetration in pediatric thalamic tumors"
+    ],
+    "scan_notes": "Scanned ClinicalTrials.gov (15 live trials), PubMed (last 30 days, 9 papers), bioRxiv/medRxiv (last 14 days, 0 preprints), medical news RSS (0 items). Excluded 32 known trials and 30 known developments per skip lists. All identified trials either: (a) adult-only minimum age ≥18 years; (b) off-target indications (colorectal cancer, ovarian cancer, endometrial cancer, lymphoma, neuroblastoma, solid tumors without CNS focus); (c) CAR-T modalities not relevant to current EGFR + DRD2/ClpP dual mechanism strategy; or (d) molecular analysis only (no treatment). No new EGFR exon 20 inhibitors, DRD2 agonists, or H3K27M-specific agents in pipeline detected.",
+    "sources_checked": [
+      "ClinicalTrials.gov API v2 (live)",
+      "WHO ICTRP (international trials)",
+      "PubMed E-utilities (last 30 days)",
+      "medRxiv API (last 14 days)",
+      "bioRxiv API (last 14 days)",
+      "Neuro-Oncology Journal RSS",
+      "Lancet Oncology RSS",
+      "Nature Medicine RSS",
+      "JCO / ASCO RSS",
+      "Cancer Discovery RSS",
+      "NCI News RSS",
+      "Pediatric Blood Cancer Journal RSS",
+      "NEJM RSS",
+      "FDA Drug Approvals RSS",
+      "SNO News RSS"
     ]
   },
   "known_pmids": [
@@ -405,7 +420,16 @@
     "43193770",
     "43191175",
     "43186465",
-    "43184972"
+    "43184972",
+    "43176513",
+    "43142233",
+    "43180824",
+    "43154207",
+    "43176378",
+    "43132357",
+    "43146287",
+    "43117706",
+    "43006171"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",
