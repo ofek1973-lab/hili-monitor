@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Clinical trials with full eligibility analysis for this specific patient. One record per trial.",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "schema_version": "1.0",
     "patient_rt_completed_approx": "2026-08-08",
     "weeks_post_rt_at_last_run": 18
@@ -1487,6 +1487,49 @@
       "action_he": "לא רלוונטי כעת (מבוגרים בלבד). לעקוב אם תיפתח זרוע ילדים; ייתכן שכדאי לבדוק ביטוי DLL3 ברקמה הקיימת.",
       "source_url": "https://clinicaltrials.gov/study/NCT07455045",
       "last_verified": "2026-12-16"
+    },
+    {
+      "nct_id": "NCT06000787",
+      "title_he": "שירותי ייעוץ מולקולרי למוקדי ROBIN (הרווארד/UCSF) — אבחון מתקדם גנומי",
+      "title_en": "Molecular Consultation for ROBIN Centers (Harvard/UCSF)",
+      "phase": "Service",
+      "match_category": "possible",
+      "priority": "MONITOR",
+      "score": 55,
+      "age_eligible": true,
+      "recruiting_status": "Recruiting",
+      "location_he": "ארצות הברית",
+      "summary_he": "פלטפורמה ייעוץ מולקולרי למקרים פדיאטריים קשים עם גנוטיפ ידוע. עשוי להעניק הערות על אסטרטגיה לשילוב Zegfrovy + ONC201 אך זה שירות ייעוץ בלבד, לא ניסוי טיפול.",
+      "key_inclusion": [
+        "Pediatric patients with known molecular profiling",
+        "Complex/refractory cases"
+      ],
+      "egfr_note": "Not specified; EGFR ex20 insertion status not mentioned in trial scope",
+      "bbb_note": "Not applicable — this is a consultation service, not a drug study",
+      "action_he": "אם תוצאות MRI ו-molecular profiling של הילי מתעדכנות, שקול להציע למרכז ROBIN (אם בנגישות גיאוגרפית) הערות על אסטרטגיה משולבת. לא דחוף כרגע.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06000787"
+    },
+    {
+      "nct_id": "NCT01106794",
+      "title_he": "בנק מולקולרי של DIPG וגליומות מדיאליניות — איסוף נתונים רציף",
+      "title_en": "Molecular Analysis of Diffuse Intrinsic Pontine Glioma and Brainstem Glioma Samples",
+      "phase": "Observational",
+      "match_category": "follow",
+      "priority": "MONITOR",
+      "score": 65,
+      "age_eligible": true,
+      "recruiting_status": "Recruiting",
+      "location_he": "ארצות הברית",
+      "summary_he": "בנק ביולוגי מתמשך למדגמים של DIPG וגליומות מדיאליניות. הילי עם H3K27M בתלמוס הורחבה מצד הגזע המוחי (brainstem). איסוף נתונים פנוטיפיים עשוי לתמוך בהבנה של עמידות ו-progression pattern.",
+      "key_inclusion": [
+        "Diffuse intrinsic pontine glioma (DIPG) or brainstem/midline glioma",
+        "Any age",
+        "Molecular profiling available or willingness to provide samples"
+      ],
+      "egfr_note": "Not specified in abstract; EGFR mutations likely included in historical biobank but no EGFR ex20-specific cohort mentioned",
+      "bbb_note": "Not applicable — observational biobank",
+      "action_he": "הפנייה עשויה להועיל אם יש דגימות רקמה זמינות מתוך ניתוח מקורי או בדיקה דוקטובית. יש לשאול רופא האונקולוגיה האם כבר משותף.",
+      "source_url": "https://clinicaltrials.gov/study/NCT01106794"
     }
   ]
 }

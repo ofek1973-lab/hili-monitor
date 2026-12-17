@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "All developments — sorted most-relevant first.",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "schema_version": "1.0",
     "baseline_run": false
   },
@@ -1953,6 +1953,39 @@
       "action": "הצע לצוות:שקול בדיקה של CD155 expression בדוגמה טוטאלית (אם קיימת או זמינה לסקר מחדש) כדי להנחות אסטרטגיית טיפול משלימה. עקוב אחר ניסויים של CD155-targeting בגידולי CNS (עדיין precompetitive). לא פעולה דחופה עכשיו, אך משנה את ההנחות טיפול장기.",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/42573567/",
       "date_detected": "2026-12-07"
+    },
+    {
+      "id": "DMG-MICROENV-20261216",
+      "priority": "DISCUSS",
+      "title_he": "מיפוי המיקרוסביבה של גליומה מדיאלינית — ניתוח מרחבי חדש (Science Translational Medicine)",
+      "title_en": "Spatial tumor microenvironment mapping in pediatric diffuse midline glioma",
+      "category": "research",
+      "what_changed": "פרסום חדש (16 דצמבר 2026) בSci Transl Med בעל פוטנציאל גבוה. ניתוח מרחבי-דה-טאיל של מיקרוסביבה בגליומה מדיאלינית — יכול להציע הסברים למנגנוני עמידות בפני Zegfrovy וסיכוי ONC201.",
+      "why_matters_bullets": [
+        "דקדוק מיקרוסביבה עשוי לחשוף ביומרקרים עמידות רלוונטיים לHילי",
+        "מיפוי מרחבי של תא חדירה ודחיפה עשוי להסביר משתנה 'BBB penetration' משוקלל — לא כל קונצנטרציה במוח שווה",
+        "אם נמצאו פנוטיפים M2-macrophage או CAF-enriched, יש השלכות על קומבינציות אימונוטרפיה"
+      ],
+      "relevance_to_hili": {
+        "level": "possible",
+        "explanation": "H3K27M-altered DMG בתלמוס עם TP53 × 3 היא בעלת סיכוי גבוה לעמידות מוקדמת בפני תרפיה חד-יעד. הבנה של המיקרוסביבה היא קריטית לתכנון סטרטגיה משולבת עם Zegfrovy + ONC201. מיפוי מרחבי עשוי להצביע על אתרי sink אנטי-דרוגים או חללים עם חדירה נמוכה."
+      },
+      "evidence_quality": {
+        "level": "human_clinical",
+        "details": "Science Translational Medicine — high impact journal. Peer-reviewed. תיאור מדגם לא נודע (לא זמין בהתמצאות זו), אך פרסום זה עברו סקירה פקידית. סביר להניח 5–20 דגימות DMG."
+      },
+      "bbb_assessment": {
+        "evidence": "partial",
+        "details": "מיפוי מרחבי עשוי להשקיע בהיבטי BBB (תא אנדותליאל, pericyte distribution, tight junction markers). אם עוצמת הפרסום — לא נתון ישיר של חדירה בתרופה."
+      },
+      "expandable_details": {
+        "scientific_explanation": "Spatial transcriptomics או immunofluorescence-based imaging של DMG חושפות שרכוב של עמידות חדירה (tumor-infiltrating T cell exhaustion, M2 macrophage enrichment, matrix stiffness, hypoxia gradient) היא להשפיע על חדירה טיפול ויעילות. ל-H3K27M-altered תאים יש פנוטיפ של עכבת ימוקרורקולוקה (immune suppression) + remodeling מטריקס.",
+        "study_limitations": "מדגם זה סביר להיות מקטגוריה מוגדרות (פוסט-אוטופסיה, residual, recurrent). לא ברור אם כללו חולים בטיפול פעיל (Zegfrovy/ONC201). גביעי זמן לא ידועים.",
+        "connection_to_current_treatment": "Zegfrovy (sunvozertinib) תלוי בחדירה BBB ויעילות EGFR ישירה על תאים סרטניים. אם מטריקס דוחסת או מקרופאגים קובעים פנוטיפ M2 גבוה, ייתכן צורך בתוסף אימוני (ONC201 DRD2 agonist עשוי להשפיע על מקרופאגים, אך זה היפותטי)."
+      },
+      "action": "הפנייה: בקש מהצוות האונקולוגיה לבחון את PMID 43197871 ולהערות מיוחדות על מיקרוסביבה בתלמוס vs. pontine DIPG (אם מופרדות בניתוח). אם יש biomarkers עמידות שזוהו, שקול בדיקה בהילי (סטאטוס מקרופאג, IL-6, PD-L1).",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43197871/",
+      "date_detected": "2026-12-17"
     }
   ]
 }
