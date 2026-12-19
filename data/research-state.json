@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-18",
-    "next_scheduled_scan": "2026-12-19",
+    "last_full_scan": "2026-12-19",
+    "next_scheduled_scan": "2026-12-20",
     "scan_type": "DAILY_AUTOMATED"
   },
   "known_trial_ids": [
@@ -197,26 +197,23 @@
     "NCT07455045": "Recruiting (China) — adults 18–70 only; DLL3 ADC incl. post-RT DMG cohort; NOT ELIGIBLE (checked 2026-12-16)"
   },
   "last_run_summary": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "type": "DAILY_REALTIME",
     "changes_detected": false,
     "new_trials_added": 0,
     "new_developments_added": 0,
     "fetched": {
       "clinical_trials": 33,
-      "pubmed_papers": 2,
+      "pubmed_papers": 3,
       "preprints": 0,
       "rss_articles": 0
     },
     "key_findings": [
-      "No new trials identified with eligible age criteria (≤29 months) or specific relevance to H3K27M DMG with EGFR exon 20 insertion",
-      "Two recent oncolytic herpes virus (oHSV) glioma papers detected but require detailed assessment for BBB penetration and EGFR exon 20 interaction data",
-      "No new regulatory, access, or treatment pathway updates identified in past 14 days",
-      "Second pass (DAILY_AUTOMATED, 14:00): all 69 previously known NCT IDs re-checked — no status changes",
-      "New CT.gov records NCT07954778 (B7-H3 CAR-T, CNS embryonal tumors) and NCT06712875 (BRAF-altered gliomas) — not DMG, not added",
-      "No news found on BLU-5082, ACTION trial or new regulatory approvals"
+      "No new trials identified with eligibility for 29-month-old with DMG H3K27M + EGFR exon 20 insertion",
+      "No new publications or preprints in past 30 days with direct relevance to EGFR exon 20 inhibition + ONC201 combination in pediatric DMG",
+      "No regulatory or access updates since last scan"
     ],
-    "scan_notes": "Scanned: ClinicalTrials.gov live registry (15 trials), PubMed last 30 days (2 papers on oHSV glioma immunotherapy), bioRxiv/medRxiv last 14 days (0 preprints), medical news RSS (0 items). None matched inclusion criteria after filtering against skip list and age/indication requirements. Two oHSV papers (PMID 42992029, 42780923) are glioma-relevant but preclinical in mechanism; require manual review for CNS penetration data and EGFR interaction.",
+    "scan_notes": "Scanned ClinicalTrials.gov (15 trials), PubMed (3 papers, last 30 days), preprints (0), medical news (0). Trial exclusions: NCT08002969 (min age 4 years; EGFR/IL13Rα2 CAR-T, not Zegfrovy-relevant); NCT05542407, NCT04055649, NCT05630794 (adult endometrial/ovarian/colorectal, ONC201 but not CNS); NCT06594211, NCT06764537, NCT04637503, NCT07897968, NCT03356782, NCT06684639, NCT06836505, NCT04430595, NCT05437315, NCT04433221, NCT07523529 (CAR-T focused, no EGFR exon 20 or DMG specification, min age ≥1 year but not pediatric DMG-focused). Papers: 43184809 (HIT-LGG, low-grade glioma, not DMG); 43181568 (lymphopenia and radiotherapy, nonspecific); 43172212 (glioma virotherapy, not EGFR inhibitor or ONC201 relevant). No new data on Zegfrovy-ONC201 interaction, BBB penetration, or EGFR exon 20 resistance patterns since last intelligence cycle.",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
@@ -232,8 +229,7 @@
       "Pediatric Blood Cancer Journal RSS",
       "NEJM RSS",
       "FDA Drug Approvals RSS",
-      "SNO News RSS",
-      "Second pass: ClinicalTrials.gov per-ID status check of 69 known trials; PubMed edat 2026-12-16..18 (DMG/ONC201/EGFR ex20 CNS/thalamic); web search dordaviprone + BLU-5082"
+      "SNO News RSS"
     ]
   },
   "known_pmids": [
@@ -447,7 +443,10 @@
     "43201856",
     "43199073",
     "43194877",
-    "43194511"
+    "43194511",
+    "43184809",
+    "43181568",
+    "43172212"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",
