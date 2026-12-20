@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-19",
-    "next_scheduled_scan": "2026-12-20",
+    "last_full_scan": "2026-12-20",
+    "next_scheduled_scan": "2026-12-21",
     "scan_type": "DAILY_AUTOMATED"
   },
   "known_trial_ids": [
@@ -197,23 +197,24 @@
     "NCT07455045": "Recruiting (China) — adults 18–70 only; DLL3 ADC incl. post-RT DMG cohort; NOT ELIGIBLE (checked 2026-12-16)"
   },
   "last_run_summary": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "type": "DAILY_REALTIME",
     "changes_detected": false,
     "new_trials_added": 0,
     "new_developments_added": 0,
     "fetched": {
       "clinical_trials": 33,
-      "pubmed_papers": 3,
-      "preprints": 0,
+      "pubmed_papers": 0,
+      "preprints": 2,
       "rss_articles": 0
     },
     "key_findings": [
-      "No new trials identified with eligibility for 29-month-old with DMG H3K27M + EGFR exon 20 insertion",
-      "No new publications or preprints in past 30 days with direct relevance to EGFR exon 20 inhibition + ONC201 combination in pediatric DMG",
-      "No regulatory or access updates since last scan"
+      "No new trials identified with explicit eligibility for patients ≤29 months with H3K27M-altered DMG and EGFR exon 20 insertion.",
+      "Live trial NCT08002969 (EGFR/IL13Rα2 CAR-T, pediatric) remains in NOT_YET_RECRUITING status; minimum age 4 years excludes הילי.",
+      "Two recent preprints (Dec 2026) address glioblastoma myeloid microenvironment and histone H3 mutations, but neither provides new clinical evidence for ONC201/Zegfrovy efficacy or BBB penetration data relevant to this patient.",
+      "No new publications, regulatory updates, or access pathway announcements detected for ONC201 in Israel in past 30 days."
     ],
-    "scan_notes": "Scanned ClinicalTrials.gov (15 trials), PubMed (3 papers, last 30 days), preprints (0), medical news (0). Trial exclusions: NCT08002969 (min age 4 years; EGFR/IL13Rα2 CAR-T, not Zegfrovy-relevant); NCT05542407, NCT04055649, NCT05630794 (adult endometrial/ovarian/colorectal, ONC201 but not CNS); NCT06594211, NCT06764537, NCT04637503, NCT07897968, NCT03356782, NCT06684639, NCT06836505, NCT04430595, NCT05437315, NCT04433221, NCT07523529 (CAR-T focused, no EGFR exon 20 or DMG specification, min age ≥1 year but not pediatric DMG-focused). Papers: 43184809 (HIT-LGG, low-grade glioma, not DMG); 43181568 (lymphopenia and radiotherapy, nonspecific); 43172212 (glioma virotherapy, not EGFR inhibitor or ONC201 relevant). No new data on Zegfrovy-ONC201 interaction, BBB penetration, or EGFR exon 20 resistance patterns since last intelligence cycle.",
+    "scan_notes": "Scanned: ClinicalTrials.gov live registry (15 active trials); PubMed last 30 days (0 papers); bioRxiv/medRxiv last 14 days (2 preprints, neither clinically actionable); medical news RSS (0 items). No new BBB penetration data, EGFR exon 20 mechanistic studies, or pediatric DMG trials opening. ONC201 shipment status and Zegfrovy tolerability remain clinically current but not novel.",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
@@ -470,7 +471,9 @@
     "biorxiv:10.64898/2026.11.10.765546",
     "biorxiv:10.64898/2026.11.25.769170",
     "medrxiv:10.64898/2026.12.01.26369388",
-    "biorxiv:10.1101/2024.04.22.590610"
+    "biorxiv:10.1101/2024.04.22.590610",
+    "biorxiv:10.64898/2026.12.01.770458",
+    "biorxiv:10.64898/2026.05.27.728333"
   ],
   "known_rss_ids": []
 }
