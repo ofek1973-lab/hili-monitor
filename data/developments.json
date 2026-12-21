@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "All developments — sorted most-relevant first.",
-    "last_updated": "2026-12-20",
+    "last_updated": "2026-12-21",
     "schema_version": "1.0",
     "baseline_run": false
   },
@@ -1986,6 +1986,39 @@
       "action": "הפנייה: בקש מהצוות האונקולוגיה לבחון את PMID 43197871 ולהערות מיוחדות על מיקרוסביבה בתלמוס vs. pontine DIPG (אם מופרדות בניתוח). אם יש biomarkers עמידות שזוהו, שקול בדיקה בהילי (סטאטוס מקרופאג, IL-6, PD-L1).",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/43197871/",
       "date_detected": "2026-12-17"
+    },
+    {
+      "id": "5-ALA-PDT-H3K27M-20261001",
+      "priority": "DISCUSS",
+      "title_he": "פוטודינמיקה עם חומצה 5-אמינולבולינית עלולה להדכא גליומות מדיאן H3K27M",
+      "title_en": "5-Aminolevulinic acid photodynamic therapy suppresses H3K27M-mutant diffuse midline gliomas",
+      "category": "research",
+      "what_changed": "פרסום חדש (אוקטובר 2026) במכתב או מאמר קצר ב-Neuro-oncology Pediatrics המתאר עיכוב גליוגנוזיס ב-H3K27M DMG בעזרת 5-ALA PDT בקרן מתודולוגיה (סוג המודל לא ברור מכותרת בלבד).",
+      "why_matters_bullets": [
+        "H3K27M הוא המוטציה הדומיננטית של הילי — כל מודל or טיפול חדש עם פעילות ספציפית ל-H3K27M הוא חומר ללימוד",
+        "5-ALA PDT הוא שיטה מקומית-אזורית, לא סיסטמית — יכול להיות רלוונטי לגליומה תלמוסית שהיא מיקום דק וקשה לגישה",
+        "אין ידוע כיום אם 5-ALA PDT יעיל עם EGFR ex20 insertion או יש אינטראקציה עם Zegfrovy"
+      ],
+      "relevance_to_hili": {
+        "level": "possible",
+        "explanation": "H3K27M-specific activity היא ישירה, אך המודל (עלול להיות in-vitro או בעלי חיים) חייב להתברר. טיפול מקומי עלול להיות רלוונטי אם DMG של הילי נשאר מקומי בתלמוס. חומר לדיון עם הצוות."
+      },
+      "evidence_quality": {
+        "level": "preclinical|hypothesis",
+        "details": "כותרת בלבד זמינה (PMID 43219415); גדול המדגם, טיפול לא חנוט עדיין. צריך לאחזר מלאי טקסט כדי להעריך שלב המחקר והמלציות."
+      },
+      "bbb_assessment": {
+        "evidence": "unknown",
+        "details": "5-ALA PDT דורש תאורה ישירה של הטו״מור; חדירת BBB של 5-ALA עצמה ידועה כחלקית (יש נתוני PK בבני אדם לתמונת הפלואורסנציה בנוירוכירורגיה), אך יעילות PDT ב-CNS DMG עם EGFR ex20 לא ידוע."
+      },
+      "expandable_details": {
+        "scientific_explanation": "5-Aminolevulinic acid (5-ALA) היא חוקי מטהבוליט הממוריר לפורפירין אדום-פלורסנטי בתוך גידולים. בחינה עם אור אדום בתרבויות תאים או בעלי חיים עלולה להשתיל stress חיזוק או מות תאים. H3K27M gliomas עלולים להיות רגישים למנגנונים כאלה בגלל הפגמים הרבים שלהם בתיקון DNA ובעמידות לחץ אפי-גנטי.",
+        "study_limitations": "כותרת בלבד; גדול המדגם וגיל בעלי חיים לא ידוע; רלוונטיות בבני אדם לא מוסכמת.",
+        "connection_to_current_treatment": "חוסר ידוע. Zegfrovy (sunvozertinib) היא מעכבת EGFR — אין קשר ידוע ל-5-ALA או PDT. ONC201 פועלת דרך DRD2 ו-ClpP (מיטוכונדריאלי) — גם כן אין צפוי קשר ישיר. קומבינציה או רצף יכול להיות אפשרי, אך זה היפותטי."
+      },
+      "action": "התאזר מלא טקסט PMID 43219415 ודון עם צוות הגידול / נוירוכירוג על קיימות מחקרים קליניים או דרכי גישה ל-5-ALA PDT בהקשר של DMG ו-EGFR ex20. אל תקח צעדים לאשר קליני כרגע — זהו חומר מחקר רחוק מטיפול קליני.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43219415/",
+      "date_detected": "2026-12-21"
     }
   ]
 }
