@@ -7,6 +7,63 @@
   },
   "developments": [
     {
+      "id": "EGFR-IL13RA2-CART-COH-NCT08002969-20261221",
+      "priority": "WATCH",
+      "is_new": true,
+      "title_he": "ניסוי חדש: תאי CAR-T נגד EGFR ו-IL13Rα2 לילדים עם DMG — מוטציית EGFR היא קריטריון כניסה",
+      "title_en": "New City of Hope Phase 1b/2: intraventricular EGFR/IL13Rα2 pooled CAR-T for pediatric HGG/DMG (NCT08002969)",
+      "category": "trial_status",
+      "what_changed": "ב-18 בדצמבר 2026 נרשם ב-ClinicalTrials.gov ניסוי חדש של City of Hope: תאי CAR-T שמכוונים ל-EGFR ול-IL13Rα2 וניתנים לחללי המוח. הוא פתוח מגיל 4, כולל DMG/DIPG בכל שלב, ו-EGFR altered הוא קריטריון כניסה. הניסוי עדיין לא מגייס (התחלה משוערת: נובמבר 2027).",
+      "why_matters_bullets": [
+        "זה אחד הניסויים הראשונים שבהם מוטציית EGFR היא יתרון לכניסה ולא חיסרון",
+        "המתן ישירות לחללי המוח עוקף את מחסום דם-מוח",
+        "לא נמצאה החרגה של טיפול קודם או של חלון זמן אחרי קרינה, לכן הניסוי עשוי להתאים בהישנות"
+      ],
+      "relevance_to_hili": {
+        "level": "possible",
+        "explanation": "גיל 4.5 עומד בסף. DMG H3K27M עם EGFR exon 20 insertion עשוי לעמוד בקריטריון EGFR altered. זמינות רק בארה\"ב ורק מ-2027."
+      },
+      "evidence_quality": {
+        "level": "trial_registration",
+        "details": "רישום ניסוי בלבד, עדיין ללא נתוני יעילות. הניסוי מבוסס על ניסיון קודם של City of Hope עם IL13Rα2 CAR-T בגליומה."
+      },
+      "bbb_assessment": {
+        "evidence": "strong",
+        "details": "מתן intraventricular, ישירות לנוזל השדרה והמוח."
+      },
+      "action": "לעקוב אחרי מועד פתיחת הגיוס. לשאול את הצוות אם לשמור דוח מולקולרי ורקמה ארכיבית לצורך זכאות עתידית.",
+      "source_url": "https://clinicaltrials.gov/study/NCT08002969",
+      "date_detected": "2026-12-21",
+      "last_verified": "2026-12-21"
+    },
+    {
+      "id": "EGFR-EX20-NMA-BRAIN-METS-20261218",
+      "priority": "MONITOR",
+      "is_new": true,
+      "title_he": "מטא-אנליזה: טיפולים ל-EGFR exon 20 — הבדלים בפעילות במוח ולפי מיקום ההכנסה (insertion)",
+      "title_en": "Network meta-analysis of first-line therapies for EGFR ex20ins NSCLC by brain-metastasis status and insertion location (Lung Cancer, Dec 2026)",
+      "category": "research",
+      "what_changed": "מטא-אנליזה של 5 ניסויי פאזה 3 (1,663 חולי סרטן ריאה). בחולים עם גרורות במוח, zipalertinib בשילוב כימותרפיה דורג ראשון (HR 0.38). Sunvozertinib (Zegfrovy) שיפר PFS בהכנסות near-loop (HR 0.59), אבל לא נמצא לו יתרון מובהק בהכנסות far-loop.",
+      "why_matters_bullets": [
+        "הילי הודיה מקבלת Zegfrovy (sunvozertinib). לפי הנתונים, ייתכן שמיקום ההכנסה ב-exon 20 (near-loop מול far-loop) משפיע על היעילות",
+        "zipalertinib הראה אות חזק יותר בגרורות מוחיות. זו אלטרנטיבה אפשרית לדיון אם תהיה התקדמות",
+        "הנתונים הם מסרטן ריאה במבוגרים ולא מ-DMG בילדים, לכן אי אפשר להעביר אותם ישירות"
+      ],
+      "relevance_to_hili": {
+        "level": "possible",
+        "explanation": "רלוונטי לבחירת מעכב EGFR בגלל מוטציית exon 20. כדאי לבדוק בדוח המולקולרי אם ההכנסה היא near-loop או far-loop."
+      },
+      "evidence_quality": {
+        "level": "meta_analysis",
+        "details": "Network meta-analysis של 5 ניסויים אקראיים בסרטן ריאה. ההשוואות עקיפות וניתוחי תת-הקבוצות הם גישושיים."
+      },
+      "action": "לשאול את האונקולוגית מה מיקום ההכנסה המדויק ב-exon 20 של הילי הודיה (near-loop או far-loop), ואם יש לכך משמעות לבחירה בין Zegfrovy לחלופות כמו zipalertinib.",
+      "evidence_level": "B",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43217860/",
+      "date_detected": "2026-12-21",
+      "last_verified": "2026-12-21"
+    },
+    {
       "id": "BNCT-BEVACIZUMAB-RECURRENT-DIPG-20261216",
       "priority": "WATCH",
       "is_new": true,

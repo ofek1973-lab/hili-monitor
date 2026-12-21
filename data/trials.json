@@ -4,9 +4,33 @@
     "last_updated": "2026-12-21",
     "schema_version": "1.0",
     "patient_rt_completed_approx": "2026-08-08",
-    "weeks_post_rt_at_last_run": 18
+    "weeks_post_rt_at_last_run": 19
   },
   "trials": [
+    {
+      "nct_id": "NCT08002969",
+      "title_he": "תאי CAR-T כפולים נגד EGFR ו-IL13Rα2, במתן לחללי המוח — לילדים ולצעירים עם גידולי מוח, כולל DMG",
+      "title_en": "Intraventricular EGFR/IL13Rα2 Pooled-CAR T Cells With Lymphodepletion for Children and Young Adults With Primary CNS Malignancies (City of Hope, Phase 1b/2)",
+      "phase": "Phase 1b/2",
+      "match_category": "follow",
+      "priority": "WATCH",
+      "score": 74,
+      "age_eligible": true,
+      "recruiting_status": "Not yet recruiting (estimated start 2027-11-05)",
+      "location_he": "ארצות הברית — City of Hope, דוארטה, קליפורניה",
+      "summary_he": "ניסוי חדש (נרשם ב-18 בדצמבר 2026) של תאי CAR-T שמכוונים גם ל-EGFR וגם ל-IL13Rα2, וניתנים ישירות לנוזל המוח דרך צנתר (intraventricular), כך שאין צורך לעבור את מחסום דם-מוח. מתאים לגליומה בדרגה גבוהה בילדים, כולל DMG/DIPG, באבחנה חדשה, בהישנות או בעמידות לטיפול. סף הגיל הוא 4 ומעלה. אפשר להיכנס אם יש שינוי גנטי ב-EGFR (תוצאה של בדיקה מולקולרית מאושרת מספיקה) או ביטוי גבוה של EGFR/IL13Rα2. מוטציית EGFR exon 20 של הילי הודיה עשויה לעמוד בדרישה הזו. ברשימת הקריטריונים לא מופיעה הדרישה לחלון זמן אחרי הקרינה ולא הוחרגו טיפולים קודמים. הניסוי עדיין לא מגייס, והגיוס צפוי להתחיל בנובמבר 2027.",
+      "key_inclusion": [
+        "Age ≥4 years at leukapheresis",
+        "Prior histologically-confirmed pediatric high-grade glioma (incl. DMG/DIPG), newly diagnosed, relapsed or refractory",
+        "EGFR gene altered (CAP/CLIA molecular test acceptable) or EGFR IHC H-score ≥100, and/or IL13Rα2 IHC H-score ≥50",
+        "Lansky/Karnofsky ≥60%; life expectancy >4 weeks",
+        "Willing to have Rickham/intraventricular catheter; programmable shunt if shunted"
+      ],
+      "egfr_note": "EGFR is a direct target and inclusion marker: 'EGFR molecular gene altered' qualifies. EGFR exon 20 insertion should meet this criterion — confirm with study team. Unlike ONC201, EGFR alteration here is an advantage, not a liability.",
+      "bbb_note": "Intraventricular delivery bypasses the BBB entirely.",
+      "action_he": "לעקוב. הגיוס צפוי להתחיל רק בנובמבר 2027. כדאי לשאול את האונקולוגית אם לשמור דוח מולקולרי מאושר (CLIA/CAP) שמתעד את ה-EGFR ex20ins ורקמה ארכיבית, למקרה שהניסוי יהיה רלוונטי בעתיד, למשל בהישנות. כדאי גם לבדוק מול City of Hope אם יש פתיחה מוקדמת או גישה מורחבת.",
+      "source_url": "https://clinicaltrials.gov/study/NCT08002969"
+    },
     {
       "nct_id": "NCT05009992",
       "title_short_he": "PNOC022 — ONC201 ± פקסאליסיב",
