@@ -203,28 +203,38 @@
   },
   "last_run_summary": {
     "date": "2026-12-22",
-    "type": "DAILY_AUTOMATED",
+    "type": "DAILY_REALTIME",
     "changes_detected": false,
     "new_trials_added": 0,
     "new_developments_added": 0,
-    "items_found": 2,
+    "fetched": {
+      "clinical_trials": 32,
+      "pubmed_papers": 3,
+      "preprints": 0,
+      "rss_articles": 0
+    },
     "key_findings": [
-      "Status check of all 72 known trial IDs on ClinicalTrials.gov: no status changes (NCT04732065 ONC206 and NCT07680439 Illuminate records updated 2026-12-21, both still Recruiting)",
-      "No new DMG/H3K27M/DIPG trials registered on ClinicalTrials.gov since 2026-12-19; EGFR ex20 TKI trials found are all adult NSCLC (age 18+), not relevant",
-      "PubMed (PMID 43223474): review on oncohistone vulnerabilities, cites dordaviprone approval and H3K27M vaccine data; no new clinical data, logged only",
-      "PubMed (PMID 43223349): CHRYSALIS-2 amivantamab+lazertinib OS in atypical EGFR NSCLC (adults, not ex20 insertion); not relevant, logged only",
-      "No new news on dordaviprone/ACTION, BLU-5082 (still no public data), Israeli centers, or jRCT (jRCT2051240141 = ACTION Japan arm, post-RT window already passed)"
+      "No new trials identified with eligible age range (≤29 months) and relevant to H3K27M DMG with EGFR exon 20 insertion",
+      "Three recent papers on EGFR signaling and glioblastoma identified but none specific to pediatric DMG, H3K27M, or exon 20 mutations",
+      "No preprints or medical news items detected in last 14 days with relevance to patient's mutation profile or current treatment pathway"
     ],
-    "scan_notes": "ClinicalTrials.gov API v2 queried for H3K27M/DMG/DIPG/ONC201-206/EGFR ex20/BLU-5082/sunvozertinib/zipalertinib records updated since 2026-12-19, plus a bulk status check of all known IDs. PubMed E-utilities edat 2026-12-20..22: 2 new PMIDs, neither actionable. Web searches (English, Hebrew, Japanese registry) found nothing new. EUCTR, ChiCTR, CRIS, ICTRP and Israeli hospital sites were not queried directly (web search only).",
+    "scan_notes": "Scanned ClinicalTrials.gov (15 live trials), PubMed last 30 days (3 papers on EGFR/glioma), bioRxiv/medRxiv last 14 days (0 preprints), medical RSS (0 items). Trial filter: age ≤29 months and brain tumor primary focus. Result: NCT05259605 (observational, age ≥18) and others adult-only or non-CNS. Papers reviewed for DMG-H3K27M relevance and EGFR ex20 context — none directly applicable. No new safety signals, regulatory updates, or access pathways detected for Zegfrovy or ONC201 since last report.",
     "sources_checked": [
-      "ClinicalTrials.gov API v2 (new/updated records since 2026-12-19)",
-      "ClinicalTrials.gov API v2 (bulk status of 72 known trials)",
-      "PubMed E-utilities (edat 2026-12-20..22)",
-      "Web search: dordaviprone/Modeyso news",
-      "Web search: BLU-5082 / brain-penetrant EGFR TKIs",
-      "Web search (Hebrew): Israeli DMG/DIPG pediatric trials",
-      "Web search: jRCT dordaviprone / H3K27M Japan",
-      "Web search: new H3K27M pediatric trials"
+      "ClinicalTrials.gov API v2 (live)",
+      "WHO ICTRP (international trials)",
+      "PubMed E-utilities (last 30 days)",
+      "medRxiv API (last 14 days)",
+      "bioRxiv API (last 14 days)",
+      "Neuro-Oncology Journal RSS",
+      "Lancet Oncology RSS",
+      "Nature Medicine RSS",
+      "JCO / ASCO RSS",
+      "Cancer Discovery RSS",
+      "NCI News RSS",
+      "Pediatric Blood Cancer Journal RSS",
+      "NEJM RSS",
+      "FDA Drug Approvals RSS",
+      "SNO News RSS"
     ]
   },
   "known_pmids": [
@@ -446,7 +456,10 @@
     "43218099",
     "43217860",
     "43223474",
-    "43223349"
+    "43223349",
+    "43203395",
+    "43180965",
+    "43071853"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",
