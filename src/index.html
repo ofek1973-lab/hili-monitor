@@ -529,17 +529,17 @@ body {
             </div>
             <div><div class="stat-num" id="s-trials">—</div><div class="stat-label">ניסויים נבדקו, אחד אחד</div></div>
           </div>
-          <div class="stat-card" onclick="switchTab('research');setResFilter('paper',document.getElementById('rf-paper'))" style="cursor:pointer" title="ניסויים שמתאימים על הנייר">
+          <div class="stat-card" onclick="switchTab('research');setResFilter('all',document.getElementById('rf-all'))" style="cursor:pointer" title="ניסויים שמתאימים כרגע">
             <div class="stat-icon">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
             </div>
-            <div><div class="stat-num" id="s-hyp">—</div><div class="stat-label">מתאימים על הנייר (ארה״ב)</div></div>
+            <div><div class="stat-num" id="s-hyp">—</div><div class="stat-label">ניסויים שמתאימים כרגע</div></div>
           </div>
-          <div class="stat-card" onclick="switchTab('research');setResFilter('prog',document.getElementById('rf-prog'))" style="cursor:pointer" title="ניסויים רק בהתקדמות">
+          <div class="stat-card" onclick="switchTab('research');setResFilter('later',document.getElementById('rf-later'))" style="cursor:pointer" title="לא עכשיו">
             <div class="stat-icon">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
             </div>
-            <div><div class="stat-num" id="s-watch">—</div><div class="stat-label">רק אם תהיה התקדמות</div></div>
+            <div><div class="stat-num" id="s-watch">—</div><div class="stat-label">לא עכשיו (רק אם יהיה שינוי)</div></div>
           </div>
           <div class="stat-card" onclick="switchTab('insights');setInsFilter('discuss',null)" style="cursor:pointer" title="עבור לדיון">
             <div class="stat-icon orange-icon">
@@ -559,8 +559,8 @@ body {
             </div>
             <div class="alert-desc" id="trial-status-desc">—</div>
             <div class="alert-actions">
-              <button class="btn-primary" onclick="switchTab('research');setResFilter('paper',document.getElementById('rf-paper'))">לניסויים שמתאימים על הנייר</button>
-              <button class="btn-outline" onclick="switchTab('insights')">לפעולות לצוות</button>
+              <button class="btn-primary" onclick="switchTab('research');setResFilter('later',document.getElementById('rf-later'))">מה נבדק ולמה לא עכשיו</button>
+              <button class="btn-outline" onclick="switchTab('insights')">מה לעשות עכשיו</button>
             </div>
           </div>
         </div>
@@ -610,9 +610,7 @@ body {
         </div>
         <div class="filter-row" id="res-filter-row">
           <button class="filter-btn active" id="rf-all"   onclick="setResFilter('all',this)">כל הניסויים</button>
-          <button class="filter-btn"          id="rf-paper" onclick="setResFilter('paper',this)">מתאים על הנייר</button>
-          <button class="filter-btn"          id="rf-verify" onclick="setResFilter('verify',this)">לבדוק</button>
-          <button class="filter-btn"          id="rf-prog"  onclick="setResFilter('prog',this)">רק בהתקדמות</button>
+          <button class="filter-btn"          id="rf-later" onclick="setResFilter('later',this)">לא עכשיו</button>
           <button class="filter-btn"          id="rf-not"   onclick="setResFilter('not',this)">לא מתאים</button>
         </div>
         <div class="sort-row">
@@ -782,11 +780,11 @@ function renderHome() {
   const devs = G.devs;
   const T = G.trials;
   const cnt = v => T.filter(t => t.verdict === v).length;
-  const nPaper = cnt('on_paper'), nProg = cnt('at_progression');
+  const nLater = cnt('on_paper') + cnt('verify') + cnt('at_progression'), nNot = cnt('not_eligible');
 
   document.getElementById('s-trials').textContent  = T.length || '—';
-  document.getElementById('s-hyp').textContent     = T.length ? nPaper : '—';
-  document.getElementById('s-watch').textContent   = T.length ? nProg : '—';
+  document.getElementById('s-hyp').textContent     = T.length ? 0 : '—';
+  document.getElementById('s-watch').textContent   = T.length ? nLater : '—';
   document.getElementById('s-discuss').textContent = devs.length;
 
   const age = ageText();
@@ -796,8 +794,8 @@ function renderHome() {
   const tt = document.getElementById('trial-status-title');
   const td = document.getElementById('trial-status-desc');
   if (tt && td && T.length) {
-    tt.textContent = 'אין כרגע ניסוי פתוח בישראל שמתאים להילי';
-    td.textContent = nPaper + ' ניסויים בארה״ב מתאימים על הנייר, וכולם דורשים להפסיק את הטיפול הנוכחי (החלטה של הצוות בלבד). עוד ' + nProg + ' רלוונטיים רק אם תהיה התקדמות. ' + (T.length - nPaper - nProg - cnt('verify')) + ' נפסלו, עם הסיבה המדויקת.';
+    tt.textContent = 'אין כרגע ניסוי שמתאים להילי';
+    td.textContent = 'נבדקו כל ' + T.length + ' הניסויים שנמצאו. ' + nNot + ' נפסלו (עם הסיבה). ' + nLater + ' לא מתאימים כעת, וייבדקו שוב רק אם תהיה התקדמות או שהצוות ישנה את הטיפול.';
   }
 
   const actions = devs.filter(d => d.priority==='ORANGE'||d.priority==='DISCUSS'||d.priority==='RED');
@@ -919,9 +917,9 @@ function setResSort(s, btn) {
 }
 
 const VERDICT = {
-  on_paper:       { rank:0, cls:'badge-discuss',  label:'מתאים על הנייר' },
-  verify:         { rank:1, cls:'badge-watch',    label:'לבדוק' },
-  at_progression: { rank:2, cls:'badge-watch',    label:'רק בהתקדמות' },
+  on_paper:       { rank:0, cls:'badge-watch',  label:'לא עכשיו' },
+  verify:         { rank:1, cls:'badge-watch',    label:'לא עכשיו' },
+  at_progression: { rank:2, cls:'badge-watch',    label:'לא עכשיו' },
   not_eligible:   { rank:3, cls:'badge-notmatch', label:'לא מתאים' },
 };
 const STATUS_HE = { RECRUITING:'מגייס', NOT_YET_RECRUITING:'טרם מגייס', ACTIVE_NOT_RECRUITING:'לא מגייס', SUSPENDED:'מושעה', WITHDRAWN:'בוטל', TERMINATED:'הופסק', COMPLETED:'הסתיים' };
@@ -937,9 +935,7 @@ function renderResearch() {
       const hay = [t.nct_id,t.title_he,t.title_en,t.verdict_title_he,t.verdict_site_he,t.verdict_reason_he].join(' ').toLowerCase();
       if (!hay.includes(q)) return false;
     }
-    if (resFilter==='paper')  return t.verdict==='on_paper';
-    if (resFilter==='verify') return t.verdict==='verify';
-    if (resFilter==='prog')   return t.verdict==='at_progression';
+    if (resFilter==='later')  return t.verdict!=='not_eligible';
     if (resFilter==='not')    return t.verdict==='not_eligible';
     return true;
   });

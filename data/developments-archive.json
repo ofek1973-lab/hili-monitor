@@ -2429,6 +2429,40 @@
       "is_new": false,
       "archived_on": "2026-12-23",
       "archive_reason": "איפוס 23.12.2026 — לא דורש פעולה קונקרטית, או נכלל בפריט פעולה חדש."
+    },
+    {
+      "is_new": false,
+      "category": "action",
+      "source_url_secondary": "https://clinicaltrials.gov/study/NCT04196413; https://clinicaltrials.gov/study/NCT04099797; https://clinicaltrials.gov/study/NCT07949448",
+      "date_published": "",
+      "date_detected": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "relevance_to_hili": {
+        "level": "confirmed",
+        "explanation": "נגזר מפרופיל הילי והטיפול הנוכחי"
+      },
+      "evidence_quality": {
+        "level": "see_limitation",
+        "details": ""
+      },
+      "bbb_assessment": {
+        "evidence": "n/a",
+        "details": ""
+      },
+      "id": "ACT-US-CART-DECISION",
+      "priority": "DISCUSS",
+      "title_he": "להחליט עם הצוות אם לשקול כלל ניסוי CAR-T בארה\"ב לפני התקדמות",
+      "what_changed": "4 ניסויים מתאימים להילי על הנייר (גיל, אבחנה, בלי צורך בהתקדמות), כולם בארה\"ב: Seattle B7-H3 (NCT04185038), Stanford GD2 (NCT04196413), Houston GAIL-B (NCT04099797), UNC B7-H3 (NCT07949448, עוד לא מגייס). חסם משותף: טיפול נוגד-סרטן בו-זמני ו/או חיסון/אימונותרפיה קודמים מחייבים הפסקה.",
+      "why_matters_bullets": [
+        "זו האפשרות היחידה שנמצאה שאינה תלויה בהתקדמות — אבל מחירה הפסקת הטיפול הנוכחי, והחלטה כזו היא רפואית בלבד",
+        "ב-Seattle נדרש מאגר Ommaya/Rickham; ב-UNC מוחרג DMG פונטי — צריך לברר אם יש מעורבות פונטית",
+        "5 ניסויים נוספים דורשים בירור מול הצוות או הניסוי (למשל CD200AR-L במיניאפוליס) — פירוט במסך \"מחקרים\""
+      ],
+      "action": "לשאול את הצוות: 1) האם בכלל לשקול ניסוי כזה לפני התקדמות, ולמה כן/לא. 2) האם יש מעורבות פונטית והאם גזע-מוח הוקרן. 3) האם אפשרי מאגר Ommaya/Rickham לצד השאנט. אם הצוות מעוניין — הפנייה לרכזי הניסוי דרכו.",
+      "key_limitation": "אין המלצה להפסיק טיפול כדי להתאים לניסוי. ניסויי שלב 1; יעילות לא הוכחה. נקראו קריטריונים רשומים בלבד.",
+      "source_url": "https://clinicaltrials.gov/study/NCT04185038",
+      "archived_on": "2026-12-23",
+      "archive_reason": "לא מומלץ: דורש הפסקת הטיפול הנוכחי ואין המלצה כזו. נכלל כרקע בתוכנית ההתקדמות."
     }
   ]
 }
