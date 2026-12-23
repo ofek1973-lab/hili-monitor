@@ -429,38 +429,37 @@
       "title_short_en": "ACT001 / CONNECT2110 Phase 2 — SickKids Toronto — newly diagnosed + recurrent H3K27-altered HGG",
       "phase": "Phase II",
       "sponsor": "Nationwide Children's Hospital (David Ziegler co-chair)",
-      "status": "Recruiting",
-      "match_category": "possible",
-      "priority": "ORANGE",
-      "match_score": 65,
+      "status": "Recruiting — Cohort B paused",
+      "match_category": "follow",
+      "priority": "WATCH",
+      "match_score": 40,
       "age_min_months": 12,
       "age_eligible": true,
       "location_he": "קנדה — SickKids טורונטו + Montreal Children's | אוסטרליה (Cancer Vic) | ניו זילנד (Starship, Auckland) | גרמניה (NCT Heidelberg)",
       "location_en": "Canada — SickKids Toronto + Montreal Children's; Australia (Cancer Vic/Peter MacCallum); New Zealand (Starship Auckland); Germany (NCT Heidelberg)",
       "nct_url": "https://clinicaltrials.gov/study/NCT06838676",
-      "relevant_cohort": "Cohort A — Newly diagnosed DIPG/H3K27-altered HGG",
+      "relevant_cohort": "Cohort B — progressive/recurrent or refractory H3K27-altered HGG (ENROLLMENT PAUSED)",
       "key_inclusion": [
-        "גיל ≥12 חודשים — הילי (4) עומדת",
-        "DIPG OR H3K27-altered HGG, newly diagnosed (Cohort A) OR progressive/refractory (Cohort B)",
-        "Cohort A: לאחר טיפול סטנדרטי (RT)",
-        "ACT001 875 mg/m² פה פעמיים ביום, מחזורים של 28 יום"
+        "גיל 12 חודשים–39 שנים — הילי עומדת",
+        "Cohort A: DIPG פונטיני בלבד, 28–35 יום לאחר ההקרנה",
+        "Cohort B: H3K27-altered HGG גם מחוץ לפונס, במחלה חוזרת/מתקדמת/עמידה — הגיוס מושהה"
       ],
       "key_exclusion": [
         "⚠️ אי-כשירות לבלוע כמוסות — לאמת עם PI",
         "⚠️ גרורות לפטומניגאליות",
         "מחלה אוטואימונית"
       ],
-      "eligibility_verdict": "POSSIBLE MATCH — newly diagnosed cohort, age eligible; requires travel to Toronto or Australia",
+      "eligibility_verdict": "NOT CURRENTLY ELIGIBLE — Cohort A is pontine DIPG only (28–35 days post-RT); Cohort B (extra-pontine) enrollment is paused",
       "eligibility_gaps": [
-        "האם Cohort A (newly diagnosed) כולל גידולים תלמיים (לא רק DIPG פונטיני)?",
-        "האם ניתן לבלוע ACT001 בגיל 4 (כמוסות)?",
-        "תאריך פתיחת אתר Montreal (ייתכן 'לא מגייס עדיין')"
+        "מתי ייפתח מחדש Cohort B?",
+        "האם ניתן ליטול ACT001 בגיל 4 (כמוסות)?"
       ],
-      "action_he": "ACT001 הוא מולקולה טבעית (נגזרת פרתנולייד) עם פעילות נגד NF-κB ותאי גזע סרטניים. לפנות ל-SickKids Toronto (Kelsey H. Troyer, Nationwide Children's — NCT06838676) לשאול: (1) Cohort A פתוח לגידולים תלמיים? (2) האם גיל 4 מתאים לנטילה פומית? (3) האם Montreal פתוח? לשקול לפני נסיעה לארה\"ב.",
+      "action_he": "לא מתאים כרגע: Cohort A מיועד ל-DIPG פונטיני בלבד, ו-Cohort B, שיכול להתאים לגידול תלמי בחזרת מחלה, מושהה. לעקוב אחר פתיחתו מחדש.",
       "contact": "Kelsey H. Troyer — Nationwide Children's Hospital (per NCT06838676)",
       "source_url": "https://clinicaltrials.gov/study/NCT06838676",
-      "is_new": true,
-      "date_detected": "2026-10-21"
+      "is_new": false,
+      "date_detected": "2026-10-21",
+      "last_verified": "2026-12-23"
     },
     {
       "nct_id": "NCT07501156",
@@ -734,7 +733,7 @@
       "age_eligible": false,
       "recruiting_status": "Recruiting",
       "location_he": "ארצות הברית",
-      "summary_he": "קרינה מטרוגנית (lutetium-177) למטרה PSMA בגליומות. מינימום גיל 18 שנים – לא עומד בגיל נוכחי (29 חודשים). רלוונטי עתידי: אם תגיע לגיל נוער עם מחלה פעילה או רצידיב.",
+      "summary_he": "קרינה מטרוגנית (lutetium-177) למטרה PSMA בגליומות. מינימום גיל 18 שנים – לא עומד בגיל נוכחי (4 שנים ו-7 חודשים). רלוונטי עתידי: אם תגיע לגיל נוער עם מחלה פעילה או רצידיב.",
       "key_inclusion": [
         "age ≥ 18 years",
         "glioma with PSMA expression"
@@ -817,7 +816,7 @@
       "age_eligible": false,
       "recruiting_status": "Recruiting",
       "location_he": "ארה״ב",
-      "summary_he": "Triapine (מעכב RNR) + RTX. גיל ≥18 שנים בלבד—מחוץ לטווח הגיל של פציינט (29 חודשים).",
+      "summary_he": "Triapine (מעכב RNR) + RTX. גיל ≥18 שנים בלבד—מחוץ לטווח הגיל של פציינט (4 שנים ו-7 חודשים).",
       "key_inclusion": [
         "גיל ≥18 שנים (לא משקי)"
       ],
@@ -857,7 +856,7 @@
       "age_eligible": false,
       "recruiting_status": "Recruiting",
       "location_he": "בריטניה, הולנד, גרמניה",
-      "summary_he": "ותיקול היא בת 29 חודשים; הניסוי דורש גיל ≥12 שנה. אך ולוטסידניב (IDH1 inhibitor) משנה היגיון אפיגנטי בגליומות דיפוזיות. אין התאמה גילית כרגע, אך עשוי להיות רלוונטי להתפתחויות עתידיות.",
+      "summary_he": "ותיקול היא בת 4 שנים ו-7 חודשים; הניסוי דורש גיל ≥12 שנה. אך ולוטסידניב (IDH1 inhibitor) משנה היגיון אפיגנטי בגליומות דיפוזיות. אין התאמה גילית כרגע, אך עשוי להיות רלוונטי להתפתחויות עתידיות.",
       "key_inclusion": [
         "גיל ≥12 שנים",
         "גליומה ממאירה",
@@ -874,40 +873,44 @@
       "phase": "Phase I/II",
       "match_category": "follow",
       "priority": "WATCH",
-      "score": 45,
+      "score": 60,
       "age_eligible": false,
       "recruiting_status": "Recruiting",
       "location_he": "ארצות הברית",
-      "summary_he": "NEO100 הוא inhibitor של pyruvate dehydrogenase kinase (PDHK); עשוי להשפיע על מטבוליזם לקטט בגליומות H3K27M. גיל מינימלי 5 שנים; ותיקול בת 29 חודשים עלולה שלא להיות מוכשרת כעת, אך מנגנון זה רלוונטי למחקרי אפיגנזה שנצפו (H3K27M-lactate metabolism).",
+      "summary_he": "NEO100 (perillyl alcohol מטוהר) הניתן בשאיפה דרך האף. פאזה 1b, מגייס בארה״ב (ברמינגהם ואורנג׳). מקבל במפורש DMG H3K27-altered, באבחנה חדשה או חוזרת, ואין ברשומה הגבלה לגידול פונטיני. הילי תעמוד בתנאי הגיל המינימלי (5) ב-6.5.2027. זהו ניסוי בטיחות ומינון, ללא הוכחת יעילות בילדים.",
       "key_inclusion": [
-        "גיל ≥5 שנים",
-        "גידולי מוח ממאירים",
-        "פדיאטריה"
+        "גיל 5–18 שנים",
+        "DMG H3K27-altered, אבחנה חדשה או חזרה",
+        "הפסקת טיפולים אנטי-סרטניים קודמים לפני ההתחלה (כ-4 שבועות או 5 זמני מחצית חיים, הקצר מביניהם)"
       ],
       "egfr_note": null,
-      "action_he": "עקוב; השקע בהבנת נתונים פדיאטריים על לקטט ומטבוליזם ב-DMG H3K27M",
-      "source_url": "https://clinicaltrials.gov/study/NCT06357377"
+      "action_he": "לעקוב לקראת מאי 2027. לשאול את הצוות אם הצטרפות תחייב הפסקת Zegfrovy, וכיצד זה משתלב עם ONC201.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06357377",
+      "age_eligible_from": "2027-05-06",
+      "bbb_note": "מתן דרך האף נועד לעקוף את מחסום הדם-מוח; הניסוי עצמו בודק אם התרופה מגיעה לגידול.",
+      "last_verified": "2026-12-23"
     },
     {
       "nct_id": "NCT07562971",
       "title_he": "Ultra-focused להפתיחת BBB ב-DMG פונטיני להגברת יעילות תרופה",
       "title_en": "Focused Ultrasound Blood-Brain Barrier Opening in Pontine DMG to Enhance Drug Delivery",
       "phase": "Phase I/II",
-      "match_category": "reasonable",
-      "priority": "ORANGE",
-      "score": 68,
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
+      "score": 25,
       "age_eligible": true,
       "recruiting_status": "NOT_YET_RECRUITING",
       "location_he": "הולנד",
-      "summary_he": "תהודה מוקדת לפתיחת BBB — טכנולוגיה לשיפור דיפוזיה של תרופות למוח. ותיקול הנמצאת ב-thalamus + brainstem עלולה להפיק תועלת משיפור חדירה של EGFR inhibitors או immunotherapy. גיל מינימלי 4 שנים; ותיקול בת 29 חודשים עדיין צעירה מדי, אך עקוב.",
+      "summary_he": "אולטרסאונד ממוקד לפתיחת מחסום הדם-מוח יחד עם temozolomide, באוטרכט (הולנד). תיקון מ-23.12.2026: בעבר נרשם בטעות שהילי צעירה מדי. היא עומדת בתנאי הגיל, אך הניסוי מיועד לגידול שמרכזו בגזע המוח ודורש התחלה עד 12 שבועות מסיום ההקרנה, חלון שכבר נסגר. פתיחה צפויה: ינואר 2027.",
       "key_inclusion": [
-        "גיל ≥4 שנים",
-        "DMG פונטיני או מיידליני",
-        "אפשרות טכנית של ultrasound"
+        "גיל ≥4 שנים — הילי עומדת בתנאי הגיל",
+        "DMG H3K27-altered שמרכזו בגזע המוח (פונטיני)",
+        "תחילת טיפול עד 12 שבועות מסיום ההקרנה"
       ],
       "egfr_note": "עשוי להגביר חדירת EGFR inhibitors או ONC206 דרך BBB; אך מכיוון שה-EGFR ex20 מפחיתה ONC201 efficacy, שיפור חדירה עלול שלא להיתן בעצמו)",
-      "action_he": "עקוב לעדכוני גיל וקוהורטות פדיאטריות; שקול התייעצות עם מרכז גל מוקדות בהולנד או יציאה גיאוגרפית",
-      "source_url": "https://clinicaltrials.gov/study/NCT07562971"
+      "action_he": "לא מתאים כרגע. לעקוב רק אם תיפתח קבוצה לגידולים תלמיים או לחזרת מחלה.",
+      "source_url": "https://clinicaltrials.gov/study/NCT07562971",
+      "last_verified": "2026-12-23"
     },
     {
       "nct_id": "NCT07767110",
@@ -956,21 +959,22 @@
       "title_he": "חיסון PEP-CMV ליעוד antigen CMV בגליומות ממאירות ילדים חדשות אבחנה ו-DIPG",
       "title_en": "PEP-CMV Vaccine Targeting CMV Antigen in Newly Diagnosed Pediatric HGG and DIPG",
       "phase": "Phase II",
-      "match_category": "reasonable",
-      "priority": "ORANGE",
-      "score": 65,
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
+      "score": 20,
       "age_eligible": true,
       "recruiting_status": "Recruiting",
       "location_he": "ארצות הברית",
-      "summary_he": "חיסון CMV-targeted immunotherapy. לא תלוי ישירות ב-EGFR או H3K27M mutations, אך עלול להיות שלם בחזית immune therapy ל-newly diagnosed ו-recurrent DMG. גיל מינימלי 3 שנים; ותיקול בת 29 חודשים צעירה מעט אבל קרובה לגבול.",
+      "summary_he": "חיסון PEP-CMV. תיקון מ-23.12.2026: בעבר נרשם בטעות שהילי צעירה מדי. היא עומדת בתנאי הגיל, אך קבוצת ה-HGG/DMG נסגרה ב-19.8.2026, והניסוי דורש הצטרפות עד 6 שבועות מסיום ההקרנה וללא טיפול קודם נוסף.",
       "key_inclusion": [
-        "גיל ≥3 שנים",
-        "HGG חדש אבחנה או DIPG/DMG",
-        "CMV seropositive (אפשר)"
+        "גיל ≥3 שנים — הילי עומדת בתנאי הגיל",
+        "קבוצת HGG/DMG (stratum II) נסגרה ב-19.8.2026",
+        "הצטרפות עד 6 שבועות מסיום ההקרנה, ללא טיפול קודם נוסף"
       ],
       "egfr_note": null,
-      "action_he": "בדוק אם קוהורטה פדיאטרית צעירה זמינה; בחן CMV status של ותיקול; שקול participation אם מגיל מתאים",
-      "source_url": "https://clinicaltrials.gov/study/NCT05096481"
+      "action_he": "לא מתאים כרגע. אין צורך בפנייה.",
+      "source_url": "https://clinicaltrials.gov/study/NCT05096481",
+      "last_verified": "2026-12-23"
     },
     {
       "nct_id": "NCT05768880",
@@ -1043,22 +1047,24 @@
       "title_he": "טיפול קילוני במעוקד לגליומה גבוהה דרגה אצל ילדים והצעירים",
       "title_en": "Targeted Pediatric High-Grade Glioma Therapy",
       "phase": "Phase II",
-      "match_category": "possible",
-      "priority": "DISCUSS",
-      "score": 72,
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
+      "score": 25,
       "age_eligible": true,
       "recruiting_status": "Recruiting",
       "location_he": "ניו זילנד, ארה״ב, בריטניה",
-      "summary_he": "ניסוי אפשרי לחולים ≥12 חודשים עם גליומה גבוהה דרגה, כולל קו אמצע. הילי גיל-תואם (29 חודשים). פרטים תיקיימ/עדכוניים מוגבלים בClinicalTrials.gov — דרוש יצור קשר ישיר לאתר הניסוי לברור: (א) קריטריוני הכללה מדוייקים (H3K27M?); (ב) מדינות משתתפות באישור גיאוגרפי; (ג) פתיחה בישראל או גישה בינלאומית.",
+      "summary_he": "TarGeT — ניסוי סינון גנטי המכוון לזרועות טיפול לפי מוטציות. נבדק מול הקריטריונים המלאים ב-23.12.2026: ההצטרפות אפשרית רק עד 21 יום מסיום ההקרנה וללא טיפול ממוקד קודם, ולכן אינו פתוח להילי.",
       "key_inclusion": [
-        "Age 12 months – 18 years",
-        "High-grade glioma (includes midline)",
-        "Stratification likely by molecular subtype"
+        "גיל 12 חודשים–39 שנים",
+        "HGG באבחנה חדשה",
+        "הצטרפות עד 21 יום לכל היותר מסיום ההקרנה",
+        "ללא טיפול אנטי-סרטני קודם מלבד ניתוח, הקרנה, temozolomide בזמן ההקרנה או bevacizumab"
       ],
       "egfr_note": "לא ידוע. דרוש תיאור מלא של אופציות טיפול.",
       "bbb_note": "אין נתונים חדשים. תלוי בתוכן הטיפול שיתבהר.",
-      "action_he": "פנה להנהלת הניסוי (Stanford/UCSF ROBIN Center) לברור אם הילי פוגעת בקריטריוני הכללה ואם ישראל במרשמת הארצות המשתתפות.",
-      "source_url": "https://clinicaltrials.gov/study/NCT05839379"
+      "action_he": "לא מתאים כרגע. אין צורך בפנייה.",
+      "source_url": "https://clinicaltrials.gov/study/NCT05839379",
+      "last_verified": "2026-12-23"
     },
     {
       "nct_id": "NCT06333899",
@@ -1138,7 +1144,7 @@
     },
     {
       "nct_id": "NCT05956821",
-      "title_he": "טיפול בגליומה תוך-קרנית חוזרת/עמידה בילדים מתחת לגיל 22",
+      "title_he": "cetuximab + bevacizumab בהזרקה תוך-עורקית לגליומה חוזרת/עמידה מתחת לגיל 22",
       "title_en": "Treatment of Relapsed/Refractory Intracranial Glioma in Patients Under 22 Years",
       "phase": "Not specified",
       "match_category": "follow",
@@ -1147,15 +1153,17 @@
       "age_eligible": true,
       "recruiting_status": "Recruiting",
       "location_he": "ארצות הברית",
-      "summary_he": "מחקר לטיפול בגליומות תוך-קרניות חוזרות בילדים עד גיל 22. הילי בגיל 29 חודשים (2.4 שנים) — עשויה להיות כשירה. עם זאת, לא ברור ממש מה הטיפולים הנבדקים ו/או האם קיימת ניסיון EGFR exon 20 או H3K27M ספציפי.",
+      "summary_he": "הזרקה חודשית ישירות לעורקי המוח (SIACI) של cetuximab (נוגדן נגד EGFR) ו-bevacizumab, במיאמי. מיועד למחלה חוזרת או עמידה בלבד. DMG תלמי אינו מופיע במפורש ברשימת האבחנות, ויש לברר זאת מול האתר.",
       "key_inclusion": [
-        "גיל עד 22 שנים",
-        "גליומה תוך-קרנית חוזרת או עמידה לתרופות"
+        "גיל 1–21 שנים",
+        "גליומה חוזרת או עמידה (GBM, אסטרוציטומה אנאפלסטית ועוד) או DIPG",
+        "ללא כימותרפיה ב-3 השבועות שלפני הטיפול"
       ],
-      "egfr_note": "לא מוזכר בפירוט מתי זמין בהרשמה; יש לבדוק ישירות",
-      "bbb_note": "לא מוזכר בתיאור המחקר",
-      "action_he": "בדוק בהפניית הגדול — האם מחקר זה מכסה טיפולים דומים או חלופיים לאלה שהילי כבר מקבלת; אם כן, האם יכול להיות רלוונטי בשלב חוזרות עתידי",
-      "source_url": "https://clinicaltrials.gov/study/NCT05956821"
+      "egfr_note": "cetuximab מכוון ל-EGFR, אך יעילותו מול EGFR exon 20 insertion ב-DMG לא הוכחה.",
+      "bbb_note": "מתן תוך-עורקי נועד להעלות את ריכוז התרופה במוח; אין ברשומה נתוני ריכוז בגידול.",
+      "action_he": "רלוונטי רק במקרה של חזרה או התקדמות. אז לשאול את האתר במיאמי אם DMG תלמי מתקבל.",
+      "source_url": "https://clinicaltrials.gov/study/NCT05956821",
+      "last_verified": "2026-12-23"
     },
     {
       "nct_id": "NCT06894225",
@@ -1168,7 +1176,7 @@
       "age_eligible": false,
       "recruiting_status": "Recruiting",
       "location_he": "סינגפור",
-      "summary_he": "מחקר ACT001 (likely compound שונה מ-ONC201) בגליובלסטומה חוזרת עם תיקייה EGFR. הילי בגיל 29 חודשים — לא עומדת בקריטריון גיל מינימום 21 שנים. משמעותי: קיום מחקר ממוקד ב-EGFR-altered glioblastoma, אך עבור ילדים בגיל מבוגר בלבד.",
+      "summary_he": "מחקר ACT001 (likely compound שונה מ-ONC201) בגליובלסטומה חוזרת עם תיקייה EGFR. הילי בגיל 4 שנים ו-7 חודשים — לא עומדת בקריטריון גיל מינימום 21 שנים. משמעותי: קיום מחקר ממוקד ב-EGFR-altered glioblastoma, אך עבור ילדים בגיל מבוגר בלבד.",
       "key_inclusion": [
         "גיל ≥21 שנים",
         "גליובלסטומה חוזרת עם EGFR alteration"

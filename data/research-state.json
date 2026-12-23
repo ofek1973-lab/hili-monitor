@@ -77,7 +77,9 @@
     "NCT07455045",
     "NCT06000787",
     "NCT01106794",
-    "NCT08002969"
+    "NCT08002969",
+    "NCT07630974",
+    "NCT06941272"
   ],
   "known_development_ids": [
     "PNOC022-SHEBA",
@@ -150,7 +152,8 @@
     "DMG-MICROENV-20261216",
     "5-ALA-PDT-H3K27M-20261001",
     "EGFR-IL13RA2-CART-COH-NCT08002969-20261221",
-    "EGFR-EX20-NMA-BRAIN-METS-20261218"
+    "EGFR-EX20-NMA-BRAIN-METS-20261218",
+    "DORDAVIPRONE-JAPAN-APPROVAL-20261113"
   ],
   "trial_statuses": {
     "NCT05009992": "Recruiting — frontline window closed; Cohort 6 is now DNX-2401; NOT ELIGIBLE for new enrollment (checked 2026-12-14)",
@@ -167,7 +170,7 @@
     "NCT07584499": "Recruiting (verified 2026-10-26) — for relapse only, China",
     "NCT04732065": "Recruiting",
     "NCT04808245": "Completed (2026-12-14)",
-    "NCT06838676": "Recruiting — SickKids Toronto (new 2026)",
+    "NCT06838676": "Recruiting — Cohort A pontine DIPG only (28–35 d post-RT); Cohort B (extra-pontine relapse) ENROLLMENT PAUSED; NOT ELIGIBLE now (checked 2026-12-23)",
     "NCT07501156": "Not yet recruiting (estimated 2027, China)",
     "NCT07796061": "Recruiting (opened 2026-12-04) — LIKELY NOT ELIGIBLE (prior targeted therapy excluded)",
     "NCT07076498": "Recruiting — NOT ELIGIBLE (4–8 wk post-RT window passed ~2026-10-03)",
@@ -199,42 +202,41 @@
     "NCT07949071": "Recruiting (UF) — recurrent pHGG only; non-pontine midline eligible (checked 2026-12-15)",
     "NCT04978727": "Recruiting (COG SurVaxM) — progressive/relapsed HGG or newly diagnosed pontine DIPG; relapse only (checked 2026-12-15)",
     "NCT07455045": "Recruiting (China) — adults 18–70 only; DLL3 ADC incl. post-RT DMG cohort; NOT ELIGIBLE (checked 2026-12-16)",
-    "NCT08002969": "Not yet recruiting (first posted 2026-12-18; est. start 2027-11-05; City of Hope) — age ≥4, EGFR-altered eligible, relapse/refractory allowed"
+    "NCT08002969": "Not yet recruiting (first posted 2026-12-18; est. start 2027-11-05; City of Hope) — age ≥4, EGFR-altered eligible, relapse/refractory allowed",
+    "NCT07630974": "Recruiting incl. Sheba, Schneider, Rambam (I-DXd, B7-H3) — NOT ELIGIBLE: primary CNS tumors excluded (checked 2026-12-23)",
+    "NCT06941272": "Recruiting incl. Sheba, Rambam (HER3-DXd) — NOT ELIGIBLE: RMS/hepatoblastoma only (checked 2026-12-23)",
+    "NCT07562971": "Not yet recruiting (Utrecht, est. Jan 2027) — NOT ELIGIBLE: brainstem-centered only, ≤12 wk post-RT (checked 2026-12-23)",
+    "NCT05096481": "Recruiting — NOT ELIGIBLE: HGG stratum closed 2026-08-19, ≤6 wk post-RT (checked 2026-12-23)",
+    "NCT05839379": "Recruiting — NOT ELIGIBLE: enrollment ≤21 d post-RT, no prior targeted therapy (checked 2026-12-23)",
+    "NCT06357377": "Recruiting (US) — intranasal NEO100, H3K27-altered DMG new or recurrent, age ≥5: age-eligible from 2027-05-06 (checked 2026-12-23)",
+    "NCT05956821": "Recruiting (Miami) — intra-arterial cetuximab+bevacizumab, relapsed/refractory only (checked 2026-12-23)"
   },
   "last_run_summary": {
     "date": "2026-12-23",
-    "type": "DAILY_REALTIME",
-    "changes_detected": false,
+    "type": "DAILY_AUTOMATED",
+    "changes_detected": true,
     "new_trials_added": 0,
-    "new_developments_added": 0,
-    "fetched": {
-      "clinical_trials": 32,
-      "pubmed_papers": 4,
-      "preprints": 0,
-      "rss_articles": 0
-    },
+    "new_developments_added": 1,
+    "items_found": 14,
     "key_findings": [
-      "No new trials identified with eligible age criteria (≤29 months) or specific relevance to H3K27M DMG with EGFR exon 20 insertion in thalamic location",
-      "Recent papers on brain-penetrating nanomedicine and BBB-targeting approaches are preclinical/computational — no new human clinical data applicable to current treatment",
-      "No new regulatory, access, or clinical safety developments detected for Zegfrovy or ONC201 since last review"
+      "Japan: Modeyso (dordaviprone/ONC201) launched 2026-11-13 for diffuse midline glioma; not previously in the dashboard (added)",
+      "Age correction: entries described the patient as ~29 months; actual age is 4 years 7 months. Text corrected in trials.json and developments.json, and affected trials re-reviewed",
+      "NEO100 (NCT06357377, US): accepts H3K27-altered DMG, min age 5 — age-eligible from 2027-05-06",
+      "NCT06838676 ACT001: extra-pontine cohort (B) enrollment paused; NCT05096481, NCT05839379 and NCT07562971 re-reviewed as not eligible (post-RT windows and/or closed or pontine-only cohorts)",
+      "No new DMG trials and no overall status changes among the 72 previously known trials; two pediatric ADC trials at Israeli sites (NCT07630974, NCT06941272) do not accept DMG"
     ],
-    "scan_notes": "Scanned: ClinicalTrials.gov live registry (15 trials), PubMed (last 30 days, 4 papers), bioRxiv/medRxiv (last 14 days, 0 preprints), medical RSS (0 items). Result: 15 trials reviewed — all either adult-only populations (min_age ≥18 years) or non-CNS indications (ONC201 trials in ovarian/endometrial cancer, colorectal prevention; GD2 CAR-T trials in neuroblastoma/solid tumors but no thalamic midline glioma cohort). PubMed papers are nanomedicine delivery methods (computational design, polymeric carriers) — hypothesis-level, no human efficacy data. No preprints published in past 14 days. No medical news items. Conclusion: No actionable new clinical information.",
+    "scan_notes": "Second scan of the day (an earlier automated run was at 11:07 UTC). ClinicalTrials.gov: bulk status of 72 known IDs, records updated since 2026-12-19, and recruiting/not-yet-recruiting pediatric trials with Israeli sites. PubMed edat 2026-12-19..23: 5 new PMIDs, none actionable (43230383 = in-vitro HDAC-inhibitor nanoparticles in DMG neurospheres). BLU-5082: no public data found. EUCTR, ChiCTR, CRIS, UMIN, ICTRP, jRCT and Israeli hospital sites were not queried directly (web search only for Europe, Japan and Israel). Japanese label full text not read.",
     "sources_checked": [
-      "ClinicalTrials.gov API v2 (live)",
-      "WHO ICTRP (international trials)",
-      "PubMed E-utilities (last 30 days)",
-      "medRxiv API (last 14 days)",
-      "bioRxiv API (last 14 days)",
-      "Neuro-Oncology Journal RSS",
-      "Lancet Oncology RSS",
-      "Nature Medicine RSS",
-      "JCO / ASCO RSS",
-      "Cancer Discovery RSS",
-      "NCI News RSS",
-      "Pediatric Blood Cancer Journal RSS",
-      "NEJM RSS",
-      "FDA Drug Approvals RSS",
-      "SNO News RSS"
+      "ClinicalTrials.gov API v2 (72 known trials)",
+      "ClinicalTrials.gov API v2 (updates since 2026-12-19)",
+      "ClinicalTrials.gov API v2 (Israeli sites, pediatric)",
+      "PubMed E-utilities (edat 2026-12-19..23)",
+      "Web search: dordaviprone/ACTION",
+      "Web search: BLU-5082 / EGFR exon 20 TKIs",
+      "Web search (Hebrew): Israeli DMG trials",
+      "Web search (Japanese): PMDA/jRCT dordaviprone",
+      "Nikkan Yakugyo (Japan launch report)",
+      "Web search: European centers / PNOC / SNO"
     ]
   },
   "known_pmids": [
@@ -463,7 +465,12 @@
     "43181172",
     "43115062",
     "43171729",
-    "43197120"
+    "43197120",
+    "43230383",
+    "43229551",
+    "43228874",
+    "43225622",
+    "43224235"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",
