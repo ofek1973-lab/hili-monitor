@@ -477,7 +477,7 @@ body {
             <button class="profile-arrow">‹</button>
             <div class="profile-info">
               <div class="profile-name">הילי הודיה</div>
-              <div class="profile-age">גיל: שנים ו-5 חודשים</div>
+              <div class="profile-age" id="home-age">גיל: —</div>
               <div class="profile-badge">
                 DMG H3K27-altered
                 <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
@@ -496,7 +496,7 @@ body {
                 </div>
                 <div>
                   <div class="treatment-name">ONC201 (Dordaviprone)</div>
-                  <div class="treatment-sub">הזמן – טרם התחיל</div>
+                  <div class="treatment-sub">מתחיל – דצמבר 2026</div>
                 </div>
               </div>
               <div class="treatment-pill active">
@@ -508,59 +508,65 @@ body {
                   <div class="treatment-sub">פעיל – בשימוש בפועל</div>
                 </div>
               </div>
+              <div class="treatment-pill pending">
+                <div class="treatment-icon orange">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2"><path d="M12 2v6m0 0l-3 3m3-3l3 3M5 22h14M8 22v-6a4 4 0 0 1 8 0v6"/></svg>
+                </div>
+                <div>
+                  <div class="treatment-name">חיסוני פפטידים</div>
+                  <div class="treatment-sub">מתחיל – סוג ולוח זמנים: לאמת מול הצוות</div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
 
         <!-- Stats -->
         <div class="stats-row">
-          <div class="stat-card" onclick="switchTab('research')" style="cursor:pointer" title="עבור למחקרים">
+          <div class="stat-card" onclick="switchTab('research');setResFilter('all',document.getElementById('rf-all'))" style="cursor:pointer" title="כל הניסויים שנבדקו">
             <div class="stat-icon">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>
             </div>
-            <div><div class="stat-num" id="s-trials">—</div><div class="stat-label">ניסויים קליניים</div></div>
+            <div><div class="stat-num" id="s-trials">—</div><div class="stat-label">ניסויים נבדקו, אחד אחד</div></div>
           </div>
-          <div class="stat-card" onclick="switchTab('insights')" style="cursor:pointer" title="עבור לתובנות">
+          <div class="stat-card" onclick="switchTab('research');setResFilter('paper',document.getElementById('rf-paper'))" style="cursor:pointer" title="ניסויים שמתאימים על הנייר">
             <div class="stat-icon">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
             </div>
-            <div><div class="stat-num" id="s-hyp">—</div><div class="stat-label">כיווני חקירה</div></div>
+            <div><div class="stat-num" id="s-hyp">—</div><div class="stat-label">מתאימים על הנייר (ארה״ב)</div></div>
           </div>
-          <div class="stat-card" onclick="switchTab('tracking')" style="cursor:pointer" title="עבור למעקב">
+          <div class="stat-card" onclick="switchTab('research');setResFilter('prog',document.getElementById('rf-prog'))" style="cursor:pointer" title="ניסויים רק בהתקדמות">
             <div class="stat-icon">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
             </div>
-            <div><div class="stat-num" id="s-watch">—</div><div class="stat-label">במעקב מחקרי</div></div>
+            <div><div class="stat-num" id="s-watch">—</div><div class="stat-label">רק אם תהיה התקדמות</div></div>
           </div>
           <div class="stat-card" onclick="switchTab('insights');setInsFilter('discuss',null)" style="cursor:pointer" title="עבור לדיון">
             <div class="stat-icon orange-icon">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
             </div>
-            <div><div class="stat-num" id="s-discuss" style="color:var(--orange)">—</div><div class="stat-label">לדיון עם הצוות הרפואי</div></div>
+            <div><div class="stat-num" id="s-discuss" style="color:var(--orange)">—</div><div class="stat-label">פעולות לדיון עם הצוות</div></div>
           </div>
         </div>
 
-        <!-- PNOC alert -->
+        <!-- Trials status -->
         <div class="alert-banner">
-          <div class="alert-icon">⚠️</div>
+          <div class="alert-icon">ℹ️</div>
           <div class="alert-content">
             <div class="alert-title">
-              <span class="badge-urgent">דורש אימות</span>
-              PNOC022 – חלון גיוס מוערך 01.11.2026
+              <span class="badge-watch">מצב ניסויים</span>
+              <span id="trial-status-title">—</span>
             </div>
-            <div class="alert-desc">ניסוי Phase II/III (ONC201 ± paxalisib) בשיבא ובשערי צדק, יש לאמת זמינות וגיוס (Cohort 6).</div>
+            <div class="alert-desc" id="trial-status-desc">—</div>
             <div class="alert-actions">
-              <button class="btn-outline" onclick="openPanelById('PNOC022-SHEBA')">לפרטים</button>
-              <button class="btn-primary" onclick="addTrack('PNOC022-SHEBA')">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-                הוסף למעקב
-              </button>
+              <button class="btn-primary" onclick="switchTab('research');setResFilter('paper',document.getElementById('rf-paper'))">לניסויים שמתאימים על הנייר</button>
+              <button class="btn-outline" onclick="switchTab('insights')">לפעולות לצוות</button>
             </div>
           </div>
         </div>
 
         <!-- Top insight tiles -->
-        <div class="section-title">תובנות מרכזיות</div>
+        <div class="section-title">מה לעשות עכשיו</div>
         <div class="insights-row" id="home-insights-row"></div>
 
         <!-- New from scan -->
@@ -573,8 +579,8 @@ body {
       <!-- ══════════ INSIGHTS ══════════ -->
       <div class="screen" id="screen-insights">
         <button class="btn-back" onclick="switchTab('home')">← חזרה לבית</button>
-        <div class="screen-title">תובנות</div>
-        <div class="screen-subtitle">פיתוחים מחקריים ורפואיים רלוונטיים, מסווגים לפי עדיפות</div>
+        <div class="screen-title">מה לעשות</div>
+        <div class="screen-subtitle">פעולות קונקרטיות לדיון עם הצוות הרפואי</div>
         <div class="filter-row" id="ins-filter-row">
           <button class="filter-btn active" onclick="setInsFilter('all',this)">הכל</button>
           <button class="filter-btn" onclick="setInsFilter('discuss',this)">לדיון</button>
@@ -597,30 +603,29 @@ body {
       <div class="screen" id="screen-research">
         <button class="btn-back" onclick="switchTab('home')">← חזרה לבית</button>
         <div class="screen-title">מחקרים</div>
-        <div class="screen-subtitle">ניסויים קליניים מחקרים ללוות, עם סינון וחיפוש</div>
+        <div class="screen-subtitle">כל ניסוי נקרא מול הקריטריונים הרשומים שלו. לא החלטה רפואית</div>
         <div class="search-wrap">
           <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
           <input class="search-input" id="res-search" type="text" placeholder="חפש לפי שם, NCT/PMID או מדינה" oninput="renderResearch()">
         </div>
         <div class="filter-row" id="res-filter-row">
-          <button class="filter-btn active" id="rf-all"        onclick="setResFilter('all',this)">כל הניסויים</button>
-          <button class="filter-btn"          id="rf-reasonable" onclick="setResFilter('reasonable',this)">התאמה סבירה</button>
-          <button class="filter-btn"          id="rf-possible"   onclick="setResFilter('possible',this)">אפשרית</button>
-          <button class="filter-btn"          id="rf-watch"      onclick="setResFilter('watch',this)">מעקב</button>
-          <button class="filter-btn"          id="rf-not"        onclick="setResFilter('not',this)">לא מתאים</button>
+          <button class="filter-btn active" id="rf-all"   onclick="setResFilter('all',this)">כל הניסויים</button>
+          <button class="filter-btn"          id="rf-paper" onclick="setResFilter('paper',this)">מתאים על הנייר</button>
+          <button class="filter-btn"          id="rf-verify" onclick="setResFilter('verify',this)">לבדוק</button>
+          <button class="filter-btn"          id="rf-prog"  onclick="setResFilter('prog',this)">רק בהתקדמות</button>
+          <button class="filter-btn"          id="rf-not"   onclick="setResFilter('not',this)">לא מתאים</button>
         </div>
         <div class="sort-row">
           <span class="sort-label">מיין:</span>
-          <button class="sort-btn active" id="sb-relevance" onclick="setResSort('relevance',this)">רלוונטיות</button>
-          <button class="sort-btn" id="sb-date" onclick="setResSort('date',this)">תאריך</button>
-          <button class="sort-btn" id="sb-status" onclick="setResSort('status',this)">סטטוס</button>
+          <button class="sort-btn active" id="sb-relevance" onclick="setResSort('relevance',this)">התאמה</button>
+          <button class="sort-btn" id="sb-status" onclick="setResSort('status',this)">סטטוס גיוס</button>
           <button class="sort-btn" id="sb-location" onclick="setResSort('location',this)">מיקום</button>
         </div>
         <div class="research-layout">
           <div class="research-main">
             <div class="trials-table">
               <div class="table-head">
-                <div>שם</div><div>סטטוס</div><div>שלב</div><div>מיקום</div><div>עדכון</div>
+                <div>ניסוי</div><div>התאמה</div><div>שלב</div><div>מיקום</div><div>גיוס</div>
               </div>
               <div id="res-rows"></div>
             </div>
@@ -657,7 +662,7 @@ body {
           <div class="profile-grid">
             <div class="profile-cell"><div class="profile-cell-label">שם</div><div class="profile-cell-value">הילי הודיה שמואל</div></div>
             <div class="profile-cell"><div class="profile-cell-label">תאריך לידה</div><div class="profile-cell-value">06.05.2022</div></div>
-            <div class="profile-cell"><div class="profile-cell-label">גיל נוכחי</div><div class="profile-cell-value">~4 שנים ו-5 חודשים</div></div>
+            <div class="profile-cell"><div class="profile-cell-label">גיל נוכחי</div><div class="profile-cell-value" id="profile-age-val">—</div></div>
             <div class="profile-cell"><div class="profile-cell-label">מוסד מטפל</div><div class="profile-cell-value">שיבא, תל השומר</div></div>
           </div>
         </div>
@@ -668,6 +673,7 @@ body {
             <div class="profile-cell"><div class="profile-cell-label">אבחנה</div><div class="profile-cell-value">DMG H3K27-altered WHO Grade 4</div></div>
             <div class="profile-cell"><div class="profile-cell-label">מיקום גידול</div><div class="profile-cell-value">תלמוס ימין + גזע מוח + מיד-בריין</div></div>
             <div class="profile-cell"><div class="profile-cell-label">הקרנה</div><div class="profile-cell-value">54 Gy / 30 פרקציות, הסתיים 08.08.2026</div></div>
+            <div class="profile-cell"><div class="profile-cell-label">טיפול נוכחי</div><div class="profile-cell-value">ONC201 + Zegfrovy + חיסוני פפטידים (מתחיל דצמ׳ 2026; סוג החיסון לאמת מול הצוות)</div></div>
             <div class="profile-cell"><div class="profile-cell-label">VP Shunt</div><div class="profile-cell-value">CERTAS, הושתל 19.06.2026</div></div>
           </div>
         </div>
@@ -696,7 +702,7 @@ let resFilter = 'all';
 let resSort   = 'relevance';
 let insFilter = 'all';
 let openPanelId = null;
-const TRACK_KEY = 'hili_track_v3';
+const TRACK_KEY = 'hili_track_v4';
 let tracking = {};
 
 /* ═══════════════════════════════════════
@@ -753,54 +759,80 @@ function updateTopBar() {
 /* ═══════════════════════════════════════
    HOME
 ═══════════════════════════════════════ */
+const BIRTH_Y = 2022, BIRTH_M = 5;
+function ageText() {
+  const n = new Date();
+  let m = (n.getFullYear() - BIRTH_Y) * 12 + (n.getMonth() + 1 - BIRTH_M);
+  if (m < 0) m = 0;
+  const y = Math.floor(m / 12), r = m % 12;
+  return y + ' שנים ו-' + r + ' חודשים';
+}
+
+function prioBadge(d) {
+  if (d.is_new) return '<span class="badge-new">חדש</span>';
+  if (d.priority==='RED') return '<span class="badge-urgent">דחוף</span>';
+  if (d.priority==='ORANGE') return '<span class="badge-urgent">לעשות עכשיו</span>';
+  if (d.priority==='DISCUSS') return '<span class="badge-discuss">לדיון עם הצוות</span>';
+  return '<span class="badge-watch">להכנה</span>';
+}
+
+function openInsFromHome(id) { switchTab('insights'); openInsPanel(id); }
+
 function renderHome() {
   const devs = G.devs;
-  const discuss = devs.filter(d => d.priority==='ORANGE'||d.priority==='DISCUSS'||d.priority==='RED');
-  const watch   = devs.filter(d => d.priority==='WATCH'||d.priority==='MONITOR');
-  const trialCt = G.trials.length || G.state.known_trial_ids?.length || 48;
-  const hypCt   = G.hyps.length || 20;
+  const T = G.trials;
+  const cnt = v => T.filter(t => t.verdict === v).length;
+  const nPaper = cnt('on_paper'), nProg = cnt('at_progression');
 
-  document.getElementById('s-trials').textContent  = trialCt;
-  document.getElementById('s-hyp').textContent     = hypCt;
-  document.getElementById('s-watch').textContent   = watch.length;
-  document.getElementById('s-discuss').textContent = discuss.length;
+  document.getElementById('s-trials').textContent  = T.length || '—';
+  document.getElementById('s-hyp').textContent     = T.length ? nPaper : '—';
+  document.getElementById('s-watch').textContent   = T.length ? nProg : '—';
+  document.getElementById('s-discuss').textContent = devs.length;
 
-  // Insight tiles (top 3, skip PNOC022)
-  const tiles = discuss.filter(d => d.id !== 'PNOC022-SHEBA').slice(0, 3);
+  const age = ageText();
+  const ha = document.getElementById('home-age'); if (ha) ha.textContent = 'גיל: ' + age;
+  const pa = document.getElementById('profile-age-val'); if (pa) pa.textContent = age;
+
+  const tt = document.getElementById('trial-status-title');
+  const td = document.getElementById('trial-status-desc');
+  if (tt && td && T.length) {
+    tt.textContent = 'אין כרגע ניסוי פתוח בישראל שמתאים להילי';
+    td.textContent = nPaper + ' ניסויים בארה״ב מתאימים על הנייר, וכולם דורשים להפסיק את הטיפול הנוכחי (החלטה של הצוות בלבד). עוד ' + nProg + ' רלוונטיים רק אם תהיה התקדמות. ' + (T.length - nPaper - nProg - cnt('verify')) + ' נפסלו, עם הסיבה המדויקת.';
+  }
+
+  const actions = devs.filter(d => d.priority==='ORANGE'||d.priority==='DISCUSS'||d.priority==='RED');
   const insRow = document.getElementById('home-insights-row');
-  insRow.innerHTML = tiles.map(d => `
-    <div class="insight-card" onclick="switchTab('insights')">
+  insRow.innerHTML = actions.slice(0, 4).map(d => `
+    <div class="insight-card" onclick="openInsFromHome('${d.id}')">
       <div class="insight-body">
         <div class="insight-header">
           <span class="insight-name">${d.title_he || d.id}</span>
-          <span class="badge-discuss">לדיון</span>
+          ${prioBadge(d)}
         </div>
-        <div class="insight-desc">${(d.what_changed||'').slice(0,90)}${(d.what_changed||'').length>90?'…':''}</div>
       </div>
       <div class="insight-arrow">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
       </div>
     </div>
-  `).join('') + (discuss.length > 3 ? `<div style="text-align:center;padding:8px 0"><button class="btn-back" onclick="switchTab('insights')" style="margin:0">← ראה את כל התובנות (${discuss.length})</button></div>` : '');
+  `).join('') + (devs.length > 4 ? `<div style="text-align:center;padding:8px 0"><button class="btn-back" onclick="switchTab('insights')" style="margin:0">← כל הפעולות (${devs.length})</button></div>` : '');
 
-  // New from scan (max 2 items)
   const allNew  = devs.filter(d => d.is_new);
-  const newDevs = allNew.slice(0, 2);
   const titleEl = document.getElementById('home-new-title');
   const listEl  = document.getElementById('home-new-list');
   if (allNew.length) {
-    titleEl.innerHTML = `חדש מהסריקה <span style="background:var(--teal-bg);color:#006064;border-radius:10px;padding:2px 8px;font-size:0.65rem;font-weight:700;margin-right:5px">${allNew.length}</span>`;
+    titleEl.innerHTML = 'חדש מהסריקה <span style="background:var(--teal-bg);color:#006064;border-radius:10px;padding:2px 8px;font-size:0.65rem;font-weight:700;margin-right:5px">' + allNew.length + '</span>';
     titleEl.style.display = '';
     listEl.style.display  = '';
-    listEl.innerHTML = newDevs.map(d => `
-      <div class="new-item" onclick="openPanelById('${d.id}')">
+    listEl.innerHTML = allNew.slice(0, 3).map(d => `
+      <div class="new-item" onclick="openInsFromHome('${d.id}')">
         <div class="new-item-dot"></div>
         <div>
           <div class="new-item-title"><span class="badge-new">חדש</span>${d.title_he||d.id}</div>
-          ${d.what_changed?`<div class="new-item-sub">${d.what_changed.slice(0,70)}…</div>`:''}
         </div>
-      </div>
-    `).join('') + (allNew.length > 2 ? `<div class="new-item" onclick="switchTab('insights');setInsFilter('new',document.querySelector('#ins-filter-row .filter-btn:nth-child(4)'))"><div class="new-item-dot" style="background:var(--text-light)"></div><div><div class="new-item-title" style="color:var(--text-mid)">ראה עוד ${allNew.length - 2} חדשים →</div></div></div>` : '');
+      </div>`).join('');
+  } else {
+    titleEl.style.display = 'none';
+    listEl.style.display = 'none';
   }
 }
 
@@ -830,15 +862,10 @@ function renderInsights() {
   if (!items.length) { el.innerHTML='<div style="padding:30px;text-align:center;color:var(--text-mid)">אין פריטים</div>'; return; }
 
   el.innerHTML = items.map(d => {
-    const badge = d.is_new ? `<span class="badge-new">חדש</span>` :
-                  (d.priority==='RED') ? `<span class="badge-urgent">דחוף</span>` :
-                  (d.priority==='ORANGE'||d.priority==='DISCUSS') ? `<span class="badge-discuss">לדיון</span>` :
-                  `<span class="badge-watch">מעקב</span>`;
-    const sub = (d.what_changed||'').slice(0,85).replace(/\n/g,' ');
+    const badge = prioBadge(d);
     return `<div class="ins-row" onclick="openInsPanel('${d.id}')">
       <div style="flex:1;min-width:0">
-        <div class="ins-row-title">${d.title_he||d.id}</div>
-        <div class="ins-row-sub">${sub}${(d.what_changed||'').length>85?'…':''}</div>
+        <div class="ins-row-title" style="white-space:normal">${d.title_he||d.id}</div>
       </div>
       ${badge}
       <div class="ins-row-arrow"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg></div>
@@ -850,10 +877,7 @@ function openInsPanel(id) {
   openInsPanelId = id;
   const d = G.devs.find(x=>x.id===id);
   if (!d) return;
-  const badge = d.is_new ? `<span class="badge-new">חדש</span>` :
-                (d.priority==='RED') ? `<span class="badge-urgent">דחוף</span>` :
-                (d.priority==='ORANGE'||d.priority==='DISCUSS') ? `<span class="badge-discuss">לדיון</span>` :
-                `<span class="badge-watch">מעקב</span>`;
+  const badge = prioBadge(d);
   const bullets = (d.why_matters_bullets||[]).map(b=>`<li style="margin-bottom:4px">${b}</li>`).join('');
   document.getElementById('ins-panel-body').innerHTML = `
     <div style="margin-bottom:8px">${badge}</div>
@@ -894,119 +918,80 @@ function setResSort(s, btn) {
   renderResearch();
 }
 
+const VERDICT = {
+  on_paper:       { rank:0, cls:'badge-discuss',  label:'מתאים על הנייר' },
+  verify:         { rank:1, cls:'badge-watch',    label:'לבדוק' },
+  at_progression: { rank:2, cls:'badge-watch',    label:'רק בהתקדמות' },
+  not_eligible:   { rank:3, cls:'badge-notmatch', label:'לא מתאים' },
+};
+const STATUS_HE = { RECRUITING:'מגייס', NOT_YET_RECRUITING:'טרם מגייס', ACTIVE_NOT_RECRUITING:'לא מגייס', SUSPENDED:'מושעה', WITHDRAWN:'בוטל', TERMINATED:'הופסק', COMPLETED:'הסתיים' };
+const statusHe = t => { const k=(t.verdict_status_en||t.recruiting_status||'').trim().split(/[\s(]/)[0].toUpperCase(); return STATUS_HE[k] || (t.verdict_status_en||'—').slice(0,12); };
+const trialTitle = t => t.verdict_title_he || t.title_he || t.title_en || t.nct_id;
+const trialBadge = t => { const v = VERDICT[t.verdict] || { cls:'badge-watch', label:'—' }; return '<span class="'+v.cls+'">'+v.label+'</span>'; };
+
 function renderResearch() {
   const q = (document.getElementById('res-search')?.value||'').toLowerCase().trim();
-  let items = G.devs.filter(d => {
+  let items = G.trials.filter(t => {
+    if (!t.verdict) t.verdict = t.match_category==='not_eligible' ? 'not_eligible' : 'verify';
     if (q) {
-      const hay = [d.id,d.title_he,d.title_en,d.nct_id,d.location,d.what_changed].join(' ').toLowerCase();
+      const hay = [t.nct_id,t.title_he,t.title_en,t.verdict_title_he,t.verdict_site_he,t.verdict_reason_he].join(' ').toLowerCase();
       if (!hay.includes(q)) return false;
     }
-    if (resFilter==='reasonable') return (d.match_score||0)>=70;
-    if (resFilter==='possible')   return (d.match_score||0)>=40 && (d.match_score||0)<70;
-    if (resFilter==='watch')      return d.priority==='WATCH'||d.priority==='MONITOR';
-    if (resFilter==='not')        return d.eligibility_status?.includes('NOT') || (d.match_score||50)<25;
+    if (resFilter==='paper')  return t.verdict==='on_paper';
+    if (resFilter==='verify') return t.verdict==='verify';
+    if (resFilter==='prog')   return t.verdict==='at_progression';
+    if (resFilter==='not')    return t.verdict==='not_eligible';
     return true;
   });
-
+  const vr = t => (VERDICT[t.verdict]||{rank:9}).rank;
   items = [...items].sort((a,b) => {
-    if (resSort==='date')     return (b.date_detected||'').localeCompare(a.date_detected||'');
-    if (resSort==='location') return (a.location||'').localeCompare(b.location||'');
-    if (resSort==='status') {
-      const rank = x => x.priority==='RED'?0:x.priority==='ORANGE'||x.priority==='DISCUSS'?1:x.is_new?2:3;
-      return rank(a)-rank(b);
-    }
-    return ((b.match_score||50) - (a.match_score||50)) || 0;
+    if (resSort==='location') return (a.verdict_site_he||'').localeCompare(b.verdict_site_he||'');
+    if (resSort==='status')   return statusHe(a).localeCompare(statusHe(b));
+    return (vr(a)-vr(b)) || ((b.score||0)-(a.score||0));
   });
 
   const rows = document.getElementById('res-rows');
   if (!items.length) { rows.innerHTML='<div style="padding:30px;text-align:center;color:var(--text-mid)">אין תוצאות</div>'; return; }
-
-  rows.innerHTML = items.map(d => {
-    const badge   = devBadge(d);
-    const dateStr = (d.date_detected||'').slice(5).replace('-','.');
-    const phase   = extractPhase(d.technical_details||'');
-    const loc     = (d.location||'—').slice(0,18);
-    const sel     = openPanelId===d.id ? ' selected' : '';
+  rows.innerHTML = items.map(t => {
+    const sel = openPanelId===t.nct_id ? ' selected' : '';
     return `
-      <div class="table-row${sel}" onclick="openPanelById('${d.id}')">
-        <div><div class="table-name">${d.title_he||d.title_en||d.id}</div><div class="table-nct">${d.nct_id||d.id}</div></div>
-        <div>${badge}</div>
-        <div class="table-phase">${phase}</div>
-        <div class="table-location">${loc}</div>
-        <div class="table-date">${dateStr}</div>
-      </div>
-    `;
+      <div class="table-row${sel}" onclick="openTrialPanel('${t.nct_id}')">
+        <div><div class="table-name">${trialTitle(t)}</div><div class="table-nct">${t.nct_id}</div></div>
+        <div>${trialBadge(t)}</div>
+        <div class="table-phase">${(t.phase||'—').replace('Phase ','')}</div>
+        <div class="table-location">${(t.verdict_site_he||t.location_he||'—').slice(0,22)}</div>
+        <div class="table-date">${statusHe(t)}</div>
+      </div>`;
   }).join('');
 }
 
-function devBadge(d) {
-  if (d.id==='PNOC022-SHEBA') return `<span class="badge-urgent">דורש אימות</span>`;
-  if (d.is_new) return `<span class="badge-new">חדש</span>`;
-  if (d.priority==='RED') return `<span class="badge-urgent">דחוף</span>`;
-  if (d.priority==='ORANGE'||d.priority==='DISCUSS') return `<span class="badge-discuss">לדיון</span>`;
-  if (d.eligibility_status?.includes('NOT')) return `<span class="badge-notmatch">לא מתאים</span>`;
-  return `<span class="badge-watch">מעקב</span>`;
-}
-
-function extractPhase(txt) {
-  const m = txt.match(/Phase\s+[\dI\/]+/i);
-  return m ? m[0] : '—';
-}
-
 function openPanelById(id) {
-  // If triggered from home, switch to research first
-  const rs = document.getElementById('screen-research');
-  if (!rs.classList.contains('active')) {
-    switchTab('research');
-    setTimeout(() => _openPanel(id), 80);
-  } else {
-    _openPanel(id);
-  }
+  if (G.trials.find(t=>t.nct_id===id)) {
+    const rs = document.getElementById('screen-research');
+    if (!rs.classList.contains('active')) { switchTab('research'); setTimeout(()=>openTrialPanel(id), 80); }
+    else openTrialPanel(id);
+  } else openInsFromHome(id);
 }
 
-function _openPanel(id) {
+function openTrialPanel(id) {
   openPanelId = id;
-  const d = G.devs.find(x=>x.id===id);
-  if (!d) return;
-  const panel = document.getElementById('res-panel');
-  panel.classList.add('open');
-
-  const badge = devBadge(d);
-  const ph = extractPhase(d.technical_details||'');
-  const checks = parseChecks(d.eligibility_notes||'');
-
+  const t = G.trials.find(x=>x.nct_id===id);
+  if (!t) return;
+  document.getElementById('res-panel').classList.add('open');
+  const blockers = (t.verdict_blockers_he||[]).map(b=>`<div class="panel-check"><span class="check-n">!</span> ${b}</div>`).join('');
   document.getElementById('panel-body').innerHTML = `
-    <div style="margin-bottom:8px">${badge}</div>
-    <div class="panel-title">${d.title_he||d.id}</div>
-    <div class="panel-nct">${d.nct_id||d.id}</div>
-    <div style="font-size:0.73rem;color:var(--text-mid);margin-top:4px">${ph}${d.age_eligibility?' | '+d.age_eligibility:''}</div>
-    <div class="panel-desc">${(d.what_changed||'').slice(0,200)}${(d.what_changed||'').length>200?'…':''}</div>
-
-    ${checks.length ? `
-      <div class="panel-section-label">הערכת התאמה ראשונית</div>
-      ${checks.map(c=>`<div class="panel-check"><span class="${c.ok==='yes'?'check-y':c.ok==='no'?'check-n':'check-u'}">${c.ok==='yes'?'✓':c.ok==='no'?'✗':'?'}</span> ${c.label}</div>`).join('')}
-    ` : ''}
-
-    ${d.key_limitation?`<div class="panel-section-label">מגבלות</div><div style="font-size:0.7rem;color:var(--text-mid);line-height:1.4">${d.key_limitation.slice(0,200)}…</div>`:''}
-
-    ${d.action?`<div class="panel-section-label">פעולה</div><div class="panel-note">${d.action.slice(0,200)}</div>`:''}
-
+    <div style="margin-bottom:8px">${trialBadge(t)}</div>
+    <div class="panel-title">${trialTitle(t)}</div>
+    <div class="panel-nct">${t.nct_id}</div>
+    <div style="font-size:0.73rem;color:var(--text-mid);margin-top:4px">${t.phase||''} | ${t.verdict_site_he||''} | ${statusHe(t)}</div>
+    <div class="panel-section-label">למה</div>
+    <div class="panel-desc">${t.verdict_reason_he||''}</div>
+    ${blockers?`<div class="panel-section-label">חסמים / לבדוק</div>${blockers}`:''}
+    <div style="font-size:0.64rem;color:var(--text-light);margin-top:12px">נקרא מול ClinicalTrials.gov ב-${t.verified_on||'—'}. אינו החלטה רפואית.</div>
     <div class="panel-actions">
-      ${d.source_url?`<button class="btn-panel-out" onclick="window.open('${d.source_url}','_blank')">פתח מקור</button>`:`<button class="btn-panel-out" disabled>אין מקור</button>`}
-      <button class="btn-panel-pri" onclick="addTrack('${d.id}')">+ הוסף למעקב</button>
-    </div>
-  `;
+      <button class="btn-panel-out" onclick="window.open('${t.verdict_source_url||('https://clinicaltrials.gov/study/'+t.nct_id)}','_blank')">פתח ב-ClinicalTrials.gov</button>
+    </div>`;
   renderResearch();
-}
-
-function parseChecks(notes) {
-  if (!notes) return [];
-  const res = [];
-  notes.split(/[.\n]/).forEach(seg => {
-    const m = seg.match(/^([^:✅❓🚫]+):\s*(✅|❓|🚫)/);
-    if (m) res.push({ label: m[1].trim(), ok: m[2]==='✅'?'yes':m[2]==='🚫'?'no':'unk' });
-  });
-  return res;
 }
 
 function closePanel() {
@@ -1076,7 +1061,7 @@ function renderTrackList() {
     const tr = tracking[d.id]||{status:'new'};
     const status = tr.status||'new';
     const name = (d.title_he||d.id).slice(0,50);
-    const act = (d.action||'').slice(0,60);
+    const act = (d.action||'').slice(0,70);
     const dt = (tr.date||'').slice(2).replace(/-/g,'.');
     const ci = CKEYS.indexOf(status);
     const nextKey = CKEYS[ci+1];
@@ -1107,7 +1092,7 @@ function renderTrackList() {
 }
 
 function openTrackPanel(id) {
-  openPanelById(id);
+  switchTab('insights'); openInsPanel(id);
 }
 
 function renderKanban() {

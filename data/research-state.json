@@ -3,7 +3,8 @@
     "description": "Tracks what has been seen before — used for change detection in daily runs",
     "last_full_scan": "2026-12-23",
     "next_scheduled_scan": "2026-12-24",
-    "scan_type": "DAILY_AUTOMATED"
+    "scan_type": "DAILY_AUTOMATED",
+    "last_manual_review": "2026-12-23"
   },
   "known_trial_ids": [
     "NCT05009992",
@@ -153,7 +154,18 @@
     "5-ALA-PDT-H3K27M-20261001",
     "EGFR-IL13RA2-CART-COH-NCT08002969-20261221",
     "EGFR-EX20-NMA-BRAIN-METS-20261218",
-    "DORDAVIPRONE-JAPAN-APPROVAL-20261113"
+    "DORDAVIPRONE-JAPAN-APPROVAL-20261113",
+    "TREATMENT-UPDATE-20261223",
+    "CART-US-OPTIONS-20261223",
+    "PNOC007-DEXAMETHASONE-VACCINE-20261223",
+    "SNO2026-ACTION-NO-RESULTS-20261223",
+    "B7H3-UNC-NCT07949448-20261223",
+    "ACT-MRI-ADC-MONITORING",
+    "ACT-DOCUMENT-REGIMEN",
+    "ACT-EGFR-INSERTION-LOCATION",
+    "ACT-MEDICAL-DOSSIER",
+    "ACT-US-CART-DECISION",
+    "ACT-PROGRESSION-PLAN"
   ],
   "trial_statuses": {
     "NCT05009992": "Recruiting — frontline window closed; Cohort 6 is now DNX-2401; NOT ELIGIBLE for new enrollment (checked 2026-12-14)",

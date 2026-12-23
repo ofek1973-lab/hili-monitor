@@ -4,7 +4,9 @@
     "last_updated": "2026-12-23",
     "schema_version": "1.0",
     "patient_rt_completed_approx": "2026-08-08",
-    "weeks_post_rt_at_last_run": 19
+    "weeks_post_rt_at_last_run": 19,
+    "reviewed_line_by_line": "2026-12-23",
+    "verdict_note": "verdict מבוסס על קריטריוני ClinicalTrials.gov ב-23.12.2026 מול פרופיל הילי; לא החלטה רפואית."
   },
   "trials": [
     {
@@ -18,7 +20,7 @@
       "age_eligible": true,
       "recruiting_status": "Not yet recruiting (estimated start 2027-11-05)",
       "location_he": "ארצות הברית — City of Hope, דוארטה, קליפורניה",
-      "summary_he": "ניסוי חדש (נרשם ב-18 בדצמבר 2026) של תאי CAR-T שמכוונים גם ל-EGFR וגם ל-IL13Rα2, וניתנים ישירות לנוזל המוח דרך צנתר (intraventricular), כך שאין צורך לעבור את מחסום דם-מוח. מתאים לגליומה בדרגה גבוהה בילדים, כולל DMG/DIPG, באבחנה חדשה, בהישנות או בעמידות לטיפול. סף הגיל הוא 4 ומעלה. אפשר להיכנס אם יש שינוי גנטי ב-EGFR (תוצאה של בדיקה מולקולרית מאושרת מספיקה) או ביטוי גבוה של EGFR/IL13Rα2. מוטציית EGFR exon 20 של הילי הודיה עשויה לעמוד בדרישה הזו. ברשימת הקריטריונים לא מופיעה הדרישה לחלון זמן אחרי הקרינה ולא הוחרגו טיפולים קודמים. הניסוי עדיין לא מגייס, והגיוס צפוי להתחיל בנובמבר 2027.",
+      "summary_he": "ניסוי CAR-T של City of Hope (EGFR + IL13Rα2, מתן לחדרי המוח). גיל ≥4 ומוטציית EGFR היא קריטריון כניסה. עוד לא מגייס (התחלה משוערת 5.11.2027). ב-DMG חדש מותר לטפל רק 2–16 שבועות אחרי סיום ההקרנה, אחרת עוברים לזרוע הישנות שדורשת התקדמות. נדרשת הפסקה של שבועיים מטיפול ממוקד קודם; השאנט חייב להיות ניתן לתכנות.",
       "key_inclusion": [
         "Age ≥4 years at leukapheresis",
         "Prior histologically-confirmed pediatric high-grade glioma (incl. DMG/DIPG), newly diagnosed, relapsed or refractory",
@@ -29,7 +31,22 @@
       "egfr_note": "EGFR is a direct target and inclusion marker: 'EGFR molecular gene altered' qualifies. EGFR exon 20 insertion should meet this criterion — confirm with study team. Unlike ONC201, EGFR alteration here is an advantage, not a liability.",
       "bbb_note": "Intraventricular delivery bypasses the BBB entirely.",
       "action_he": "לעקוב. הגיוס צפוי להתחיל רק בנובמבר 2027. כדאי לשאול את האונקולוגית אם לשמור דוח מולקולרי מאושר (CLIA/CAP) שמתעד את ה-EGFR ex20ins ורקמה ארכיבית, למקרה שהניסוי יהיה רלוונטי בעתיד, למשל בהישנות. כדאי גם לבדוק מול City of Hope אם יש פתיחה מוקדמת או גישה מורחבת.",
-      "source_url": "https://clinicaltrials.gov/study/NCT08002969"
+      "source_url": "https://clinicaltrials.gov/study/NCT08002969",
+      "verified_on": "2026-12-23",
+      "verdict": "at_progression",
+      "verdict_title_he": "CAR-T נגד EGFR ו-IL13Rα2 לחדרי המוח (City of Hope)",
+      "verdict_site_he": "דוארטה, קליפורניה, ארה\"ב",
+      "verdict_status_en": "NOT_YET_RECRUITING (est. start 2027-11-05)",
+      "verdict_reason_he": "גיל ≥4 ו-\"EGFR molecular gene altered\" עומדים בקריטריון, אבל ב-DMG חדש מותר לטפל רק \"within 2-16 weeks after completion of standard radiation\"; אחרת עוברים לזרוע הישנות שדורשת \"definitive radiographic progression\". הניסוי עוד לא מגייס.",
+      "verdict_blockers_he": [
+        "חלון 2–16 שבועות אחרי הקרינה כבר נסגר (כ-19–20 שבועות)",
+        "נדרשת התקדמות ב-MRI",
+        "הפסקה של שבועיים מטיפול ממוקד קודם",
+        "שאנט חייב להיות ניתן לתכנות וניתן לסגירה ל-2 שעות",
+        "בדיקת EGFR צריכה להיות CAP/CLIA",
+        "עדיין לא מגייס; אתר יחיד"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT08002969"
     },
     {
       "nct_id": "NCT05009992",
@@ -38,8 +55,8 @@
       "phase": "Phase II/III",
       "sponsor": "Pacific Pediatric Neuro-Oncology Consortium (PNOC)",
       "status": "Recruiting",
-      "match_category": "follow",
-      "priority": "WATCH",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "match_score": 30,
       "age_min": 2,
       "age_max": 39,
@@ -74,7 +91,20 @@
       "action_he": "אין פעולה דחופה. לוודא מול הצוות בשיבא שאין הרשמה קיימת, ולחזור לבדוק רק במקרה של התקדמות.",
       "contact": "Sheba Medical Center PNOC022 coordinator; Pacific Pediatric Neuro-Oncology Consortium",
       "source_url": "https://clinicaltrials.gov/study/NCT05009992",
-      "last_verified": "2026-12-14"
+      "last_verified": "2026-12-14",
+      "verified_on": "2026-12-23",
+      "verdict": "not_eligible",
+      "verdict_title_he": "PNOC022 — ONC201 עם paxalisib או DNX-2401 ל-DMG",
+      "verdict_site_he": "ישראל: שיבא (תל השומר), שערי צדק (ירושלים); וגם ארה\"ב, הולנד, שווייץ, אוסטרליה, ניו זילנד",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "Cohort 6 (תלמוס/פונס אחרי הקרנה) דורש \"within 4-14 weeks of completion of radiation\" — הילי כ-20 שבועות; Cohort 5 מוציא \"Thalamic and cerebellar H3K27M mutant DMG\"; Cohorts 1–4 \"NO LONGER ENROLLING\". גם \"currently receiving other anti-cancer agents\" פוסל.",
+      "verdict_blockers_he": [
+        "חלון הקרינה נסגר",
+        "Cohort 5 מוציא תלמוס",
+        "הטיפול הנוכחי (ONC201 + Zegfrovy)",
+        "Cohort 7 רק פונס"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT05009992"
     },
     {
       "nct_id": "NCT05476939",
@@ -83,8 +113,8 @@
       "phase": "Phase II",
       "sponsor": "Gustave Roussy / French Collaborative",
       "status": "Recruiting (frontline only — NOT post-RT)",
-      "match_category": "follow",
-      "priority": "WATCH",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "match_score": 25,
       "key_limitation_critical": "🚫 לא ישים בשלב הנוכחי: BIOMEDE 2.0 מגייס חולים לפני תחילת ה-RT או במהלכה — לא לאחריה. החולה סיימה RT ~אוגוסט 2026. ניסוי זה אינו ישים.",
       "age_min_months": 6,
@@ -113,7 +143,19 @@
       "eligibility_gaps": [],
       "action_he": "🚫 אין פעולה נדרשת כעת. ניסוי זה מגייס לפני/במהלך ה-RT הסטנדרטי (Frontline). מאז השלמת ה-RT (~אוגוסט 2026) הניסוי לא ישים. לא לפנות.",
       "contact": "BIOMEDE 2.0 coordinating center: Gustave Roussy, Villejuif, France",
-      "source_url": "https://clinicaltrials.gov/study/NCT05476939"
+      "source_url": "https://clinicaltrials.gov/study/NCT05476939",
+      "verified_on": "2026-12-23",
+      "verdict": "not_eligible",
+      "verdict_title_he": "BIOMEDE 2.0 — ONC201 מול אוורולימוס ב-DIPG/DMG",
+      "verdict_site_he": "אירופה (בלגיה, דנמרק, פינלנד, צרפת, יוון, נורבגיה, ספרד, שוודיה); אין אתר בישראל",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "נרשמים באבחנה, לפני הקרינה: \"no prior chemotherapy for the present cancer; no prior cerebral radiation therapy\", וכל טיפול נוגד-סרטן מחוץ לפרוטוקול אסור. הילי כבר סיימה הקרנה וקיבלה טיפול מחוץ לניסוי.",
+      "verdict_blockers_he": [
+        "הקרינה כבר בוצעה מחוץ לניסוי",
+        "טיפול נוגד-סרטן בו-זמני אסור",
+        "אין אתר בישראל"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT05476939"
     },
     {
       "nct_id": "NCT05580562",
@@ -122,8 +164,8 @@
       "phase": "Phase III",
       "sponsor": "Chimerix",
       "status": "Recruiting (US enrollment paused during NDA review; verify globally)",
-      "match_category": "possible",
-      "priority": "ORANGE",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "match_score": 83,
       "age_min": "≥10 ק\"ג (ללא סף גיל — גיל 4 כשיר)",
       "age_eligible": true,
@@ -155,7 +197,18 @@
         "האם ישראל היא אתר גיוס פעיל?"
       ],
       "action_he": "📞 אתרים ישראליים — לפנות מיידית: שיבא: Orit.Savyon@sheba.health.gov.il (03-530-9022) | שניידר: tehilatan@clalit.org.il (03-9253669) | רמב\"ם: n_tuma@rambam.health.gov.il (04-7774718) | הדסה: matan29@hadassah.org.il (02-6778854) | סורוקה: AdiMAA@clalit.org.il (08-6403021). לשאול: (1) האם חלון 2-6 שבועות חמור — קיימת גמישות? (2) גידול תלמי (לא DIPG) כשיר? (3) ⚠️ EGFR exon 20 insertion — האם ידוע על עמידות ONC201?",
-      "source_url": "https://clinicaltrials.gov/study/NCT05580562"
+      "source_url": "https://clinicaltrials.gov/study/NCT05580562",
+      "verified_on": "2026-12-23",
+      "verdict": "not_eligible",
+      "verdict_title_he": "ACTION — ONC201 מול פלסבו אחרי הקרנה (שלב 3)",
+      "verdict_site_he": "ישראל: שיבא, סורוקה, רמב\"ם, הדסה עין כרם, רבין, שניידר, איכילוב; וגם ארה\"ב, אירופה, יפן ועוד",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "נדרש \"Completed radiotherapy within 2 to 6 weeks prior to randomization\" — עברו כ-20 שבועות; וגם \"Dordaviprone (ONC201) or ONC206 at any time\" מוחרג, והילי מתחילה ONC201 מחוץ לניסוי.",
+      "verdict_blockers_he": [
+        "חלון 2–6 שבועות אחרי RT נסגר",
+        "חשיפה ל-ONC201 פוסלת"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT05580562"
     },
     {
       "nct_id": "NCT04196413",
@@ -194,7 +247,21 @@
       ],
       "action_he": "לפנות ל-Ashley Jacobs (patients <26 yr) בLPCH-Stanford לשאול: האם DMG תלמי ימין עם H3K27M כשיר לפרוטוקול? מה הליך ה-pre-screening?",
       "contact": "Ashley Jacobs (patients under age 26) at Lucile Packard Children's Hospital",
-      "source_url": "https://clinicaltrials.gov/study/NCT04196413"
+      "source_url": "https://clinicaltrials.gov/study/NCT04196413",
+      "verified_on": "2026-12-23",
+      "verdict": "on_paper",
+      "verdict_title_he": "CAR-T נגד GD2 ב-DMG (Stanford)",
+      "verdict_site_he": "סטנפורד, קליפורניה, ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "גיל 2–60, H3K27M DMG, \"At least 4 weeks following completion of standard upfront radiation\" ו\"Thalamic DMG is permitted\" בשלב ההרחבה — על הנייר מתאימה. dordaviprone מותר כטיפול קודם אבל חייבים להפסיקו \"at least 5 half-lives prior to enrollment\".",
+      "verdict_blockers_he": [
+        "הפסקת ONC201 (5 זמני מחצית חיים) ו-3 שבועות מטיפול מערכתי כמו Zegfrovy",
+        "הדרה: \"Prior immunomodulatory therapy, except for checkpoint inhibitor\" — חיסוני פפטידים עלולים להיחשב; לברר מול הניסוי",
+        "סטרואידים מעל רמה פיזיולוגית פוסלים",
+        "זיהום שאנט: מותר רק אם \"responding to treatment and clinically stable\"",
+        "נסיעה וגישה בארה\"ב"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT04196413"
     },
     {
       "nct_id": "NCT06305910",
@@ -232,7 +299,19 @@
         "האם ניתן לגייס מחוץ לחלון 14-30 יום? יש לשאול PI"
       ],
       "action_he": "לאמת תאריך RT מדויק. אם חלון לא עבר — פנייה דחופה. אם עבר — ניסוי זה אינו ישים.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06305910"
+      "source_url": "https://clinicaltrials.gov/study/NCT06305910",
+      "verified_on": "2026-12-23",
+      "verdict": "verify",
+      "verdict_title_he": "CD200AR-L וחיסון ליזט גידול ל-DMG חדש או הישנות HGG",
+      "verdict_site_he": "מיניאפוליס, ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Patients cannot enroll until they are a minimum of 14 days and preferably within 30 days from the last dose of radiation\" — ה-30 יום מנוסח כהעדפה ולא כהדרה קשיחה, ולכן לא ניתן לפסול רק על זה. נדרש גם \"Minimum of 28 days since last dose of any targeted therapy..., immunotherapy\" — הטיפול הנוכחי חוסם עד הפסקה.",
+      "verdict_blockers_he": [
+        "לברר מול הניסוי אם הוא מקבל חולה 20 שבועות אחרי RT",
+        "28 ימים מטיפול ממוקד/אימונותרפיה/חיסון",
+        "אתר יחיד בארה\"ב"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06305910"
     },
     {
       "nct_id": "NCT04943848",
@@ -241,8 +320,8 @@
       "phase": "Phase I",
       "sponsor": "US Academic",
       "status": "Recruiting",
-      "match_category": "follow",
-      "priority": "WATCH",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "match_score": 55,
       "age_min_months": 12,
       "age_eligible": true,
@@ -269,7 +348,18 @@
         "האם חלון הזמן 42-70 ימים post-RT תואם לתאריכים?"
       ],
       "action_he": "לבדוק עם PI האם age escalation עבר לגיל <12. אם כן — לשקול גיוס.",
-      "source_url": "https://clinicaltrials.gov/study/NCT04943848"
+      "source_url": "https://clinicaltrials.gov/study/NCT04943848",
+      "verified_on": "2026-12-23",
+      "verdict": "not_eligible",
+      "verdict_title_he": "DIPGVax עם checkpoint ל-DIPG/DMG חדש",
+      "verdict_site_he": "אורנג' קאונטי, שיקגו, בוסטון, ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"C1D1 must be within 42 days to 70 days post radiation\" ו-\"Subjects who have received any cancer therapy except for radiation\" מוחרגים.",
+      "verdict_blockers_he": [
+        "חלון 6–10 שבועות אחרי RT נסגר",
+        "טיפול סרטני נוסף פוסל"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT04943848"
     },
     {
       "nct_id": "NCT04185038",
@@ -278,8 +368,8 @@
       "phase": "Phase I",
       "sponsor": "Seattle Children's Hospital",
       "status": "Recruiting",
-      "match_category": "follow",
-      "priority": "WATCH",
+      "match_category": "possible",
+      "priority": "ORANGE",
       "match_score": 52,
       "age_min": 1,
       "age_max": 26,
@@ -302,7 +392,20 @@
       ],
       "eligibility_verdict": "NOT IMMEDIATELY APPLICABLE — for progression/recurrence setting",
       "action_he": "לשמור למעקב — לשקול בעת התקדמות. ה-B7-H3 CAR-T מוביל לניסוי ILLUMINATE (NCT07680439) הפיבוטלי.",
-      "source_url": "https://clinicaltrials.gov/study/NCT04185038"
+      "source_url": "https://clinicaltrials.gov/study/NCT04185038",
+      "verified_on": "2026-12-23",
+      "verdict": "on_paper",
+      "verdict_title_he": "CAR-T נגד B7-H3 לחדרי המוח ב-DIPG/DMG (Seattle)",
+      "verdict_site_he": "סיאטל, וושינגטון, ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "גיל 1–26 ו-\"diagnosis of DIPG or DMG at any time point following completion of standard therapy\" — מתאימה על הנייר גם בלי התקדמות. הדרה: \"Receiving any anti-cancer agents or chemotherapy\".",
+      "verdict_blockers_he": [
+        "נדרש \"CNS reservoir catheter, such as an Ommaya or Rickham\" — לשאול נוירוכירורג איך זה מתיישב עם השאנט",
+        "הטיפול הנוכחי (ONC201, Zegfrovy, חיסונים) חוסם עד הפסקה (7 ימים מכימו/ביולוגי)",
+        "זיהום שאנט: \"active severe infection\" פוסל",
+        "נסיעה בארה\"ב"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT04185038"
     },
     {
       "nct_id": "NCT07680439",
@@ -311,8 +414,8 @@
       "phase": "Phase II (Pivotal)",
       "sponsor": "BrainChild Bio",
       "status": "Recruiting (verified 2026-10-28) — actual start 2026-09-04; open: Atlanta, Philadelphia, Seattle; not yet: LA, Chicago, Columbus",
-      "match_category": "follow",
-      "priority": "WATCH",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "match_score": 20,
       "age_min": 1,
       "age_max": 26,
@@ -339,7 +442,19 @@
       "action_he": "לא מתאים כעת. לעקוב רק אם יורחב ל-DMG תלמי או לזרוע הישנות.",
       "source_url": "https://clinicaltrials.gov/study/NCT07680439",
       "recruiting_status": "RECRUITING",
-      "last_verified": "2026-10-28"
+      "last_verified": "2026-10-28",
+      "verdict": "not_eligible",
+      "verdict_title_he": "Illuminate — CAR-T BCB-276 ל-DIPG",
+      "verdict_site_he": "לוס אנג'לס, אטלנטה, שיקגו, קולומבוס, פילדלפיה, סיאטל, ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "רק DIPG, \"completed standard radiation therapy within 6 weeks of enrollment\", ו-\"Previous tumor-directed therapy ... other than standard radiation\" מוחרג.",
+      "verdict_blockers_he": [
+        "DIPG פונטי בלבד",
+        "חלון 6 שבועות אחרי RT נסגר",
+        "טיפול קודם פוסל"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07680439",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT05544526",
@@ -349,7 +464,7 @@
       "sponsor": "UCL / Great Ormond Street Hospital",
       "status": "Recruiting",
       "match_category": "not_eligible",
-      "priority": "NOT_APPLICABLE",
+      "priority": "MONITOR",
       "match_score": 20,
       "age_min": 2,
       "age_max": 16,
@@ -360,7 +475,18 @@
       "key_exclusion_critical": "קריטריון אי-הכללה מפורש: 'Tumour involvement of the thalamus, supratentorial regions, or cerebellar vermis or hemispheres.' הגידול של הילי הוא תלמי ימין — ניסוי זה אינו ישים.",
       "eligibility_verdict": "NOT ELIGIBLE — Thalamic DMG explicitly excluded",
       "action_he": "אין פעולה. עקוב אם קריטריוני הניסוי ישתנו בעתיד.",
-      "source_url": "https://clinicaltrials.gov/study/NCT05544526"
+      "source_url": "https://clinicaltrials.gov/study/NCT05544526",
+      "verdict": "not_eligible",
+      "verdict_title_he": "CAR-T נגד GD2 ב-DMG (בריטניה, GOSH)",
+      "verdict_site_he": "לונדון, בריטניה",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Tumour involvement of the thalamus or supratentorial lesions\" מוחרג, ונדרש \"tumour restricted to the brain stem or spinal cord\"; גיל עד 16.",
+      "verdict_blockers_he": [
+        "תלמוס מוחרג במפורש",
+        "אתר יחיד בבריטניה"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT05544526",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT05298995",
@@ -369,8 +495,8 @@
       "phase": "Phase I",
       "sponsor": "Bambino Gesù Ospedale Pediatrico IRCCS, Rome, Italy",
       "status": "Recruiting",
-      "match_category": "possible",
-      "priority": "ORANGE",
+      "match_category": "follow",
+      "priority": "WATCH",
       "match_score": 68,
       "age_min_months": 6,
       "age_eligible": true,
@@ -380,7 +506,19 @@
       "note": "ניסוי עם 3 זרועות: Arm A = מדולובלסטומה, Arm B = HGG המיספרי, Arm C = HGG תלמי/DIPG/DMG — הילי תואמת Arm C. GD2 מתבטא ב-H3K27M+ DMG. מיועד לשלב חזרה/התקדמות, לא ראשוני. דורש נסיעה לרומא.",
       "eligibility_verdict": "POSSIBLE — ARM C specifically for thalamic DMG; for recurrence/progression setting",
       "action_he": "לשמור לשלב החזרה. Arm C מיועד ספציפית לגידולים תלמיים כמו של הילי. לפנות לBambino Gesù (מחלקת נוירו-אונקולוגיה, רומא) לשאול: גיל מינימלי, דרישות קדם-גיוס, ותהליך הפניה הבינלאומית.",
-      "source_url": "https://clinicaltrials.gov/study/NCT05298995"
+      "source_url": "https://clinicaltrials.gov/study/NCT05298995",
+      "verified_on": "2026-12-23",
+      "verdict": "at_progression",
+      "verdict_title_he": "CAR-T נגד GD2 ב-DMG/DIPG/HGG תלמי (רומא)",
+      "verdict_site_he": "בית החולים Bambino Gesù, רומא, איטליה",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "הניסוי מיועד ל-\"relapsed/refractory\" בלבד; Arm C כולל \"Thalamic HGG, DMG, DIPG\". גיל 6 חודשים–30 וקרינה \"completed at least 6 weeks prior\" מתקיימים, אבל אין התקדמות.",
+      "verdict_blockers_he": [
+        "רק בהישנות/עמידות",
+        "נדרש מכשיר גישה תוך-חדרי (Rickham) וגם microdialysis",
+        "כימותרפיה סיסטמית ב-3 השבועות לפני האינפוזיה וחומר חוקר ב-30 הימים לפני — פוסלים"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT05298995"
     },
     {
       "nct_id": "NCT05843253",
@@ -389,8 +527,8 @@
       "phase": "Phase I/II",
       "sponsor": "Collaborative (US/international)",
       "status": "Recruiting",
-      "match_category": "follow",
-      "priority": "WATCH",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "match_score": 45,
       "age_min_months": 12,
       "age_eligible": true,
@@ -400,7 +538,19 @@
       "key_requirement": "דורש שינוי ב-CDK4/6 pathway (CDK4/CDK6 amplification, CDKN2A/B deletion) OR PI3K/mTOR pathway. EGFR exon 20 insertion לא ברשימת השינויים המזכים.",
       "eligibility_verdict": "POSSIBLE ONLY IF ADDITIONAL MOLECULAR ALTERATIONS FOUND",
       "action_he": "לאמת אם בדיקת הגנומיקה זיהתה CDKN2A/B deletion, CDK4 amplification, PDGFRA, FGFR1, PIK3CA, PTEN, או mTOR pathway alterations.",
-      "source_url": "https://clinicaltrials.gov/study/NCT05843253"
+      "source_url": "https://clinicaltrials.gov/study/NCT05843253",
+      "verdict": "not_eligible",
+      "verdict_title_he": "TarGeT-A — ribociclib ואוורולימוס ב-HGG/DIPG",
+      "verdict_site_he": "ארה\"ב, קנדה, אוסטרליה, ניו זילנד, גרמניה, בריטניה; אין אתר בישראל",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Patients must enroll and start treatment No later than 35 calendar days post-completion of RT\" ו-נדרשת פגיעה מפעילה מסלול מחזור-תא/PI3K (למשל CDK4/6, CDKN2A/B, PTEN) — לא מופיעה בפרופיל של הילי.",
+      "verdict_blockers_he": [
+        "חלון 35 ימים אחרי RT נסגר",
+        "אין שינוי CDK/PI3K מתועד",
+        "אין אתר בישראל"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT05843253",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07584499",
@@ -421,7 +571,20 @@
       "note": "הניסוי היחיד הידוע של סוכן EGFR-מכוון הכולל DIPG בילדים. רלוונטי ספציפית להילי בשל EGFR exon 20 insertion. אך: (1) מיועד לחולים חוזרים/עקשנים, (2) אתר בסין, (3) EGFR-positive IHC/FISH נדרש לאמת.",
       "eligibility_verdict": "NOT APPLICABLE NOW — for recurrent/refractory disease",
       "action_he": "לשמור למעקב — לשקול בעת התקדמות המחלה. לאמת EGFR expression ב-IHC מהביופסיה.",
-      "source_url": "https://clinicaltrials.gov/study/NCT07584499"
+      "source_url": "https://clinicaltrials.gov/study/NCT07584499",
+      "verdict": "at_progression",
+      "verdict_title_he": "Becotatug vedotin לגידולי ילדים חוזרים עם EGFR",
+      "verdict_site_he": "גואנגג'ואו, סין",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Pathologically confirmed relapsed/refractory or metastatic EGFR-positive solid tumor\" — DIPG ברשימה, ו-\"other EGFR-positive solid tumor subtypes deemed eligible by the investigator\". שלב 1, גיל 2–18, רק הישנות.",
+      "verdict_blockers_he": [
+        "רק בהישנות/עמידות",
+        "נדרש נגע מדיד לפי RECIST ≥10 מ\"מ",
+        "3 שבועות מטיפול מערכתי",
+        "אתר יחיד בסין; לא ברור איך מגדירים \"EGFR-positive\" — לברר"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07584499",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT06838676",
@@ -430,8 +593,8 @@
       "phase": "Phase II",
       "sponsor": "Nationwide Children's Hospital (David Ziegler co-chair)",
       "status": "Recruiting — Cohort B paused",
-      "match_category": "follow",
-      "priority": "WATCH",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "match_score": 40,
       "age_min_months": 12,
       "age_eligible": true,
@@ -459,7 +622,19 @@
       "source_url": "https://clinicaltrials.gov/study/NCT06838676",
       "is_new": false,
       "date_detected": "2026-10-21",
-      "last_verified": "2026-12-23"
+      "last_verified": "2026-12-23",
+      "verdict": "not_eligible",
+      "verdict_title_he": "ACT001 ל-DIPG חדש או H3K27 חוזר",
+      "verdict_site_he": "ארה\"ב, קנדה, אוסטרליה, גרמניה, ניו זילנד; אין אתר בישראל",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "Cohort A הוא DIPG חדש בלבד ו-\"Patients must enroll and start treatment on study between 28 and 35 calendar days post-completion of RT\"; Cohort B \"ENROLLMENT PAUSED\"; ואחרי חיסון גידול נדרשים \"At least 42 days\".",
+      "verdict_blockers_he": [
+        "Cohort A: DIPG בלבד ו-28–35 ימים אחרי RT",
+        "Cohort B מושהה",
+        "42 ימים אחרי חיסוני גידול"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06838676",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07501156",
@@ -480,7 +655,19 @@
       "action_he": "לשמור במעקב. ניסוי ייחודי שממוקד ל-H3K27M כאנטיגן. לבדוק עדכון גיוס בינואר–יוני 2027.",
       "source_url": "https://clinicaltrials.gov/study/NCT07501156",
       "is_new": true,
-      "date_detected": "2026-10-21"
+      "date_detected": "2026-10-21",
+      "verdict": "at_progression",
+      "verdict_title_he": "תאים אימוניים נגד H3K27M ב-DMG/DIPG חוזר (סין)",
+      "verdict_site_he": "שנזן, סין",
+      "verdict_status_en": "NOT_YET_RECRUITING (est. start 2027-06-30)",
+      "verdict_reason_he": "\"Recurrent or refractory diffuse midline glioma or diffuse intrinsic pontine glioma patients with confirmed H3K27M mutation\" — רק הישנות/עמידות; עוד לא מגייס.",
+      "verdict_blockers_he": [
+        "רק בהישנות",
+        "עוד לא מגייס",
+        "אתר יחיד בסין"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07501156",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07796061",
@@ -489,8 +676,8 @@
       "phase": "Phase I",
       "sponsor": "Children's National Research Institute",
       "status": "Recruiting (start date 2026-12-04, actual; CT.gov updated 2026-12-10)",
-      "match_category": "follow",
-      "priority": "WATCH",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "match_score": 25,
       "age_min": 3,
       "age_max": 25,
@@ -529,7 +716,18 @@
       "contact": "Children's National Hospital — Brain Tumor Institute",
       "source_url": "https://clinicaltrials.gov/study/NCT07796061",
       "date_detected": "2026-10-24",
-      "last_verified": "2026-12-14"
+      "last_verified": "2026-12-14",
+      "verified_on": "2026-12-23",
+      "verdict": "not_eligible",
+      "verdict_title_he": "LIFT — אולטרסאונד ממוקד עם תאי T ל-DMG חדש (תלמי/פונטי)",
+      "verdict_site_he": "וושינגטון די.סי., ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Previous participation in other conventional or investigational chemotherapy, molecularly targeted therapy, or immunotherapy\" מוחרג. חלון הזמן של Group B (תלמוס: 4–22 שבועות אחרי RT) טכנית עדיין פתוח לפי תאריך הקרינה המשוער, אבל ONC201/Zegfrovy/חיסונים כבר פוסלים.",
+      "verdict_blockers_he": [
+        "טיפול ממוקד/אימונותרפי קודם פוסל",
+        "הגבלת מרחק 60 מייל מהמרכז"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07796061"
     },
     {
       "nct_id": "NCT07076498",
@@ -539,7 +737,7 @@
       "sponsor": "M.D. Anderson Cancer Center",
       "status": "Recruiting",
       "match_category": "not_eligible",
-      "priority": "NOT_APPLICABLE",
+      "priority": "MONITOR",
       "match_score": 25,
       "age_min": 3,
       "age_max": null,
@@ -551,7 +749,19 @@
       "eligibility_verdict": "NOT ELIGIBLE — post-RT timing window (4–8 weeks) passed",
       "action_he": "אין פעולה. מתועד לצורך מעקב בלבד.",
       "source_url": "https://clinicaltrials.gov/study/NCT07076498",
-      "date_detected": "2026-10-24"
+      "date_detected": "2026-10-24",
+      "verdict": "not_eligible",
+      "verdict_title_he": "M032 — וירוס הרפס מהונדס תוך-גידולי ל-DMG חדש",
+      "verdict_site_he": "יוסטון (MD Anderson), ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Patient must have received standard of care radiation ≥ 4 but ≤ 8 weeks prior to study enrollment\", וגם \"Concurrent anticancer or investigational drug\" מוחרג.",
+      "verdict_blockers_he": [
+        "חלון 4–8 שבועות אחרי RT נסגר",
+        "טיפול נוגד-סרטן בו-זמני",
+        "דורש נגע 1–4 ס\"מ נגיש כירורגית"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07076498",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT05762419",
@@ -573,7 +783,19 @@
       "eligibility_verdict": "FOR RECURRENCE ONLY — requires clinical/radiographic progression",
       "action_he": "אפשרות למקרה של התקדמות. לשמור במעקב.",
       "source_url": "https://clinicaltrials.gov/study/NCT05762419",
-      "date_detected": "2026-10-24"
+      "date_detected": "2026-10-24",
+      "verdict": "at_progression",
+      "verdict_title_he": "אולטרסאונד ממוקד עם etoposide ב-DMG מתקדם (Columbia)",
+      "verdict_site_he": "ניו יורק, ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "גיל 4–21 ותלמוס מותר, אבל \"Subjects must have evidence of clinical and/or radiographic progression of disease\".",
+      "verdict_blockers_he": [
+        "רק בהתקדמות",
+        "הדרה: \"implanted metallic or electrical devices\" — שסתום השאנט הניתן לתכנות עלול להיחשב; לברר",
+        "\"currently receiving ... other anti-cancer agents\" פוסל"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT05762419",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07664176",
@@ -595,7 +817,19 @@
       "eligibility_verdict": "FOR RECURRENCE ONLY — Group A requires brainstem DMG; thalamic-primary eligibility unclear",
       "action_he": "אפשרות למקרה של התקדמות. לברר אם גידול תלמי עם מעורבות גזע מוח מתאים ל-Group A.",
       "source_url": "https://clinicaltrials.gov/study/NCT07664176",
-      "date_detected": "2026-10-24"
+      "date_detected": "2026-10-24",
+      "verdict": "at_progression",
+      "verdict_title_he": "NaviFUS עם nivolumab ב-DMG מתקדם",
+      "verdict_site_he": "וושינגטון די.סי., ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Group A: Relapsed or progressive brainstem DMG\" ו-\"Group B: Relapsed or progressive high-grade intracranial brain tumor requiring surgical resection\" — רק הישנות.",
+      "verdict_blockers_he": [
+        "רק בהישנות",
+        "Group A מיועד לגזע-מוח; Group B דורש ניתוח",
+        "\"metallic ventricular peritoneal shunts\" מוחרג — לברר סוג השאנט"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07664176",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT04099797",
@@ -604,7 +838,7 @@
       "phase": "Phase I",
       "sponsor": "Baylor College of Medicine",
       "status": "Recruiting",
-      "match_category": "potential",
+      "match_category": "possible",
       "priority": "ORANGE",
       "match_score": 62,
       "age_min": 1,
@@ -617,7 +851,20 @@
       "eligibility_verdict": "POSSIBLY ELIGIBLE — Cohort 1 accepts newly diagnosed (pre-progression) H3K27-altered DMG ≥4 wk post-RT; requires tumor <5 cm max dimension, measurable disease, Ommaya/VP shunt (has shunt), no other immunotherapy ≤42 days and no concurrent anticancer therapy",
       "action_he": "לברר עם הצוות בביילור: האם ממדי הגידול (תלמוס ~49 מ\"מ + מעורבות רב-מוקדית) עומדים בדרישת <5 ס\"מ, והאם טיפול נוכחי (למשל ONC201) מונע הכללה. דורש נסיעה ליוסטון.",
       "source_url": "https://clinicaltrials.gov/study/NCT04099797",
-      "date_detected": "2026-10-25"
+      "date_detected": "2026-10-25",
+      "verified_on": "2026-12-23",
+      "verdict": "on_paper",
+      "verdict_title_he": "GAIL-B — C7R-GD2 CAR-T בגידולי מוח (יוסטון)",
+      "verdict_site_he": "Texas Children's Hospital, יוסטון, ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "Cohort 1 כולל \"newly diagnosed DMG/HGG ... prior to radiographic progression\" עם H3K27 alteration, גיל 12 חודשים–25, ושאנט VP מותר (\"Ommaya reservoir or VP shunt in place\"). RT \"at least 4 weeks prior\" מתקיים.",
+      "verdict_blockers_he": [
+        "\"Patients receiving any concurrent anti-cancer therapy\" פוסל — הטיפול הנוכחי חוסם",
+        "\"other forms of immunotherapy ≤ 42 days\" — חיסוני פפטידים עלולים להיחשב",
+        "גידול <5 ס\"מ, נגע מדיד, ובדיקת MRI 4–8 שבועות אחרי RT (גדילה ≤25%) — לבדוק",
+        "נסיעה בארה\"ב"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT04099797"
     },
     {
       "nct_id": "NCT06221553",
@@ -626,8 +873,8 @@
       "phase": "Phase I",
       "sponsor": "Thailand (single site)",
       "status": "Recruiting",
-      "match_category": "follow",
-      "priority": "WATCH",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "match_score": 30,
       "age_min": 1,
       "age_max": 18,
@@ -639,7 +886,19 @@
       "eligibility_verdict": "UNCLEAR — protocol specifies DIPG (pontine); thalamic-primary DMG with pontine involvement may not qualify. Requires Ommaya/Rickham reservoir.",
       "action_he": "מעקב בלבד. לברר אם DMG תלמי עם מעורבות גזע מוח מתקבל.",
       "source_url": "https://clinicaltrials.gov/study/NCT06221553",
-      "date_detected": "2026-10-25"
+      "date_detected": "2026-10-25",
+      "verdict": "not_eligible",
+      "verdict_title_he": "CAR-T נגד B7-H3 ו-IL-7Rα ל-DIPG (תאילנד)",
+      "verdict_site_he": "בנגקוק, תאילנד",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Participants must have diffuse intrinsic pontine glioma at any timepoint following completion of standard radiotherapy\" — הילי אובחנה עם DMG תלמי (אלא אם הצוות מגדיר מוקד פונטי דומיננטי).",
+      "verdict_blockers_he": [
+        "DIPG פונטי בלבד",
+        "נדרש מאגר Ommaya/Rickham",
+        "אתר יחיד בתאילנד"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06221553",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07331064",
@@ -659,15 +918,28 @@
       ],
       "egfr_note": "לא ידוע. גליום אינו מערב EGFR ישירות אך זקוק פיתוח קליני נוסף.",
       "action_he": "עדכנו קבלת מרשמים כאשר משך הגיוס יתחיל; בדוק סיכום קליני עבור DMG בהתאמה.",
-      "source_url": "https://clinicaltrials.gov/study/NCT07331064"
+      "source_url": "https://clinicaltrials.gov/study/NCT07331064",
+      "verdict": "at_progression",
+      "verdict_title_he": "גליום מלטולאט (תרופה בפה) להישנות גליומה בדרגה גבוהה בילדים",
+      "verdict_site_he": "ארה\"ב (אתרים טרם פורסמו ב-ClinicalTrials.gov); אין אתר בישראל",
+      "verdict_status_en": "NOT_YET_RECRUITING",
+      "verdict_reason_he": "הניסוי מיועד ל\"Relapsed or Refractory\" pHGG/DMG; נדרש \"measurable disease\" לפי RAPNO או אישור פתולוגי של הישנות, והילי עדיין ללא התקדמות מתועדת.",
+      "verdict_blockers_he": [
+        "אין התקדמות מתועדת",
+        "עדיין לא מגייס ואין אתרים רשומים",
+        "\"Concurrent use of cytotoxic chemotherapy is not permitted\"",
+        "שבוע מטיפול לא-מדכא מח (ONC201/Zegfrovy) והשלמת הטיפול הסטנדרטי כולל הקרנה"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07331064",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07020052",
       "title_he": "טמוזולומיד/אנלוטינביב/במריטוזומב משולש רציפי לגידולים בדרגה גבוהה",
       "title_en": "Phase II Sequential Triple Therapy (TMZ/Anlotinib/Bemarituzumab)",
       "phase": "Phase II",
-      "match_category": "possible",
-      "priority": "ORANGE",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "score": 62,
       "age_eligible": true,
       "recruiting_status": "Not yet recruiting",
@@ -679,14 +951,25 @@
       ],
       "egfr_note": "אנלוטינביב הוא מעכב קינסה ורחב-ספקטרום לא-EGFR-ספציפי. לא מומלץ לחולים עם EGFR exon 20 insertion בלבד.",
       "action_he": "עקוב כאשר הגיוס יתחיל; בדוק נתונים קדום-קליניים על דינמיקת EGFR-exon20 ו-H3K27M.",
-      "source_url": "https://clinicaltrials.gov/study/NCT07020052"
+      "source_url": "https://clinicaltrials.gov/study/NCT07020052",
+      "verified_on": "2026-12-23",
+      "verdict": "not_eligible",
+      "verdict_title_he": "שילוב TMZ/אנלוטיניב/בימרטוזומאב עם הקרנה ל-DMG בילדים",
+      "verdict_site_he": "ווהאן, סין",
+      "verdict_status_en": "NOT_YET_RECRUITING",
+      "verdict_reason_he": "הדרה קשיחה: \"Previously received anti-tumor treatment for diffuse midline glioma\" — הילי קיבלה הקרנה ועכשיו טיפול ממוקד. אתר יחיד בסין.",
+      "verdict_blockers_he": [
+        "קיבלה הקרנה וטיפול נוגד-גידול",
+        "אתר יחיד בסין, עוד לא מגייס"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07020052"
     },
     {
       "nct_id": "NCT06093165",
       "title_he": "הקרנה חוזרת של גידולים מרכזיים ממאירים",
       "title_en": "RE-irradiation of Diffuse Midline Glioma Patients",
       "phase": "Phase II/III",
-      "match_category": "possible",
+      "match_category": "follow",
       "priority": "WATCH",
       "score": 50,
       "age_eligible": true,
@@ -699,15 +982,27 @@
       ],
       "egfr_note": "לא רלוונטי לשנות EGFR.",
       "action_he": "עקוב לקבלת מרשמים בקרוב לראיה אם הגידול מתקדם לאחר RT קיימת.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06093165"
+      "source_url": "https://clinicaltrials.gov/study/NCT06093165",
+      "verdict": "at_progression",
+      "verdict_title_he": "הקרנה חוזרת (REMIT) ב-DMG אחרי התקדמות",
+      "verdict_site_he": "אין אתרים רשומים ב-ClinicalTrials.gov; אין אתר בישראל",
+      "verdict_status_en": "NOT_YET_RECRUITING",
+      "verdict_reason_he": "רק בהתקדמות: נדרשת \"Clinical progression of symptoms and/or radiographic progression\" ולפחות 180 יום מתחילת ההקרנה הראשונה; הדרה: \"multifocal disease on MRI at progression\".",
+      "verdict_blockers_he": [
+        "אין התקדמות כרגע",
+        "פרופיל הילי מציין מספר מוקדים — \"Presence of leptomeningeal spread or multifocal disease on MRI at progression\" עלול לפסול",
+        "אין אתרים רשומים, עוד לא מגייס"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06093165",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07389278",
       "title_he": "ADI-PEG 20 + TMZ + RT לגליומה גבוהת דרגה חדשה",
       "title_en": "Combination ADI-PEG 20, TMZ, and RT for Newly Diagnosed High-grade Glioma",
       "phase": "Phase II",
-      "match_category": "possible",
-      "priority": "ORANGE",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "score": 65,
       "age_eligible": true,
       "recruiting_status": "NOT_YET_RECRUITING (expected soon)",
@@ -720,15 +1015,26 @@
       ],
       "egfr_note": "לא מטפל ישירות ב-EGFR exon 20; עשוי להיות יעיל כטיפול שלישוני לאחר כישלון ONC201 בגלל המוטציה",
       "action_he": "עקוב על פתיחת הגיוס (Q4 2026); בדוק אם קנדידטים לפאזה 1/2 עם DMG/thalamic; שקול רישום כשינפתח",
-      "source_url": "https://clinicaltrials.gov/study/NCT07389278"
+      "source_url": "https://clinicaltrials.gov/study/NCT07389278",
+      "verified_on": "2026-12-23",
+      "verdict": "not_eligible",
+      "verdict_title_he": "ADI-PEG 20 + TMZ + הקרנה לגליומה חדשה",
+      "verdict_site_he": "סן פרנסיסקו (UCSF), ארה\"ב",
+      "verdict_status_en": "NOT_YET_RECRUITING",
+      "verdict_reason_he": "\"Participants must NOT have received ANY prior therapy (except surgery) before enrollment\" — הילי כבר עברה הקרנה וכעת בטיפול ממוקד; הניסוי עצמו כולל את ההקרנה.",
+      "verdict_blockers_he": [
+        "קיבלה הקרנה וטיפולים",
+        "צפוי להתחיל רק ביוני 2027"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07389278"
     },
     {
       "nct_id": "NCT07223034",
       "title_he": "177Lu-PSMA-617 בגליומות",
       "title_en": "A Study of 177Lu-PSMA-617 in People With Gliomas",
       "phase": "Phase I/II",
-      "match_category": "follow",
-      "priority": "WATCH",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "score": 45,
       "age_eligible": false,
       "recruiting_status": "Recruiting",
@@ -740,15 +1046,25 @@
       ],
       "egfr_note": null,
       "action_he": "בשלב לא רלוונטי כיום; שמור עבור עתיד אם תגיע לגיל 18+ עם מחלה פעילה",
-      "source_url": "https://clinicaltrials.gov/study/NCT07223034"
+      "source_url": "https://clinicaltrials.gov/study/NCT07223034",
+      "verdict": "not_eligible",
+      "verdict_title_he": "177Lu-PSMA-617 בגליומות — מבוגרים בלבד",
+      "verdict_site_he": "ניו יורק/ניו ג'רזי (MSK), ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Age ≥ 18\" — הילי בת 4 שנים ו-7 חודשים.",
+      "verdict_blockers_he": [
+        "גיל מינימום 18"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07223034",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07869524",
       "title_he": "IMPT מול IMRT לדיפוז פנטיני גליומה",
       "title_en": "IMPT Versus IMRT for Diffuse Intrinsic Pontine Glioma",
       "phase": "Phase III",
-      "match_category": "follow",
-      "priority": "WATCH",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "score": 50,
       "age_eligible": true,
       "recruiting_status": "NOT_YET_RECRUITING",
@@ -761,15 +1077,26 @@
       ],
       "egfr_note": null,
       "action_he": "עקוב בגלל היתרון הפוטנציאלי של IMPT; לא זמין כרגע ביד; שקול הסתייעות בקנטרים בעלי IMPT אם מדינה מקומית רלוונטית",
-      "source_url": "https://clinicaltrials.gov/study/NCT07869524"
+      "source_url": "https://clinicaltrials.gov/study/NCT07869524",
+      "verdict": "not_eligible",
+      "verdict_title_he": "הקרנת פרוטונים מול IMRT ב-DIPG (שלב 3)",
+      "verdict_site_he": "ג'ינאן, סין",
+      "verdict_status_en": "NOT_YET_RECRUITING",
+      "verdict_reason_he": "הדרה: \"Previous cranial radiotherapy\" — הילי סיימה הקרנה; הניסוי מיועד ל-DIPG לפני הקרנה ואתר יחיד בסין.",
+      "verdict_blockers_he": [
+        "עברה הקרנה מוחית",
+        "מיועד ל-DIPG (פונטי), אתר בסין בלבד"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07869524",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT04870944",
       "title_he": "CBL0137 לגידולים מוצקים וגידולי CNS",
       "title_en": "CBL0137 for Relapsed or Refractory Solid Tumors, Including CNS Tumors",
       "phase": "Phase I/II",
-      "match_category": "possible",
-      "priority": "ORANGE",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "score": 55,
       "age_eligible": true,
       "recruiting_status": "Recruiting",
@@ -782,15 +1109,27 @@
       ],
       "egfr_note": "אין הערה דירוג EGFR exon 20; CBL0137 אינו מעכב EGFR ישיר",
       "action_he": "שקול קשר עם מרכז—CBL0137 עשוי להיות רלוונטי לפי מנגנון DMA דחיקה דיפרנציאלית שלא התייחס ל-H3K27M ספציפי. בדוק הוכחות בדם DMG קודמות.",
-      "source_url": "https://clinicaltrials.gov/study/NCT04870944"
+      "source_url": "https://clinicaltrials.gov/study/NCT04870944",
+      "verified_on": "2026-12-23",
+      "verdict": "not_eligible",
+      "verdict_title_he": "CBL0137 להישנות גידולים מוחיים בילדים (כולל DMG)",
+      "verdict_site_he": "ארה\"ב ואוסטרליה (35 אתרים); אין אתר בישראל",
+      "verdict_status_en": "SUSPENDED",
+      "verdict_reason_he": "הסטטוס SUSPENDED בגלל \"Met Phase 2 accrual goals\" (לא מקבל חולים חדשים); Part B רק \"progressive or recurrent DIPG ... and other H3 K27-altered DMG previously treated with radiation\", והדרה: \"currently receiving other anti-cancer agents\".",
+      "verdict_blockers_he": [
+        "מושעה — יעד הגיוס הושג",
+        "דורש התקדמות",
+        "הדרה על טיפול נוגד-סרטן נוכחי"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT04870944"
     },
     {
       "nct_id": "NCT07608003",
       "title_he": "מחקר פרוספקטיבי על מודל AI לתת-סיווג גלימות אמצע ותחזוקה",
       "title_en": "Multicenter Prospective Study on MRI AI Model for Midline Glioma Subtyping and Prognosis",
       "phase": "Observational",
-      "match_category": "follow",
-      "priority": "WATCH",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "score": 45,
       "age_eligible": null,
       "recruiting_status": "Recruiting",
@@ -803,7 +1142,18 @@
       ],
       "egfr_note": null,
       "action_he": "מעקב בלבד. קבלת תכונות MRI עשויה לסייע בסיווג סיכון אך אינה טיפול ישיר.",
-      "source_url": "https://clinicaltrials.gov/study/NCT07608003"
+      "source_url": "https://clinicaltrials.gov/study/NCT07608003",
+      "verdict": "not_eligible",
+      "verdict_title_he": "מחקר תצפיתי: מודל AI לזיהוי מולקולרי מ-MRI",
+      "verdict_site_he": "צ'אנגשה, סין",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "מחקר תצפיתי לאימות מודל AI (אין טיפול), אתר יחיד בסין; אין כאן הדרה קשיחה אלא היעדר רלוונטיות טיפולית.",
+      "verdict_blockers_he": [
+        "אין טיפול למטופלת",
+        "אתר יחיד בסין"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07608003",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT06860594",
@@ -811,7 +1161,7 @@
       "title_en": "Testing the Addition of Triapine to Usual Radiation Therapy",
       "phase": "Phase II",
       "match_category": "not_eligible",
-      "priority": "WATCH",
+      "priority": "MONITOR",
       "score": 20,
       "age_eligible": false,
       "recruiting_status": "Recruiting",
@@ -822,15 +1172,25 @@
       ],
       "egfr_note": null,
       "action_he": "לא משקי בשל ביטול גיל",
-      "source_url": "https://clinicaltrials.gov/study/NCT06860594"
+      "source_url": "https://clinicaltrials.gov/study/NCT06860594",
+      "verdict": "not_eligible",
+      "verdict_title_he": "טריאפין + הקרנה חוזרת בגליובלסטומה/אסטרוציטומה חוזרת — מבוגרים",
+      "verdict_site_he": "45 אתרים בארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Age ≥ 18 years ... children are excluded from this study\".",
+      "verdict_blockers_he": [
+        "גיל מינימום 18"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06860594",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07206849",
       "title_he": "תוב לטוב ב-HGG ו-DIPG",
       "title_en": "Study of Tovorafenib in High-Grade Glioma and Diffuse Intrinsic Pontine Glioma (DIPG)",
       "phase": "Phase II",
-      "match_category": "possible",
-      "priority": "ORANGE",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "score": 60,
       "age_eligible": true,
       "recruiting_status": "NOT_YET_RECRUITING",
@@ -843,15 +1203,27 @@
       ],
       "egfr_note": "Tovorafenib אינו מעכב EGFR; כמה צלילות עשויות להיות רלוונטיות ל-FGFR שנוי בפיתוח DMG אך לא מטפל ב-EGFR ex20.",
       "action_he": "הרשם למייל עדכונים. כשמתחילים מגויסות בדוק נתוני בטיחות/תגובה בהקשר למטופל זה.",
-      "source_url": "https://clinicaltrials.gov/study/NCT07206849"
+      "source_url": "https://clinicaltrials.gov/study/NCT07206849",
+      "verified_on": "2026-12-23",
+      "verdict": "not_eligible",
+      "verdict_title_he": "טובורפניב ל-HGG/DIPG עם שינוי במסלול MAPK (TarGeT-B)",
+      "verdict_site_he": "אין אתרים רשומים; אין אתר בישראל",
+      "verdict_status_en": "NOT_YET_RECRUITING",
+      "verdict_reason_he": "נדרש שינוי MAPK (BRAF/KRAS/RAF/FGFR) שלא מופיע בפרופיל הילי, ו\"Patients must be newly diagnosed and enroll and start treatment within 35 days of completion of radiotherapy\" — חלון שעבר.",
+      "verdict_blockers_he": [
+        "אין שינוי MAPK בפרופיל",
+        "חלון 35 יום אחרי הקרנה עבר",
+        "חייבת הרשמה קודמת ל-TarGeT-SCR"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07206849"
     },
     {
       "nct_id": "NCT06161974",
       "title_he": "מחקר אולוטסידניב וטמוזולומיד בגליומות ממאירות",
       "title_en": "Study of Olutasidenib and Temozolomide in HGG",
       "phase": "Phase II",
-      "match_category": "possible",
-      "priority": "ORANGE",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "score": 55,
       "age_eligible": false,
       "recruiting_status": "Recruiting",
@@ -864,15 +1236,26 @@
       ],
       "egfr_note": "לא רלוונטי ישירות; אך IDH inhibition עשוי להיות קומפלמנטרי ל-EGFR-targeted therapy בהקשר H3K27M",
       "action_he": "עקוב לעדכוני גיל או קוהורטות פדיאטריות; בחן אם ההיגיון של ולוטסידניב חל על קו טיפול עתידי",
-      "source_url": "https://clinicaltrials.gov/study/NCT06161974"
+      "source_url": "https://clinicaltrials.gov/study/NCT06161974",
+      "verdict": "not_eligible",
+      "verdict_title_he": "אולוטסינידיב + TMZ לגליומה עם מוטציית IDH1",
+      "verdict_site_he": "ארה\"ב, אוסטרליה, ניו זילנד; אין אתר בישראל",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"patients must be ≥12 years\" וגם נדרשת מוטציית IDH1 (R132); אצל הילי IDH1 שלילי לפי הפתולוגיה.",
+      "verdict_blockers_he": [
+        "גיל מינימום 12",
+        "IDH1 שלילי"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06161974",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT06357377",
       "title_he": "בטיחות, מינון והעברת NEO100 בגידולי מוח ילדים",
       "title_en": "A Study of the Safety, Dosing, and Delivery of NEO100 in Pediatric Brain Tumors",
       "phase": "Phase I/II",
-      "match_category": "follow",
-      "priority": "WATCH",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "score": 60,
       "age_eligible": false,
       "recruiting_status": "Recruiting",
@@ -888,7 +1271,19 @@
       "source_url": "https://clinicaltrials.gov/study/NCT06357377",
       "age_eligible_from": "2027-05-06",
       "bbb_note": "מתן דרך האף נועד לעקוף את מחסום הדם-מוח; הניסוי עצמו בודק אם התרופה מגיעה לגידול.",
-      "last_verified": "2026-12-23"
+      "last_verified": "2026-12-23",
+      "verdict": "not_eligible",
+      "verdict_title_he": "NEO100 (פריליל אלכוהול) בגידולי מוח של ילדים, כולל DMG",
+      "verdict_site_he": "בירמינגהם (אלבמה) ואורנג' (קליפורניה), ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Aged ≥5 to ≤18 years\" — הילי בת 4 שנים ו-7 חודשים; תגיע לגיל 5 ב-6.5.2027. הניסוי מקבל גם DMG חדש וגם הישנות, אבל פוסל \"currently receiving other anti-cancer agents\".",
+      "verdict_blockers_he": [
+        "גיל מינימום 5 (עד 6.5.2027)",
+        "גם אחרי הגיל — הדרה על טיפול נוגד-סרטן נוכחי",
+        "אתרים רק בארה\"ב"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06357377",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07562971",
@@ -910,7 +1305,19 @@
       "egfr_note": "עשוי להגביר חדירת EGFR inhibitors או ONC206 דרך BBB; אך מכיוון שה-EGFR ex20 מפחיתה ONC201 efficacy, שיפור חדירה עלול שלא להיתן בעצמו)",
       "action_he": "לא מתאים כרגע. לעקוב רק אם תיפתח קבוצה לגידולים תלמיים או לחזרת מחלה.",
       "source_url": "https://clinicaltrials.gov/study/NCT07562971",
-      "last_verified": "2026-12-23"
+      "last_verified": "2026-12-23",
+      "verdict": "not_eligible",
+      "verdict_title_he": "FIDES: אולטרסאונד ממוקד לפתיחת BBB ב-DMG פונטי",
+      "verdict_site_he": "אוטרכט, הולנד",
+      "verdict_status_en": "NOT_YET_RECRUITING",
+      "verdict_reason_he": "\"Histologically/molecularly verified de novo pontine H3K27-altered diffuse midline glioma\" — הילי תלמית; הדרה: \"Multifocal or leptomeningeal metastasized disease\" וחלון 4–12 שבועות אחרי הקרנה.",
+      "verdict_blockers_he": [
+        "גידול תלמי לא פונטי",
+        "הדרה על מחלה מרובת מוקדים",
+        "חלון אחרי הקרנה עבר"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07562971",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07767110",
@@ -918,7 +1325,7 @@
       "title_en": "Targeted LSAM-Cisplatin Infusion in Gliomas, Evaluation of Response",
       "phase": "Phase I/II",
       "match_category": "not_eligible",
-      "priority": "WATCH",
+      "priority": "MONITOR",
       "score": 25,
       "age_eligible": true,
       "recruiting_status": "NOT_YET_RECRUITING (verified 2026-10-31; start Dec 2026)",
@@ -931,7 +1338,18 @@
       ],
       "egfr_note": null,
       "action_he": "חלון הזכאות של 4–12 שבועות אחרי סיום ההקרנה נסגר בערך היום (31.10.2026), והניסוי עוד לא התחיל לגייס — סביר שהילי לא תהיה זכאית. נשאר במעקב רק למקרה של שינוי בפרוטוקול.",
-      "source_url": "https://clinicaltrials.gov/study/NCT07767110"
+      "source_url": "https://clinicaltrials.gov/study/NCT07767110",
+      "verdict": "not_eligible",
+      "verdict_title_he": "LSAM-ציספלטין מוזרק לגידול ב-DMG",
+      "verdict_site_he": "אין אתרים רשומים; אין אתר בישראל",
+      "verdict_status_en": "NOT_YET_RECRUITING",
+      "verdict_reason_he": "\"At least 4 weeks, but no more than 12 weeks, post-completion of radiotherapy treatment\" — עברו כ-20 שבועות; וגם הדרה על \"receiving any other tumor-directed therapy\".",
+      "verdict_blockers_he": [
+        "חלון 4–12 שבועות עבר",
+        "הדרה על טיפול נוגד-סרטן אחר"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07767110",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT06624371",
@@ -952,7 +1370,19 @@
       ],
       "egfr_note": null,
       "action_he": "עקוב; בחן רלוונטיות לטיפול משמור (maintenance) או recurrent disease בהקשר H3K27M",
-      "source_url": "https://clinicaltrials.gov/study/NCT06624371"
+      "source_url": "https://clinicaltrials.gov/study/NCT06624371",
+      "verdict": "verify",
+      "verdict_title_he": "אטובקוון עם הקרנה ב-pHGG/DMG בילדים",
+      "verdict_site_he": "אטלנטה, ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "Stratum 2b מיועד ל\"patients without progression after radiation\" והתיאור אומר שהטיפול מתחיל \"2-4 weeks after completion of standard RT\" (עברו כ-20 שבועות); בנוסף \"completed immunotherapy (e.g. tumor vaccines...) at least 42 days before enrollment\" ו-7 ימים מתרופה ביולוגית/ניסיונית. הניסוח לגבי החלון עמום.",
+      "verdict_blockers_he": [
+        "חלון זמן 2–4 שבועות אחרי הקרנה (לפי תיאור הזרוע) עבר",
+        "חיסוני פפטידים: נדרשים 42 יום ללא אימונותרפיה",
+        "אתר רק באטלנטה"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06624371",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT05096481",
@@ -974,15 +1404,27 @@
       "egfr_note": null,
       "action_he": "לא מתאים כרגע. אין צורך בפנייה.",
       "source_url": "https://clinicaltrials.gov/study/NCT05096481",
-      "last_verified": "2026-12-23"
+      "last_verified": "2026-12-23",
+      "verdict": "not_eligible",
+      "verdict_title_he": "חיסון PEP-CMV ב-HGG חדש / DIPG / מדולובלסטומה חוזרת",
+      "verdict_site_he": "13 אתרים בארה\"ב; אין אתר בישראל",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "Stratum II \"CLOSED on 19Aug2026\"; Stratum III מיועד רק ל-DIPG חדש; וחובה \"enroll within 6 weeks of their final dose of standard radiation therapy\".",
+      "verdict_blockers_he": [
+        "Stratum II נסגר",
+        "Stratum III פונטי בלבד",
+        "חלון 6 שבועות אחרי הקרנה עבר"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT05096481",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT05768880",
       "title_he": "BrainChild-04: CAR-T מרובע (B7-H3, EGFR806, HER2, IL13) תוך-חדרי ל-DIPG/DMG",
       "title_en": "Study of B7-H3, EGFR806, HER2, And IL13-Zetakine (Quad) CAR T Cell Locoregional Immunotherapy For Pediatric DIPG, DMG, And Recurrent CNS Tumors",
       "phase": "Phase I",
-      "match_category": "closed_to_accrual",
-      "priority": "WATCH",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "score": 40,
       "age_eligible": true,
       "recruiting_status": "ACTIVE_NOT_RECRUITING",
@@ -997,15 +1439,26 @@
       "egfr_note": "EGFR806 מכוון לאפיטופ של EGFR מוגבר/פעיל — לא ספציפי ל-exon 20, אך זו אחת הגישות היחידות המכוונות ל-EGFR ב-DMG ילדים.",
       "action_he": "לעקוב אחר פתיחה מחדש או ניסוי המשך (BrainChild) של Seattle Children's.",
       "source_url": "https://clinicaltrials.gov/study/NCT05768880",
-      "date_detected": "2026-10-26"
+      "date_detected": "2026-10-26",
+      "verdict": "not_eligible",
+      "verdict_title_he": "CAR-T מרובע (BrainChild-04) ל-DIPG/DMG",
+      "verdict_site_he": "סיאטל, ארה\"ב",
+      "verdict_status_en": "ACTIVE_NOT_RECRUITING",
+      "verdict_reason_he": "הסטטוס ACTIVE_NOT_RECRUITING — לא מקבל חולים חדשים (בנוסף נדרש מאגר Ommaya/Rickham).",
+      "verdict_blockers_he": [
+        "לא מגייס",
+        "נדרש צנתר Ommaya/Rickham"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT05768880",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT06140719",
       "title_he": "xPedite: רישום תצפיתי ל-DIPG/DMG",
       "title_en": "xPedite: A Study to Expedite DIPG and DMG Research",
       "phase": "Observational",
-      "match_category": "closed_to_accrual",
-      "priority": "WATCH",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "score": 0,
       "age_eligible": true,
       "recruiting_status": "WITHDRAWN (verified 2026-11-07)",
@@ -1018,14 +1471,25 @@
       "egfr_note": "לא רלוונטי.",
       "action_he": "הרישום בוטל (Withdrawn) ב-ClinicalTrials.gov — לא רלוונטי יותר.",
       "source_url": "https://clinicaltrials.gov/study/NCT06140719",
-      "date_detected": "2026-10-26"
+      "date_detected": "2026-10-26",
+      "verdict": "not_eligible",
+      "verdict_title_he": "xPedite: רישום מחקרי ל-DIPG/DMG",
+      "verdict_site_he": "לוס אלטוס, ארה\"ב",
+      "verdict_status_en": "WITHDRAWN",
+      "verdict_reason_he": "הסטטוס WITHDRAWN, וגם \"Patients must be a resident of or receiving care within the United States\".",
+      "verdict_blockers_he": [
+        "בוטל",
+        "תושבי ארה\"ב בלבד"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06140719",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07589257",
       "title_he": "VRT106 בשילוב עם קרינה לחולים עם גליומה של קו האמצע",
       "title_en": "VRT106 Combined With Radiotherapy in Diffuse Midline Glioma",
       "phase": "Phase II/III",
-      "match_category": "follow",
+      "match_category": "not_eligible",
       "priority": "MONITOR",
       "score": 55,
       "age_eligible": false,
@@ -1040,7 +1504,18 @@
       "egfr_note": "VRT106 היא מעכב EGFR דור-3 אך אין ציון ספציפי לexon 20 insertion בתיאור הניסוי. לא ברור אם יש יתרון על פני Zegfrovy או Amivantamab.",
       "bbb_note": "אין נתוני PK של חדירת BBB בבני אדם שפורסמו. מנגנון לא שונה מ-Zegfrovy.",
       "action_he": "עקוב בספרות לנתוני ביניים של VRT106 בעלות H3K27M; לא משל אחרת גיל הילי אינו תואם.",
-      "source_url": "https://clinicaltrials.gov/study/NCT07589257"
+      "source_url": "https://clinicaltrials.gov/study/NCT07589257",
+      "verdict": "not_eligible",
+      "verdict_title_he": "VRT106 + הקרנה ב-DMG/DIPG — מבוגרים",
+      "verdict_site_he": "גואנגז'ו, סין",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Male or female adults aged 18 to 75 years\".",
+      "verdict_blockers_he": [
+        "גיל מינימום 18",
+        "אתר בסין"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07589257",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT05839379",
@@ -1064,7 +1539,18 @@
       "bbb_note": "אין נתונים חדשים. תלוי בתוכן הטיפול שיתבהר.",
       "action_he": "לא מתאים כרגע. אין צורך בפנייה.",
       "source_url": "https://clinicaltrials.gov/study/NCT05839379",
-      "last_verified": "2026-12-23"
+      "last_verified": "2026-12-23",
+      "verdict": "not_eligible",
+      "verdict_title_he": "TarGeT-SCR: סינון מולקולרי ל-HGG חדש בילדים",
+      "verdict_site_he": "22 אתרים בארה\"ב, אירופה ואוסטרליה; אין אתר בישראל",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"No other prior anticancer therapy for HGG will be allowed\" ו\"eligible to enroll anytime between diagnosis and 10 days post RT\" (21 יום באפשרויות 2/3) — עברו כ-20 שבועות והיא בטיפול ממוקד.",
+      "verdict_blockers_he": [
+        "חלון 10–21 יום אחרי הקרנה עבר",
+        "הדרה על טיפול נוגד-סרטן קודם"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT05839379",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT06333899",
@@ -1086,14 +1572,25 @@
       "egfr_note": "null — מטרה ALK/ROS, לא EGFR",
       "bbb_note": "lorlatinib בעל חדירת BBB טובה אך לא רלוונטי לילדה זו.",
       "action_he": "דילוג. לא משלה ללא ALK/ROS fusion.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06333899"
+      "source_url": "https://clinicaltrials.gov/study/NCT06333899",
+      "verdict": "not_eligible",
+      "verdict_title_he": "לורלטיניב ל-HGG עם היתוך ALK/ROS1",
+      "verdict_site_he": "18 אתרים בארה\"ב, אוסטרליה, קנדה, גרמניה, הולנד, ניו זילנד",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "נדרש היתוך ALK או ROS1 שלא קיים בפרופיל הילי, ו\"Patients must not have received any prior anti-cancer chemotherapy\"; בנוסף חלון אחרי הקרנה.",
+      "verdict_blockers_he": [
+        "אין היתוך ALK/ROS1",
+        "חלון אחרי הקרנה עבר"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06333899",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07644312",
       "title_he": "רלטליליماב + ניוולומאב (Opdualag) בגליומות עם פגם תיקון DNA",
       "title_en": "Relatlimab and Nivolumab (Opdualag) in Replication Repair Deficient HGG and DIPG",
       "phase": "Phase 2",
-      "match_category": "follow",
+      "match_category": "not_eligible",
       "priority": "MONITOR",
       "score": 45,
       "age_eligible": false,
@@ -1108,7 +1605,19 @@
       "egfr_note": null,
       "bbb_note": "אנטיבודים מונוקלונלים; חדירת BBB מוגבלת מטבעה. אין נתוני CNS-specific efficacy בדמוגרפיה זו.",
       "action_he": "אין פעולה כעת — גיל לא זכאי. ערוך monitoring עבור עדכונים אם הגבלת גיל תשתנה או אם נפתחו גרסאות pediatric.",
-      "source_url": "https://clinicaltrials.gov/study/NCT07644312"
+      "source_url": "https://clinicaltrials.gov/study/NCT07644312",
+      "verdict": "not_eligible",
+      "verdict_title_he": "נבולומאב + רלטלימאב ל-HGG/DIPG עם ליקוי תיקון DNA",
+      "verdict_site_he": "ארה\"ב/בינלאומי (TarGeT); אין אתר בישראל",
+      "verdict_status_en": "NOT_YET_RECRUITING",
+      "verdict_reason_he": "גיל מינימום 12: \"Patients must be ≥12 years and ≤39 years of age\"; בנוסף נדרש ליקוי בתיקון DNA (RRD) ושהטיפול יתחיל עד 8 שבועות אחרי RT.",
+      "verdict_blockers_he": [
+        "גיל 4 ו-7 חודשים",
+        "אין עדות לליקוי תיקון DNA (MMR תקין בפתולוגיה)",
+        "חלון RT נסגר"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07644312",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT06946680",
@@ -1140,7 +1649,20 @@
       "eligibility_verdict": "POSSIBLE — depends on CD70 status of tissue and whether newly-diagnosed arm accepts post-RT thalamic DMG",
       "action_he": "לשאול את הצוות אם ניתן לבדוק CD70 על רקמת הביופסה הקיימת; רלוונטי גם כאופציה בהישנות (זרוע rHGG עד גיל 30).",
       "source_url": "https://clinicaltrials.gov/study/NCT06946680",
-      "date_detected": "2026-10-28"
+      "date_detected": "2026-10-28",
+      "verdict": "verify",
+      "verdict_title_he": "CAR-T נגד CD70 עם קולטן IL-8 ל-HGG ילדים",
+      "verdict_site_he": "Gainesville, פלורידה, ארה\"ב",
+      "verdict_status_en": "NOT_YET_RECRUITING",
+      "verdict_reason_he": "אבחנה חדשה של HGG בגיל 4–18 מתאימה על הנייר, אבל נדרש \"CD70 positive (≥5%, 1+)\" בבדיקה בקליניקה של UF על \"tumors from the surgical resection\" — להילי בוצעה ביופסיית מחט; גם חלון הזמן אחרי RT לא מפורט בבירור.",
+      "verdict_blockers_he": [
+        "לבדוק אם יש רקמה מספקת לבדיקת CD70",
+        "לברר מול הניסוי חלון זמן אחרי RT ו\"bridging therapy within 7 weeks\"",
+        "הניסוי עוד לא התחיל (ינואר 2027)",
+        "ארה\"ב"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06946680",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT05956821",
@@ -1148,7 +1670,7 @@
       "title_en": "Treatment of Relapsed/Refractory Intracranial Glioma in Patients Under 22 Years",
       "phase": "Not specified",
       "match_category": "follow",
-      "priority": "MONITOR",
+      "priority": "WATCH",
       "score": 45,
       "age_eligible": true,
       "recruiting_status": "Recruiting",
@@ -1163,14 +1685,25 @@
       "bbb_note": "מתן תוך-עורקי נועד להעלות את ריכוז התרופה במוח; אין ברשומה נתוני ריכוז בגידול.",
       "action_he": "רלוונטי רק במקרה של חזרה או התקדמות. אז לשאול את האתר במיאמי אם DMG תלמי מתקבל.",
       "source_url": "https://clinicaltrials.gov/study/NCT05956821",
-      "last_verified": "2026-12-23"
+      "last_verified": "2026-12-23",
+      "verdict": "at_progression",
+      "verdict_title_he": "אבסטין תוך-עורקי להישנות גליומה (SIACI)",
+      "verdict_site_he": "Miami, ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "רק \"relapsed or refractory\" glioma או DIPG; אין התקדמות מתועדת.",
+      "verdict_blockers_he": [
+        "דורש הישנות/עמידות מתועדת",
+        "ארה\"ב"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT05956821",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT06894225",
       "title_he": "ACT001 בגליובלסטומה חוזרת עם EGFR שונה",
       "title_en": "ACT001 in Recurrent Glioblastoma with EGFR Alteration",
       "phase": "Phase I/II equivalent",
-      "match_category": "follow",
+      "match_category": "not_eligible",
       "priority": "MONITOR",
       "score": 55,
       "age_eligible": false,
@@ -1184,14 +1717,25 @@
       "egfr_note": "כן — EGFR alterations מנוגנים, אך לא מתייחס בפירוט לexon 20 insertion",
       "bbb_note": "לא ידוע; יש לבדוק פרמיטר של ACT001 BBB penetration אם מגבבה",
       "action_he": "עקוב כמידע כללי על גישות EGFR-altered בגליומה; לא מתאים לילדה בגיל הנוכחי, אך עשוי להיות רלוונטי כעדכון על טיפולים מקבילים",
-      "source_url": "https://clinicaltrials.gov/study/NCT06894225"
+      "source_url": "https://clinicaltrials.gov/study/NCT06894225",
+      "verdict": "not_eligible",
+      "verdict_title_he": "ACT001 בגליובלסטומה חוזרת של מבוגרים",
+      "verdict_site_he": "סינגפור",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Age 21 years or older\" וגם גליובלסטומה חוזרת עם חתימת STAT3 — לא רלוונטי לילדה.",
+      "verdict_blockers_he": [
+        "גיל",
+        "אבחנה (GBM מבוגרים)"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06894225",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT04541082",
       "title_he": "ONC206 בטיפול בגידולי CNS נדירים ונשנים — פאז 1 בחולים מבוגרים",
       "title_en": "Phase I Study of Oral ONC206 in Recurrent and Rare Primary CNS Neoplasms",
       "phase": "Phase 1",
-      "match_category": "follow",
+      "match_category": "not_eligible",
       "priority": "MONITOR",
       "score": 35,
       "age_eligible": false,
@@ -1206,7 +1750,18 @@
       "bbb_note": "אין נתוני PK אנושיים חדשים זמינים. ONC206 מתוכנן כאגנט חדיר BBB דומה ל-ONC201, אך לא מתויק בשום צורה.",
       "action_he": "עקוב אחר פרסום נתוני בטיחות/יעילות ONC206 כדי להעריך את הפרופיל הביולוגי של משפחת ONC. אין צורך בפעולה מיידית עבור הילי.",
       "source_url": "https://clinicaltrials.gov/study/NCT04541082",
-      "last_verified": "2026-11-09"
+      "last_verified": "2026-11-09",
+      "verdict": "not_eligible",
+      "verdict_title_he": "ONC206 דרך הפה לגידולי CNS חוזרים (מבוגרים)",
+      "verdict_site_he": "NIH, בת'סדה, ארה\"ב",
+      "verdict_status_en": "ACTIVE_NOT_RECRUITING",
+      "verdict_reason_he": "\"Patients aged ≥18 years\"; הניסוי גם אינו מגייס כעת.",
+      "verdict_blockers_he": [
+        "גיל 18+",
+        "לא מגייס"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT04541082",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT06639607",
@@ -1229,7 +1784,19 @@
       "egfr_note": "אין התייחסות ל-EGFR — מנגנון חיסוני שאינו תלוי במוטציה.",
       "bbb_note": "גישה חיסונית (חיסון + מעכב checkpoint) — לא תלויה בחדירת מולקולה קטנה ל-BBB.",
       "action_he": "מעקב בלבד: אם הניסוי יחזור לגייס, רלוונטי בעיקר לזרוע ההישנות. אין פעולה מיידית.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06639607"
+      "source_url": "https://clinicaltrials.gov/study/NCT06639607",
+      "verdict": "at_progression",
+      "verdict_title_he": "PEP-CMV + נבולומאב ל-DMG/HGG חדש או חוזר",
+      "verdict_site_he": "Washington U, Duke, MD Anderson, ארה\"ב",
+      "verdict_status_en": "SUSPENDED",
+      "verdict_reason_he": "לאבחנה חדשה: \"must enroll within 42 days after their final dose of standard of care radiation therapy\" — עברו כ-20 שבועות. בזרוע הישנות (Stratum II) מתאימה רק בהתקדמות, והניסוי מושעה (\"Drugs/Equipment Unavailable\").",
+      "verdict_blockers_he": [
+        "מושעה",
+        "רק זרוע הישנות",
+        "בהישנות נדרשים 30 יום מאימונותרפיה קודמת ו-21 יום מנוגדנים"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06639607",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT03914768",
@@ -1253,7 +1820,19 @@
       "egfr_note": "אין התייחסות ל-EGFR — גישה חיסונית שאינה תלויה במוטציה.",
       "bbb_note": "גישה חיסונית (תאי T שמופעלים בגוף) — לא תלויה בחדירת תרופה ל-BBB.",
       "action_he": "מעקב בלבד: ניסוי שלב 1 במוסד יחיד בסין, עדיין לא מגייס, ומוגדר ל-DIPG. אין פעולה מיידית.",
-      "source_url": "https://clinicaltrials.gov/study/NCT03914768"
+      "source_url": "https://clinicaltrials.gov/study/NCT03914768",
+      "verdict": "verify",
+      "verdict_title_he": "חיסון תאים דנדריטיים מווסת חיסון ל-DIPG/GBM",
+      "verdict_site_he": "שנזן, סין",
+      "verdict_status_en": "NOT_YET_RECRUITING",
+      "verdict_reason_he": "האבחנה הנדרשת היא \"DIPG or GBM patients with existing or measurable tumors\"; הילי עם DMG תלמי (עם מעורבות גזע לפי הפרופיל) — לא ברור אם נחשבת. עוד לא מגייס (התחלה 31.12.2026).",
+      "verdict_blockers_he": [
+        "לברר אם DMG תלמי נחשב אבחנה מתאימה",
+        "שימוש בדקסמתזון מעל 4 מ\"ג/יום פוסל",
+        "בסין, לא מגייס עדיין"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT03914768",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT06607692",
@@ -1261,7 +1840,7 @@
       "title_en": "177Lu-DOTATATE Combined With PARP Inhibitors in Children/Adolescents With CNS Tumors",
       "phase": "Phase I/II",
       "match_category": "follow",
-      "priority": "MONITOR",
+      "priority": "WATCH",
       "score": 55,
       "age_eligible": true,
       "recruiting_status": "Recruiting",
@@ -1275,7 +1854,19 @@
       "egfr_note": "לא מוזכר EGFR exon 20 — לא סלקטיבי להפרות EGFR",
       "bbb_note": "177Lu-DOTATATE: חדירה BBB דלה; מעכבי PARP: חדירה BBB משתנה (olaparib בינונית, ניראפריב נמוכה). לא סלקטיבי לתלמוס.",
       "action_he": "עקוב אחרי עדכונים — לא מיעדי לעת עתה; רלוונטי רק אם TP53 מוטציות הופכות לנושא טיפול ראשוני.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06607692"
+      "source_url": "https://clinicaltrials.gov/study/NCT06607692",
+      "verdict": "at_progression",
+      "verdict_title_he": "Lutathera + אולפריב לגידולי מוצקים חוזרים עם קולטן סומטוסטטין",
+      "verdict_site_he": "Madrid, ספרד",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "נדרש \"relapsed/refractory solid tumours with positive uptake on SSTR-PET\" — אין הישנות, ולא ידוע אם הגידול מבטא SSTR.",
+      "verdict_blockers_he": [
+        "דורש הישנות",
+        "נדרש PET-SSTR חיובי",
+        "ספרד"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06607692",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT04250064",
@@ -1297,15 +1888,26 @@
       "egfr_note": null,
       "bbb_note": "בווקא-זומב: מולקולה גדולה, חדירה BBB מינימלית — לא סלקטיבי לתלמוס עמוק.",
       "action_he": "אין — חולה זה עם DMG ברמה תלמוס, לא ponte; אבות טיפול שונים.",
-      "source_url": "https://clinicaltrials.gov/study/NCT04250064"
+      "source_url": "https://clinicaltrials.gov/study/NCT04250064",
+      "verdict": "not_eligible",
+      "verdict_title_he": "בבציזומאב במינון נמוך עם הקרנה ל-DIPG",
+      "verdict_site_he": "Tata Memorial, מומבאי, הודו",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Newly diagnosed non-disseminated treatment naïve DIPG\" — הילי עם DMG תלמי וכבר עברה הקרנה.",
+      "verdict_blockers_he": [
+        "לא DIPG",
+        "אינה treatment-naïve"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT04250064",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07918105",
       "title_he": "טיפול בקרינה בנמוך משיעור דופק לגידולי אמצע דיפוזיים",
       "title_en": "Pulsed Low-dose Rate Radiotherapy in Diffuse Midline Glioma",
       "phase": "Phase 1",
-      "match_category": "possible",
-      "priority": "MONITOR",
+      "match_category": "follow",
+      "priority": "WATCH",
       "score": 55,
       "age_eligible": true,
       "recruiting_status": "Recruiting",
@@ -1318,7 +1920,19 @@
       "egfr_note": null,
       "bbb_note": null,
       "action_he": "לא פעולה נדרשת כרגע — לעקוב אם יתפתח התנגדות לטיפול הנוכחי",
-      "source_url": "https://clinicaltrials.gov/study/NCT07918105"
+      "source_url": "https://clinicaltrials.gov/study/NCT07918105",
+      "verified_on": "2026-12-23",
+      "verdict": "verify",
+      "verdict_title_he": "הקרנה מחדש בקצב מנה נמוך ופולסי ל-DMG",
+      "verdict_site_he": "Aviano, איטליה",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "הדרה: \"Previous radiotherapy to the brainstem\" ו-\"Concurrent chemotherapy\". אם שדה ההקרנה של הילי כלל גזע-מוח (בפרופיל יש מעורבות גזע/פונס) — פסולה.",
+      "verdict_blockers_he": [
+        "לברר עם הרדיותרפיסט אם הגזע הוקרן",
+        "ללא טיפול כימי בו-זמנית — לברר אם ONC201/Zegfrovy נחשבים",
+        "איטליה"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07918105"
     },
     {
       "nct_id": "NCT07180927",
@@ -1343,7 +1957,19 @@
       "bbb_note": "תאי CAR-T — לא תלוי בחדירת תרופה ל-BBB.",
       "action_he": "מעקב בלבד: רלוונטי רק במקרה של התקדמות מחלה, ורק אם הגידול מבטא DLL3. הגיוס לא צפוי לפני 2027.",
       "source_url": "https://clinicaltrials.gov/study/NCT07180927",
-      "date_detected": "2026-11-07"
+      "date_detected": "2026-11-07",
+      "verdict": "at_progression",
+      "verdict_title_he": "CAR-T נגד DLL3 לגידולי מוח חוזרים/עמידים",
+      "verdict_site_he": "שנזן, סין",
+      "verdict_status_en": "NOT_YET_RECRUITING",
+      "verdict_reason_he": "נדרש \"recurrent or refractory brain tumor patients with measurable lesions\"; גם \"currently receiving antibody based therapies\" פוסל.",
+      "verdict_blockers_he": [
+        "דורש הישנות",
+        "עוד לא מגייס (יוני 2027)",
+        "סין"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07180927",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT05887882",
@@ -1368,7 +1994,19 @@
       "action_he": "מעקב בלבד: רלוונטי רק במחלה חוזרת, ובפועל כנראה לא מתאים בגלל דרישת הכריתה. הניסוי מושהה.",
       "source_url": "https://clinicaltrials.gov/study/NCT05887882",
       "date_detected": "2026-11-09",
-      "last_verified": "2026-12-14"
+      "last_verified": "2026-12-14",
+      "verdict": "at_progression",
+      "verdict_title_he": "הזרקת תאי NK לתוך הגידול להישנות גידולי מוח בילדים",
+      "verdict_site_he": "UAB, CHLA, UCSF, JHU ועוד, ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"histologically-confirmed recurrent or progressive malignant brain tumor\" ועוד \"candidates for resection of the recurrent tumor\" עם חלל ניתוח של לפחות 2x2 ס\"מ.",
+      "verdict_blockers_he": [
+        "דורש הישנות",
+        "דורש מועמדות לניתוח ו-Ommaya — בגידול תלמי כנראה בעייתי",
+        "12 שבועות מסיום RT (עבר)"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT05887882",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT06396481",
@@ -1376,7 +2014,7 @@
       "title_en": "Allogeneic Vγ9Vδ2 T Cells for Brain Malignant Glioma",
       "phase": "Phase I/II",
       "match_category": "follow",
-      "priority": "MONITOR",
+      "priority": "WATCH",
       "score": 45,
       "age_eligible": true,
       "recruiting_status": "Not Yet Recruiting",
@@ -1390,14 +2028,26 @@
       "bbb_note": "אין נתונים על חדירת BBB לגבי תאים אלו בספרות הקלינית הזמינה.",
       "action_he": "מעקב: לבדוק מתי מתחיל הגיוס והאם DMG תלמי ומחלה לאחר הקרנה נכללים.",
       "source_url": "https://clinicaltrials.gov/study/NCT06396481",
-      "last_verified": "2026-11-10"
+      "last_verified": "2026-11-10",
+      "verdict": "at_progression",
+      "verdict_title_he": "תאי Vγ9Vδ2 אלוגניים לגליומה ממאירה",
+      "verdict_site_he": "בייג'ינג (Tiantan), סין",
+      "verdict_status_en": "NOT_YET_RECRUITING",
+      "verdict_reason_he": "נדרשים \"poor postoperative effect or ineffective guidelines for conventional treatment\"; \"Use of systemic steroid drugs\" ו-\"Prior treatment with any other immune cell\" פוסלים.",
+      "verdict_blockers_he": [
+        "דורש כישלון טיפול סטנדרטי",
+        "מאגר Ommaya",
+        "סין, סטטוס לא מעודכן"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06396481",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT06465199",
       "title_he": "DFMO ו-AMXT 1501 לגידולים ממאירים בעלי פוטנציאל CNS",
       "title_en": "Eflornithine (DFMO) and AMXT 1501 for CNS Tumors and Sarcomas",
       "phase": "Phase I/II",
-      "match_category": "possible",
+      "match_category": "not_eligible",
       "priority": "MONITOR",
       "score": 52,
       "age_eligible": true,
@@ -1411,15 +2061,25 @@
       "egfr_note": null,
       "bbb_note": "DFMO מכיל ראיות בספרות לחדירה למוח; AMXT 1501 — אין נתונים ברורים.",
       "action_he": "בדוק עם צוות אם יש עניין בשילוב פולימין בהתחשב בהיסטוגנזה של H3K27M.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06465199"
+      "source_url": "https://clinicaltrials.gov/study/NCT06465199",
+      "verdict": "not_eligible",
+      "verdict_title_he": "DFMO + AMXT 1501 לנוירובלסטומה, גידולי CNS וסרקומות",
+      "verdict_site_he": "ארה\"ב (מספר אתרים)",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "בגידולי מוח רק DIPG חדש: \"Participants with H3K27m altered DMG outside of the brainstem are not eligible\".",
+      "verdict_blockers_he": [
+        "DMG תלמי פסול במפורש"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06465199",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07949448",
       "title_he": "CAR-T נגד B7-H3 (UNC) — DMG שאינו פונטיני, אחרי הקרנה",
       "title_en": "Chimeric Antigen-Receptor-Modified T Cells Targeting B7-H3",
       "phase": "Phase I/II (inferred)",
-      "match_category": "follow",
-      "priority": "WATCH",
+      "match_category": "possible",
+      "priority": "ORANGE",
       "score": 55,
       "age_eligible": true,
       "recruiting_status": "Not Yet Recruiting",
@@ -1438,7 +2098,20 @@
         "DMG פונטיני (כולל DIPG) — ב-MRI מיולי תוארה מעורבות של הפונס; יש לברר מול החוקרים",
         "סימני הרניאציה או לחץ על חוט השדרה"
       ],
-      "last_verified": "2026-12-14"
+      "last_verified": "2026-12-14",
+      "verified_on": "2026-12-23",
+      "verdict": "on_paper",
+      "verdict_title_he": "CAR-T נגד B7-H3 (UNC)",
+      "verdict_site_he": "Chapel Hill, צפון קרולינה, ארה\"ב",
+      "verdict_status_en": "NOT_YET_RECRUITING",
+      "verdict_reason_he": "\"Subjects with newly diagnosed non-pontine DMG may enroll following completion of standard radiotherapy and prior to documented disease progression\", גיל ≥2. הדרה: \"Pontine diffuse midline glioma (including DIPG)\". אין ברשומה קריטריוני טיפול קודם מפורטים.",
+      "verdict_blockers_he": [
+        "להבהיר אם יש מעורבות פונטית שפוסלת",
+        "הניסוי עוד לא מגייס (דצמבר 2026)",
+        "רשומה דלה — לברר טיפול קודם/אימונותרפיה מול הניסוי",
+        "ארה\"ב"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07949448"
     },
     {
       "nct_id": "NCT07949071",
@@ -1466,7 +2139,19 @@
         "לא רלוונטי בפרוגרסיה לפני הישנות",
         "דורש ניתוח/ביופסיה לאיסוף רקמה"
       ],
-      "last_verified": "2026-12-15"
+      "last_verified": "2026-12-15",
+      "verdict": "at_progression",
+      "verdict_title_he": "RNA-LP חיסון לגליומה חוזרת בילדים",
+      "verdict_site_he": "UF Health, Gainesville, ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Patients must have recurred or progressed after receiving surgery/biopsy and radiation therapy\" ונדרשת מועמדות לניתוח/ביופסיה לאיסוף רקמה.",
+      "verdict_blockers_he": [
+        "דורש הישנות",
+        "דורש מועמדות לניתוח",
+        "ארה\"ב"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07949071",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT04978727",
@@ -1491,15 +2176,27 @@
       "key_exclusion": [
         "שכבת DIPG: גידול פונטי, לא תלמי"
       ],
-      "last_verified": "2026-12-15"
+      "last_verified": "2026-12-15",
+      "verdict": "at_progression",
+      "verdict_title_he": "SurVaxM להישנות גידולי מוח / DIPG חדש",
+      "verdict_site_he": "ארה\"ב וקנדה (רוב האתרים מושעים)",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "DIPG חדש בלבד או \"Stratum 2\" בהישנות (גיל 1 עד פחות מ-10) עם \"survivin expression of at least 1%\" בבדיקה מרכזית.",
+      "verdict_blockers_he": [
+        "דורש הישנות",
+        "דורש רקמה עם survivin ≥1%",
+        "רוב האתרים מושעים"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT04978727",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT07455045",
       "title_he": "FZ-AD005 (נוגדן-תרופה נגד DLL3) — גליומה בדרגה גבוהה כולל DMG",
       "title_en": "A Study of FZ-AD005 in Patients With High-Grade Glioma (HGG)",
       "phase": "Phase I",
-      "match_category": "follow",
-      "priority": "WATCH",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
       "score": 15,
       "age_eligible": false,
       "recruiting_status": "Recruiting",
@@ -1518,14 +2215,24 @@
       "bbb_note": null,
       "action_he": "לא רלוונטי כעת (מבוגרים בלבד). לעקוב אם תיפתח זרוע ילדים; ייתכן שכדאי לבדוק ביטוי DLL3 ברקמה הקיימת.",
       "source_url": "https://clinicaltrials.gov/study/NCT07455045",
-      "last_verified": "2026-12-16"
+      "last_verified": "2026-12-16",
+      "verdict": "not_eligible",
+      "verdict_title_he": "FZ-AD005 (נוגדן-תרופה נגד DLL3) ל-HGG",
+      "verdict_site_he": "גואנגג'ואו, סין",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "\"Aged 18-70 years\".",
+      "verdict_blockers_he": [
+        "גיל 18+"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT07455045",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT06000787",
       "title_he": "שירותי ייעוץ מולקולרי למוקדי ROBIN (הרווארד/UCSF) — אבחון מתקדם גנומי",
       "title_en": "Molecular Consultation for ROBIN Centers (Harvard/UCSF)",
       "phase": "Service",
-      "match_category": "possible",
+      "match_category": "not_eligible",
       "priority": "MONITOR",
       "score": 55,
       "age_eligible": true,
@@ -1539,14 +2246,25 @@
       "egfr_note": "Not specified; EGFR ex20 insertion status not mentioned in trial scope",
       "bbb_note": "Not applicable — this is a consultation service, not a drug study",
       "action_he": "אם תוצאות MRI ו-molecular profiling של הילי מתעדכנות, שקול להציע למרכז ROBIN (אם בנגישות גיאוגרפית) הערות על אסטרטגיה משולבת. לא דחוף כרגע.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06000787"
+      "source_url": "https://clinicaltrials.gov/study/NCT06000787",
+      "verdict": "not_eligible",
+      "verdict_title_he": "ייעוץ מולקולרי למטופלי ROBIN (Harvard/UCSF)",
+      "verdict_site_he": "UCSF, Brigham, ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "דורש \"Enrollment on one of the following clinical trials\" (PNOC023 Arm A/B או ANBL1531) — הילי אינה רשומה; זה אינו ניסוי טיפולי.",
+      "verdict_blockers_he": [
+        "אינה רשומה ל-PNOC023",
+        "לא ניסוי טיפולי"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT06000787",
+      "verified_on": "2026-12-23"
     },
     {
       "nct_id": "NCT01106794",
       "title_he": "בנק מולקולרי של DIPG וגליומות מדיאליניות — איסוף נתונים רציף",
       "title_en": "Molecular Analysis of Diffuse Intrinsic Pontine Glioma and Brainstem Glioma Samples",
       "phase": "Observational",
-      "match_category": "follow",
+      "match_category": "not_eligible",
       "priority": "MONITOR",
       "score": 65,
       "age_eligible": true,
@@ -1561,7 +2279,17 @@
       "egfr_note": "Not specified in abstract; EGFR mutations likely included in historical biobank but no EGFR ex20-specific cohort mentioned",
       "bbb_note": "Not applicable — observational biobank",
       "action_he": "הפנייה עשויה להועיל אם יש דגימות רקמה זמינות מתוך ניתוח מקורי או בדיקה דוקטובית. יש לשאול רופא האונקולוגיה האם כבר משותף.",
-      "source_url": "https://clinicaltrials.gov/study/NCT01106794"
+      "source_url": "https://clinicaltrials.gov/study/NCT01106794",
+      "verdict": "not_eligible",
+      "verdict_title_he": "ניתוח מולקולרי של דגימות מ-DIPG וגליומות גזע-מוח",
+      "verdict_site_he": "Children's National, וושינגטון, ארה\"ב",
+      "verdict_status_en": "RECRUITING",
+      "verdict_reason_he": "הדרה: \"Patients with any type of infiltrative ... high grade glioma (WHO grade III and IV) originating outside the brainstem\"; הגידול של הילי החל בתלמוס. גם כך זה מחקר תצפיתי ולא טיפול.",
+      "verdict_blockers_he": [
+        "מקור הגידול בתלמוס"
+      ],
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT01106794",
+      "verified_on": "2026-12-23"
     }
   ]
 }

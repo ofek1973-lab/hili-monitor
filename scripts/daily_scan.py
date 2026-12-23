@@ -366,12 +366,13 @@ def analyze_with_claude(client, trials_raw, papers_raw, preprints_raw, rss_raw,
 Today: {TODAY}.
 
 ═══ PATIENT PROFILE (verified) ═══
-- Age: ~29 months (DOB 2022-05-06), female
+- Age: computed from DOB 2022-05-06 (4 years 7 months as of Dec 2026 — NOT 29 months), female
 - Diagnosis: Diffuse Midline Glioma H3K27-altered, Right thalamus + brainstem, WHO Grade 4
 - Mutations: H3K27M + EGFR exon 20 insertion + TP53 ×3
 - RT completed: 2026-08-08
-- ACTIVE TREATMENT: Zegfrovy (Sunvozertinib) — EGFR exon 20 inhibitor, gen-3, currently receiving
-- PENDING TREATMENT: ONC201 (Dordaviprone) — FDA-approved Aug 2025, ordered, en route to Israel, NOT YET STARTED
+- CURRENT TREATMENT (as of 2026-12-23, per family): ONC201 (Dordaviprone) + Zegfrovy (Sunvozertinib, EGFR exon 20 inhibitor) + peptide vaccines — all started/starting now
+- Because of this she HAS prior targeted therapy and vaccine exposure: many trials exclude prior targeted agents/vaccines or require washout — check every trial's exclusions against this
+- Shunt: programmable VP shunt + prior ETV; July 2026 shunt infection (status to verify)
 - CRITICAL: EGFR exon 20 insertion REDUCES ONC201 efficacy (SNO 2025, ICR London data)
 - BBB CRITERION: Blood-brain barrier penetration is a PRIMARY selection criterion. Zegfrovy was chosen over Amivantamab partly for superior BBB penetration.
 - Display name: הילי הודיה
@@ -403,8 +404,10 @@ Dev IDs to skip: {json.dumps(known_dev_ids[:35])}
 
 ═══ INSTRUCTIONS ═══
 Analyze ONLY items not already known. Apply strict relevance filter — only include if genuinely relevant to this patient.
-- Trials: Is patient age ≤29 months eligible? Any EGFR ex20 note? Any thalamic location inclusion?
+- Trials: Is a 4y7m post-RT patient on ONC201 + sunvozertinib + peptide vaccine eligible (age window, post-RT window, prior-targeted-therapy/vaccine exclusions, shunt)? Any EGFR ex20 note? Any thalamic location inclusion?
 - Developments: Does this change the understanding of Hili's situation, Zegfrovy, ONC201, or treatment options?
+- A development is added ONLY if it gives the family a concrete action (a question for the team, a test to request, a trial to contact). General research, preclinical or background news must NOT be added. The "action" field must be a specific step.
+- Every new trial must get a "verdict": on_paper (eligible now by listed criteria), verify (unclear criterion to check), at_progression (only after progression/relapse), not_eligible — with "verdict_reason_he" quoting the exact criterion.
 - Do NOT create alerts just to seem active. If nothing new is relevant, say so clearly.
 - Unify related findings into one development rather than creating multiple.
 - Priority:
@@ -420,6 +423,8 @@ Return ONLY valid JSON (no markdown, no preamble):
       "title_he": "כותרת עברית ברורה — המשמעות הרפואית, לא שם המחקר",
       "title_en": "Short English title",
       "phase": "Phase X",
+      "verdict": "on_paper|verify|at_progression|not_eligible",
+      "verdict_reason_he": "הסיבה, עם ציטוט הקריטריון המדויק",
       "match_category": "reasonable|possible|follow|not_eligible",
       "priority": "URGENT|DISCUSS|MONITOR",
       "score": 70,
