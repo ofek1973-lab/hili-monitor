@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-22",
-    "next_scheduled_scan": "2026-12-23",
+    "last_full_scan": "2026-12-23",
+    "next_scheduled_scan": "2026-12-24",
     "scan_type": "DAILY_AUTOMATED"
   },
   "known_trial_ids": [
@@ -202,23 +202,23 @@
     "NCT08002969": "Not yet recruiting (first posted 2026-12-18; est. start 2027-11-05; City of Hope) — age ≥4, EGFR-altered eligible, relapse/refractory allowed"
   },
   "last_run_summary": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "type": "DAILY_REALTIME",
     "changes_detected": false,
     "new_trials_added": 0,
     "new_developments_added": 0,
     "fetched": {
       "clinical_trials": 32,
-      "pubmed_papers": 3,
+      "pubmed_papers": 4,
       "preprints": 0,
       "rss_articles": 0
     },
     "key_findings": [
-      "No new trials identified with eligible age range (≤29 months) and relevant to H3K27M DMG with EGFR exon 20 insertion",
-      "Three recent papers on EGFR signaling and glioblastoma identified but none specific to pediatric DMG, H3K27M, or exon 20 mutations",
-      "No preprints or medical news items detected in last 14 days with relevance to patient's mutation profile or current treatment pathway"
+      "No new trials identified with eligible age criteria (≤29 months) or specific relevance to H3K27M DMG with EGFR exon 20 insertion in thalamic location",
+      "Recent papers on brain-penetrating nanomedicine and BBB-targeting approaches are preclinical/computational — no new human clinical data applicable to current treatment",
+      "No new regulatory, access, or clinical safety developments detected for Zegfrovy or ONC201 since last review"
     ],
-    "scan_notes": "Scanned ClinicalTrials.gov (15 live trials), PubMed last 30 days (3 papers on EGFR/glioma), bioRxiv/medRxiv last 14 days (0 preprints), medical RSS (0 items). Trial filter: age ≤29 months and brain tumor primary focus. Result: NCT05259605 (observational, age ≥18) and others adult-only or non-CNS. Papers reviewed for DMG-H3K27M relevance and EGFR ex20 context — none directly applicable. No new safety signals, regulatory updates, or access pathways detected for Zegfrovy or ONC201 since last report.",
+    "scan_notes": "Scanned: ClinicalTrials.gov live registry (15 trials), PubMed (last 30 days, 4 papers), bioRxiv/medRxiv (last 14 days, 0 preprints), medical RSS (0 items). Result: 15 trials reviewed — all either adult-only populations (min_age ≥18 years) or non-CNS indications (ONC201 trials in ovarian/endometrial cancer, colorectal prevention; GD2 CAR-T trials in neuroblastoma/solid tumors but no thalamic midline glioma cohort). PubMed papers are nanomedicine delivery methods (computational design, polymeric carriers) — hypothesis-level, no human efficacy data. No preprints published in past 14 days. No medical news items. Conclusion: No actionable new clinical information.",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
@@ -459,7 +459,11 @@
     "43223349",
     "43203395",
     "43180965",
-    "43071853"
+    "43071853",
+    "43181172",
+    "43115062",
+    "43171729",
+    "43197120"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",
