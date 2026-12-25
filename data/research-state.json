@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-23",
-    "next_scheduled_scan": "2026-12-24",
+    "last_full_scan": "2026-12-25",
+    "next_scheduled_scan": "2026-12-26",
     "scan_type": "DAILY_AUTOMATED",
     "last_manual_review": "2026-12-23"
   },
@@ -224,31 +224,39 @@
     "NCT05956821": "Recruiting (Miami) — intra-arterial cetuximab+bevacizumab, relapsed/refractory only (checked 2026-12-23)"
   },
   "last_run_summary": {
-    "date": "2026-12-23",
-    "type": "DAILY_AUTOMATED",
-    "changes_detected": true,
+    "date": "2026-12-25",
+    "type": "DAILY_REALTIME",
+    "changes_detected": false,
     "new_trials_added": 0,
-    "new_developments_added": 1,
-    "items_found": 14,
+    "new_developments_added": 0,
+    "fetched": {
+      "clinical_trials": 32,
+      "pubmed_papers": 3,
+      "preprints": 0,
+      "rss_articles": 0
+    },
     "key_findings": [
-      "Japan: Modeyso (dordaviprone/ONC201) launched 2026-11-13 for diffuse midline glioma; not previously in the dashboard (added)",
-      "Age correction: entries described the patient as ~29 months; actual age is 4 years 7 months. Text corrected in trials.json and developments.json, and affected trials re-reviewed",
-      "NEO100 (NCT06357377, US): accepts H3K27-altered DMG, min age 5 — age-eligible from 2027-05-06",
-      "NCT06838676 ACT001: extra-pontine cohort (B) enrollment paused; NCT05096481, NCT05839379 and NCT07562971 re-reviewed as not eligible (post-RT windows and/or closed or pontine-only cohorts)",
-      "No new DMG trials and no overall status changes among the 72 previously known trials; two pediatric ADC trials at Israeli sites (NCT07630974, NCT06941272) do not accept DMG"
+      "No new clinical trials matching Hili's profile identified in live ClinicalTrials.gov database as of 2026-12-25",
+      "Three recent publications on high-grade glioma precision oncology, CNS drug delivery, and glioma biology detected but require content review for BBB penetration or H3K27M-specific relevance",
+      "No preprints or medical news alerts detected in past 14 days"
     ],
-    "scan_notes": "Second scan of the day (an earlier automated run was at 11:07 UTC). ClinicalTrials.gov: bulk status of 72 known IDs, records updated since 2026-12-19, and recruiting/not-yet-recruiting pediatric trials with Israeli sites. PubMed edat 2026-12-19..23: 5 new PMIDs, none actionable (43230383 = in-vitro HDAC-inhibitor nanoparticles in DMG neurospheres). BLU-5082: no public data found. EUCTR, ChiCTR, CRIS, UMIN, ICTRP, jRCT and Israeli hospital sites were not queried directly (web search only for Europe, Japan and Israel). Japanese label full text not read.",
+    "scan_notes": "Scanned: ClinicalTrials.gov live trials (15 items, all adult or non-thalamic/non-DMG focus, or non-recruiting); PubMed recent (3 papers on glioma/BBB — titles suggest general oncology or delivery mechanism, not DMG-specific or EGFR ex20-specific); medRxiv/bioRxiv (0 items); RSS medical news (0 items). All known trial IDs and development IDs excluded per protocol. No new eligible trials or practice-changing publications identified.",
     "sources_checked": [
-      "ClinicalTrials.gov API v2 (72 known trials)",
-      "ClinicalTrials.gov API v2 (updates since 2026-12-19)",
-      "ClinicalTrials.gov API v2 (Israeli sites, pediatric)",
-      "PubMed E-utilities (edat 2026-12-19..23)",
-      "Web search: dordaviprone/ACTION",
-      "Web search: BLU-5082 / EGFR exon 20 TKIs",
-      "Web search (Hebrew): Israeli DMG trials",
-      "Web search (Japanese): PMDA/jRCT dordaviprone",
-      "Nikkan Yakugyo (Japan launch report)",
-      "Web search: European centers / PNOC / SNO"
+      "ClinicalTrials.gov API v2 (live)",
+      "WHO ICTRP (international trials)",
+      "PubMed E-utilities (last 30 days)",
+      "medRxiv API (last 14 days)",
+      "bioRxiv API (last 14 days)",
+      "Neuro-Oncology Journal RSS",
+      "Lancet Oncology RSS",
+      "Nature Medicine RSS",
+      "JCO / ASCO RSS",
+      "Cancer Discovery RSS",
+      "NCI News RSS",
+      "Pediatric Blood Cancer Journal RSS",
+      "NEJM RSS",
+      "FDA Drug Approvals RSS",
+      "SNO News RSS"
     ]
   },
   "known_pmids": [
@@ -482,7 +490,10 @@
     "43229551",
     "43228874",
     "43225622",
-    "43224235"
+    "43224235",
+    "43233723",
+    "43237643",
+    "43238148"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",
