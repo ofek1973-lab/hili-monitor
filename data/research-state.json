@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-25",
-    "next_scheduled_scan": "2026-12-26",
+    "last_full_scan": "2026-12-26",
+    "next_scheduled_scan": "2026-12-27",
     "scan_type": "DAILY_AUTOMATED",
     "last_manual_review": "2026-12-23"
   },
@@ -80,7 +80,9 @@
     "NCT01106794",
     "NCT08002969",
     "NCT07630974",
-    "NCT06941272"
+    "NCT06941272",
+    "NCT03721068",
+    "NCT06764537"
   ],
   "known_development_ids": [
     "PNOC022-SHEBA",
@@ -165,7 +167,9 @@
     "ACT-EGFR-INSERTION-LOCATION",
     "ACT-MEDICAL-DOSSIER",
     "ACT-US-CART-DECISION",
-    "ACT-PROGRESSION-PLAN"
+    "ACT-PROGRESSION-PLAN",
+    "SAVOLITINIB-MET-DMG-20261224",
+    "NIMOTUZUMAB-VINORELBINE-PONTINE-DMG-20261224"
   ],
   "trial_statuses": {
     "NCT05009992": "Recruiting — frontline window closed; Cohort 6 is now DNX-2401; NOT ELIGIBLE for new enrollment (checked 2026-12-14)",
@@ -224,11 +228,11 @@
     "NCT05956821": "Recruiting (Miami) — intra-arterial cetuximab+bevacizumab, relapsed/refractory only (checked 2026-12-23)"
   },
   "last_run_summary": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "type": "DAILY_REALTIME",
-    "changes_detected": false,
-    "new_trials_added": 0,
-    "new_developments_added": 0,
+    "changes_detected": true,
+    "new_trials_added": 2,
+    "new_developments_added": 2,
     "fetched": {
       "clinical_trials": 32,
       "pubmed_papers": 3,
@@ -236,11 +240,11 @@
       "rss_articles": 0
     },
     "key_findings": [
-      "No new clinical trials matching Hili's profile identified in live ClinicalTrials.gov database as of 2026-12-25",
-      "Three recent publications on high-grade glioma precision oncology, CNS drug delivery, and glioma biology detected but require content review for BBB penetration or H3K27M-specific relevance",
-      "No preprints or medical news alerts detected in past 14 days"
+      "שני פרסומים קליניים חדשים (סבוליטיניב ב-Ph1 DMG/DIPG, ניתוח nimotuzumab-vinorelbine בגיליומה פונטינית) העלו מנגנונים חלופיים של עמידות להטיפול EGFR וטיפולים משלימים אפשריים. זה רלוונטי למעקב עמידות דינמי של הילי למשך עלי.",
+      "הילי כרגע בTKI ex20-selective (Zegfrovy) + ClpP agonist (ONC201). לא קיימות ניסיונות חדשות שנפתחו לעיתים קרובות שהן בטוחות ו-eligible עבור קטגוריית גילה, מצב post-RT, או בטוח עם prior targeted agents + vaccines כרגע.",
+      "שום ניסוי בעולם GD2-CAR-T או מטרות חדשות אחרות שנסרקו לא מתאים לHili: גיל, אינדיקציה, או שלב קליני פתוח."
     ],
-    "scan_notes": "Scanned: ClinicalTrials.gov live trials (15 items, all adult or non-thalamic/non-DMG focus, or non-recruiting); PubMed recent (3 papers on glioma/BBB — titles suggest general oncology or delivery mechanism, not DMG-specific or EGFR ex20-specific); medRxiv/bioRxiv (0 items); RSS medical news (0 items). All known trial IDs and development IDs excluded per protocol. No new eligible trials or practice-changing publications identified.",
+    "scan_notes": "סרקו 15 ניסויים קליניים פעילים מClinicalTrials.gov (סינון שונה מ-skip list); 2 לא מתאים לגיל / אינדיקציה. סרקו 3 מאמרים שפורסמו בעיתונות ב-24-25 בדצמבר 2026: 2 בעלי נוכחות קלינית רלוונטית (savolitinib Ph1, nimotuzumab כתיאור); 1 לא רלוונטי (recurrence spinal). לא preprints או חדשות חדשות שסרוקן. סה\"כ: 2 developments דיון חדש שחייבים להעלות בביקור הבא.",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
@@ -493,7 +497,10 @@
     "43224235",
     "43233723",
     "43237643",
-    "43238148"
+    "43238148",
+    "43237633",
+    "43240071",
+    "43231414"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",

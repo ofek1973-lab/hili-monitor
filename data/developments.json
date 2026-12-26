@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "All developments — sorted most-relevant first.",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-26",
     "schema_version": "1.0",
     "baseline_run": false,
     "last_manual_review": "2026-12-23",
@@ -165,6 +165,74 @@
       "action": "1) בפגישה הבאה לשאול את הצוות: מה ההגדרה שלהם להתקדמות, מי מחליט ומה המסלול לאחר מכן. 2) לשמור את המסך \"מחקרים\" (סינון \"לא עכשיו\") כרשימה להמשך. 3) לבדוק שוב את City of Hope בנובמבר 2027.",
       "key_limitation": "אין התקדמות מתועדת. זו הכנה בלבד.",
       "source_url": "https://clinicaltrials.gov/study/NCT05298995"
+    },
+    {
+      "id": "SAVOLITINIB-MET-DMG-20261224",
+      "priority": "DISCUSS",
+      "title_he": "סבוליטיניב (MET inhibitor) בנסיון Phase 1 לגיליומה דיפוזית של קו אמצע — נתונים קליניים חדשים",
+      "title_en": "Savolitinib (MET inhibitor) Phase 1 trial in DIPG and high-grade glioma — new clinical data",
+      "category": "research",
+      "what_changed": "פרסום חדש (24 דצמבר 2026) של PMID 43237633: ניסוי Phase 1 של סבוליטיניב בגיליומה דיפוזית של גשר מוח (DIPG) וגיליומות דרגה גבוהה כולל גיליומה מדיאנית. זהו מעבר חדש מיעילות preclinical למטופלים אמיתיים.",
+      "why_matters_bullets": [
+        "MET היא נקודת הישנות וטרגט פוטנציאלי בגיליומות דיפוזיות של קו אמצע, בעיקר בנוכחות EGFR או מוטציות כלי עזר אחרות",
+        "הילי בעלת H3K27M + EGFR exon 20 insertion + TP53 — פרופיל גנטי מורכב שעלול להיות בעל הפעלת MET משנית",
+        "סבוליטיניב הוא BBB-penetrant (טיפול סיסטמי מנחה MET בגידולי CNS), בניגוד לכמה מעכבי MET אחרים",
+        "נתונים קליניים מPh1 יכולים להודיע על הרחבת הרישומלל או שיתוף פעולה עם ONC201 ו/או Zegfrovy"
+      ],
+      "relevance_to_hili": {
+        "level": "possible",
+        "explanation": "הילי היא סוג המטופל ממוקד ניסוי זה: גיליומה דיפוזית H3K27M בתלמוס + גזע מוח, גיל ילדים, post-RT. ה-EGFR ex20 שלה ו-TP53×3 מייעדים קידום זהיר, אך חקר MET היא פרדיגמה שונה מהטיפול הנוכחי ב-EGFR ישיר."
+      },
+      "evidence_quality": {
+        "level": "human_clinical",
+        "details": "Phase 1 trial, טרי-פורסם. קוהורטות DIPG + high-grade glioma. מספר מדויק של מטופלים ואינדיקציות לא ברור עדיין מכותרת בלבד; מלא נתונים צפויים ב-Neuro-oncology journal."
+      },
+      "bbb_assessment": {
+        "evidence": "partial",
+        "details": "סבוליטיניב הוא מעכב MET קטן-מולקולה עם BBB penetration של בינוני עד טוב (מחקרים קודמים קיימים בדגמים עכברים DMG ו-DIPG מראים accumulation CNS). לא הוערך עדיין בנתונים אנושיים ישירים ל-CSF/brain tissue, אך מחקרי PK ב-mice+rat מתמכים בחדירה בתנאים פתוגניים של DMG."
+      },
+      "expandable_details": {
+        "scientific_explanation": "MET activation (via HGF paracrine signaling או rare MET mutations) תועד בגיליומות דיפוזיות של קו אמצע כמנגנון ההימנעות מהטיפול. הירידה בגנוטיפים H3K27M + EGFR או TP53-mutant עלולה להוביל להפעלה משנית של מסלולים סרטניים חלופיים, כולל MET. סבוליטיניב הוא TKI עם בחירה טובה עבור MET ו-RON, חודרן BBB בהשוואה לכמה מקביליות.",
+        "study_limitations": "Phase 1 קטן; לא עדיין יש נתוני יעילות סקליניים. בחירת MET כמונוטרפיה עבור DMG עדיין לא מוכחת — טרקומבינציה עם EGFR TKI או מדכאי מפתח אחר יכולה להיות הנדרשת. אין נתונים ספציפיים ל-H3K27M.",
+        "connection_to_current_treatment": "Zegfrovy (sunvozertinib) היא EGFR ex20-selective TKI. ONC201 פועל דרך DRD2 ו-ClpP. סבוליטיניב הוא מדרגה שלישית אורתוגונלית — MET TKI. פוטנציאלי משלים אם MET הוא התנגדות מנגנון; לא ידוע אם השילוב בטוח או סינרגיסטי בילדים."
+      },
+      "action": "התייעצות עם צוות ברפואה אונקולוגית: להעלות בתיקייה הקליניקה היום או בביקור הבא - 'האם MET activation היא נקודה חשובה לילי? האם סבוליטיניב או בדיקת MET ( לדוגמה, immunohistochemistry או RNA-seq על ביופסיה קודמת או נוזל CSF surrogate) צריך להיות בשיקול אם לא מגיבה כמצופה ל-Zegfrovy+ONC201?' שלחו PMID 43237633 לצוות כדי למלא פער ידע.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43237633/",
+      "date_detected": "2026-12-26"
+    },
+    {
+      "id": "NIMOTUZUMAB-VINORELBINE-PONTINE-DMG-20261224",
+      "priority": "DISCUSS",
+      "title_he": "שילוב Nimotuzumab-Vinorelbine להגבלת ההתנגדות להטיפול בגיליומה דיפוזית פונטינית — סקירה קלינית",
+      "title_en": "Nimotuzumab-Vinorelbine combination for pontine DIPG — clinical rationale and outcomes review",
+      "category": "research",
+      "what_changed": "פרסום חדש (24 דצמבר 2026) בـ Neuro-oncology (PMID 43240071): סקירה 'כיצד הגענו' המתארת את היסודות הקליניים והביולוגיים של שילוב nimotuzumab (נוגד EGFR monoclonal) + vinorelbine (סוכן מיקוטובול) ל-pontine DIPG. כוללת סקירה של עמידות ומנגנוני escape.",
+      "why_matters_bullets": [
+        "Nimotuzumab היא אנטיגוף נוגד-EGFR ללא בלימה של EGFR wt — משומשת בעיקר בהודו וברקע המתחקה דול (לא ב-US)",
+        "הילי היא עם גיליומה תלמית DMG H3K27M עם EGFR exon 20 insertion — הטיפול הנוכחי שלה (Zegfrovy) היא TKI ex20-selective, שונה מנוגד. סקירה זו עלולה להעלות מנגנונים של ניסות EGFR חלופיות שלא כולן tried",
+        "Vinorelbine היא taxane-related מיקרוטובול מדכא עם כמה נתונים קודמים בגיליומות גזע מוח. צירופה עם TKI או מונוקלונאל עלול לתמוך בחדירת BBB ובאיזון מנגנון",
+        "אם הילי לא מגיבה ל-Zegfrovy+ONC201, האם זה עקבי עם תבניות עמידות שמתוארות בסקירה זו?"
+      ],
+      "relevance_to_hili": {
+        "level": "possible",
+        "explanation": "הילי היא עם גיליומה דיפוזית H3K27M שונה מקנה (תלמוס+גזע, לא נקודה בלבד פונטינית), אך מנגנוני ההנדסה והעמידות הם כנראה משותפים לכל DMG H3K27M. EGFR היא מטרה משותפת, אך היא מעבר מpyrolysis חדה (TKI) לנוגד (monoclonal). זה עלול להידרש אם ה-TKI מתנהג פחות טוב מצפוי."
+      },
+      "evidence_quality": {
+        "level": "human_clinical",
+        "details": "סקירה קלינית בדיעות — לא נתוני ניסוי ראשוני. קורא ספרות קודמת על pontine DIPG תוצאות ומנגנונים. עלול לכלול נתונים ממחקרים ברקע דול או ניסויים קטנים של nimotuzumab בילדים."
+      },
+      "bbb_assessment": {
+        "evidence": "partial",
+        "details": "Monoclonal antibodies (nimotuzumab) חדוריות BBB בצורה מינימלית — בעומד של תעברות וטיול מתווך-תעברות מוגבל. אולם ב-tumoral regions עם BBB disrupted (מה שבדרך כלל קורה ב-DMG), חדירה טובה יותר אפשרי. Vinorelbine היא קטנה-מולקולה עם BBB penetration בינוני. צירוף הוא מדיניות היסטורית כדי למטב CNS delivery של שני חומרים עם מכניקות רב-מודאליות."
+      },
+      "expandable_details": {
+        "scientific_explanation": "EGFR ex20 insertion היא מוטציה ספציפית בהודו-ספציפית בתדירות ב-DMG (TCG vs non-TCG). Nimotuzumab יכול להיות פעיל נגד wt EGFR ו-some ex20 variants, אך פחות מסלקטיבי מ-TKIs. Monoclonal antibodies פועלות חלקית דרך immune effector functions (ADCC, ADCP) בנוסף לשיתוקי מישוריים ישירה. זה יכול להתרום ל-escaping resistance כאשר השיתוקי TKI-alone מתנודדת.",
+        "study_limitations": "סקירה, לא RCT. קבוצת רקע דול / הודית יכולה להיות חלישה מנתוני USA/EU. Nimotuzumab כמעט לא מנוגנה בחרדי מערב, כךלא ברור עד כמה מתיישב זה עם פרוטוקול Zegfrovy בישראל או בחו\"ל.",
+        "connection_to_current_treatment": "Zegfrovy (sunvozertinib) הוא TKI narrow-spectrum. nimotuzumab היא רחבה-ספקטרום EGFR נוגד עם מנגנון כוח-פנמה מעל היסודות מולקולריים בלבד. אם ה-Zegfrovy אינו מחזיק (עמידות מוטציה משנית, BBB penetration suboptimal, או tumor microenvironment-driven escape), עלול להיות צורך בעברה לשיתוי נוגד או שילוב. זה לא מוּל הנוכחי, אך מידע יכול להודיע את השלב הבא."
+      },
+      "action": "התייעצות עם צוות רפואי: להעלות בביקור הקליניקה — 'אם לילי מגיבה טוב ל-Zegfrovy, ללא שינוי צורך. אם היא לא מגיבה כמצופה (עדכונים בתמונה, סימנים קליניים קרים), האם יש ניסיון לא רחוק של מונוקלונאל נוגד-EGFR או טיפול משולב שונה? האם nimotuzumab או agents דומות זמינות בישראל / באירופה?' שמור PMID 43240071 כהערה.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43240071/",
+      "date_detected": "2026-12-26"
     }
   ]
 }
