@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-26",
-    "next_scheduled_scan": "2026-12-27",
+    "last_full_scan": "2026-12-27",
+    "next_scheduled_scan": "2026-12-28",
     "scan_type": "DAILY_AUTOMATED",
     "last_manual_review": "2026-12-23"
   },
@@ -228,23 +228,23 @@
     "NCT05956821": "Recruiting (Miami) — intra-arterial cetuximab+bevacizumab, relapsed/refractory only (checked 2026-12-23)"
   },
   "last_run_summary": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "type": "DAILY_REALTIME",
-    "changes_detected": true,
-    "new_trials_added": 2,
-    "new_developments_added": 2,
+    "changes_detected": false,
+    "new_trials_added": 0,
+    "new_developments_added": 0,
     "fetched": {
-      "clinical_trials": 32,
-      "pubmed_papers": 3,
+      "clinical_trials": 30,
+      "pubmed_papers": 0,
       "preprints": 0,
       "rss_articles": 0
     },
     "key_findings": [
-      "שני פרסומים קליניים חדשים (סבוליטיניב ב-Ph1 DMG/DIPG, ניתוח nimotuzumab-vinorelbine בגיליומה פונטינית) העלו מנגנונים חלופיים של עמידות להטיפול EGFR וטיפולים משלימים אפשריים. זה רלוונטי למעקב עמידות דינמי של הילי למשך עלי.",
-      "הילי כרגע בTKI ex20-selective (Zegfrovy) + ClpP agonist (ONC201). לא קיימות ניסיונות חדשות שנפתחו לעיתים קרובות שהן בטוחות ו-eligible עבור קטגוריית גילה, מצב post-RT, או בטוח עם prior targeted agents + vaccines כרגע.",
-      "שום ניסוי בעולם GD2-CAR-T או מטרות חדשות אחרות שנסרקו לא מתאים לHili: גיל, אינדיקציה, או שלב קליני פתוח."
+      "No new clinical trials matching inclusion criteria identified in live ClinicalTrials.gov feed as of 2026-12-27",
+      "No new peer-reviewed publications or preprints detected in last 30 days relevant to H3K27M DMG + EGFR exon 20 + pediatric thalamic glioma",
+      "All live trials in feed are adult-only (min_age ≥18 years), non-CNS malignancies, or not yet recruiting with unclear pediatric eligibility"
     ],
-    "scan_notes": "סרקו 15 ניסויים קליניים פעילים מClinicalTrials.gov (סינון שונה מ-skip list); 2 לא מתאים לגיל / אינדיקציה. סרקו 3 מאמרים שפורסמו בעיתונות ב-24-25 בדצמבר 2026: 2 בעלי נוכחות קלינית רלוונטית (savolitinib Ph1, nimotuzumab כתיאור); 1 לא רלוונטי (recurrence spinal). לא preprints או חדשות חדשות שסרוקן. סה\"כ: 2 developments דיון חדש שחייבים להעלות בביקור הבא.",
+    "scan_notes": "Scanned: ClinicalTrials.gov live feed (15 trials), PubMed last 30 days (0 results), medRxiv/bioRxiv last 14 days (0 results), RSS medical news (0 items). All known trial IDs (n=37) and development IDs (n=31) excluded per skip list. Result: no new clinically actionable items identified for Hili (4y7m, post-RT, on ONC201 + sunvozertinib + peptide vaccine, H3K27M + EGFR ex20 + TP53 mutations, thalamic DMG WHO Grade 4).",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
