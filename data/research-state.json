@@ -82,7 +82,11 @@
     "NCT07630974",
     "NCT06941272",
     "NCT03721068",
-    "NCT06764537"
+    "NCT06764537",
+    "NCT05278208",
+    "NCT07773454",
+    "NCT04254419",
+    "NCT06687681"
   ],
   "known_development_ids": [
     "PNOC022-SHEBA",
@@ -177,7 +181,7 @@
     "NCT05580562": "Recruiting (timing window likely passed ~Sept 19 2026; verify)",
     "NCT04196413": "Recruiting",
     "NCT06305910": "Recruiting (timing window likely passed)",
-    "NCT04943848": "Recruiting",
+    "NCT04943848": "Active, not recruiting (changed from Recruiting; updated 2026-12-28)",
     "NCT04185038": "Recruiting",
     "NCT07680439": "Recruiting (verified 2026-10-28) — NOT ELIGIBLE (pontine only, ≤6 wk post-RT, no prior therapy)",
     "NCT05544526": "Recruiting — NOT ELIGIBLE (thalamic exclusion confirmed)",
@@ -225,44 +229,42 @@
     "NCT05096481": "Recruiting — NOT ELIGIBLE: HGG stratum closed 2026-08-19, ≤6 wk post-RT (checked 2026-12-23)",
     "NCT05839379": "Recruiting — NOT ELIGIBLE: enrollment ≤21 d post-RT, no prior targeted therapy (checked 2026-12-23)",
     "NCT06357377": "Recruiting (US) — intranasal NEO100, H3K27-altered DMG new or recurrent, age ≥5: age-eligible from 2027-05-06 (checked 2026-12-23)",
-    "NCT05956821": "Recruiting (Miami) — intra-arterial cetuximab+bevacizumab, relapsed/refractory only (checked 2026-12-23)"
+    "NCT05956821": "Recruiting (Miami) — intra-arterial cetuximab+bevacizumab, relapsed/refractory only (checked 2026-12-23)",
+    "NCT04870944": "Suspended — Phase 2 accrual goals met (updated 2026-12-28)",
+    "NCT05278208": "Recruiting (Cincinnati, Columbus) — age ≥4, recurrent/progressive/refractory only, DOTATATE PET uptake required (checked 2026-12-28)",
+    "NCT07773454": "Recruiting (Cincinnati; listed start 2027-01-31) — relapsed/refractory solid incl. CNS tumors (checked 2026-12-28)",
+    "NCT04254419": "Recruiting — NOT ELIGIBLE: DMG/DIPG excluded (checked 2026-12-28)",
+    "NCT06687681": "Recruiting (Iran) — NOT ELIGIBLE: newly diagnosed only (checked 2026-12-28)"
   },
   "last_run_summary": {
     "date": "2026-12-28",
-    "type": "DAILY_REALTIME",
-    "changes_detected": false,
-    "new_trials_added": 0,
+    "type": "DAILY_AUTOMATED",
+    "changes_detected": true,
+    "new_trials_added": 2,
     "new_developments_added": 0,
-    "fetched": {
-      "clinical_trials": 30,
-      "pubmed_papers": 0,
-      "preprints": 0,
-      "rss_articles": 0
-    },
+    "items_found": 6,
     "key_findings": [
-      "No new clinical trials matching inclusion criteria identified in live ClinicalTrials.gov feed as of 2026-12-28",
-      "All ONC201 trials in active recruitment are adult-only (min age ≥18 years); patient is 4y7m",
-      "CAR-T trials present (GD2-based, multi-antigen) are either pediatric-eligible but NOT yet recruiting, or recruiting only in China with unclear pediatric DMG experience",
-      "No new PubMed/medRxiv/bioRxiv publications detected in past 30 days",
-      "No medical news items regarding H3K27M DMG, EGFR exon 20 inhibitors, ONC201, or pediatric brainstem glioma"
+      "NCT04943848 (DIPGVax, US) closed to enrollment: Recruiting → Active, not recruiting; patient was already ineligible",
+      "Two open US trials added for progression only: NCT05278208 (Lutathera, age ≥4) and NCT07773454 (zanzalintinib)",
+      "Corrected two entries from the 2026-12-26 run against the abstracts: savolitinib (no responses among 7 MET-selected patients) and nimotuzumab-vinorelbine (retrospective cohort, P=0.065); both moved from DISCUSS to WATCH",
+      "Corrected NCT03721068: GD2 is an established target in H3K27M DMG; the trial is ineligible because it excludes CNS disease",
+      "No new frontline option, no trial newly open to the patient at Israeli sites, and no ACTION results found"
     ],
-    "scan_notes": "Scanned: 15 live ClinicalTrials.gov entries (13 not previously known), 0 PubMed papers (past 30d), 0 preprints (past 14d), 0 RSS news items. No new adult or pediatric DMG-specific trials identified. ONC201 adult trials (ovarian, endometrial, colorectal prevention) are age-ineligible. CAR-T trials (GD2, multi-target) lack CNS DMG data and most are non-recruiting. No safety signals, regulatory updates, or access announcements detected.",
+    "scan_notes": "Second scan of the day (earlier automated run 12:46 UTC). BLU-5082: no public data found. CTIS query returned 4 DMG trials; statuses not re-reviewed in detail. jRCT returned HTTP 503 and ChiCTR HTTP 405. WHO ICTRP, UMIN, CRIS, PMDA and hospital websites were not queried directly; Israel, Japan and Europe were covered by general web search only, with no new findings. New papers read as abstracts only.",
     "sources_checked": [
-      "ClinicalTrials.gov API v2 (live)",
-      "WHO ICTRP (international trials)",
-      "PubMed E-utilities (last 30 days)",
-      "medRxiv API (last 14 days)",
-      "bioRxiv API (last 14 days)",
-      "Neuro-Oncology Journal RSS",
-      "Lancet Oncology RSS",
-      "Nature Medicine RSS",
-      "JCO / ASCO RSS",
-      "Cancer Discovery RSS",
-      "NCI News RSS",
-      "Pediatric Blood Cancer Journal RSS",
-      "NEJM RSS",
-      "FDA Drug Approvals RSS",
-      "SNO News RSS"
+      "ClinicalTrials.gov API v2 (74 known trials)",
+      "ClinicalTrials.gov API v2 (updates since 2026-12-20)",
+      "ClinicalTrials.gov API v2 (open DMG/H3K27M/DIPG trials, any date)",
+      "ClinicalTrials.gov API v2 (Israeli sites, pediatric)",
+      "PubMed E-utilities (edat 2026-12-22..28)",
+      "Europe PMC (published 2026-12-20..28)",
+      "EU CTIS public search (diffuse midline glioma)",
+      "Web search: dordaviprone/ACTION/EMA",
+      "Web search: CAR-T DMG",
+      "Web search: BLU-5082 / EGFR exon 20",
+      "Web search (Hebrew): Israeli DMG trials",
+      "Web search (Japanese): jRCT/dordaviprone",
+      "Web search: European centers"
     ]
   },
   "known_pmids": [
@@ -502,7 +504,8 @@
     "43238148",
     "43237633",
     "43240071",
-    "43231414"
+    "43231414",
+    "43237640"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",
