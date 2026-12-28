@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-27",
-    "next_scheduled_scan": "2026-12-28",
+    "last_full_scan": "2026-12-28",
+    "next_scheduled_scan": "2026-12-29",
     "scan_type": "DAILY_AUTOMATED",
     "last_manual_review": "2026-12-23"
   },
@@ -228,7 +228,7 @@
     "NCT05956821": "Recruiting (Miami) — intra-arterial cetuximab+bevacizumab, relapsed/refractory only (checked 2026-12-23)"
   },
   "last_run_summary": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "type": "DAILY_REALTIME",
     "changes_detected": false,
     "new_trials_added": 0,
@@ -240,11 +240,13 @@
       "rss_articles": 0
     },
     "key_findings": [
-      "No new clinical trials matching inclusion criteria identified in live ClinicalTrials.gov feed as of 2026-12-27",
-      "No new peer-reviewed publications or preprints detected in last 30 days relevant to H3K27M DMG + EGFR exon 20 + pediatric thalamic glioma",
-      "All live trials in feed are adult-only (min_age ≥18 years), non-CNS malignancies, or not yet recruiting with unclear pediatric eligibility"
+      "No new clinical trials matching inclusion criteria identified in live ClinicalTrials.gov feed as of 2026-12-28",
+      "All ONC201 trials in active recruitment are adult-only (min age ≥18 years); patient is 4y7m",
+      "CAR-T trials present (GD2-based, multi-antigen) are either pediatric-eligible but NOT yet recruiting, or recruiting only in China with unclear pediatric DMG experience",
+      "No new PubMed/medRxiv/bioRxiv publications detected in past 30 days",
+      "No medical news items regarding H3K27M DMG, EGFR exon 20 inhibitors, ONC201, or pediatric brainstem glioma"
     ],
-    "scan_notes": "Scanned: ClinicalTrials.gov live feed (15 trials), PubMed last 30 days (0 results), medRxiv/bioRxiv last 14 days (0 results), RSS medical news (0 items). All known trial IDs (n=37) and development IDs (n=31) excluded per skip list. Result: no new clinically actionable items identified for Hili (4y7m, post-RT, on ONC201 + sunvozertinib + peptide vaccine, H3K27M + EGFR ex20 + TP53 mutations, thalamic DMG WHO Grade 4).",
+    "scan_notes": "Scanned: 15 live ClinicalTrials.gov entries (13 not previously known), 0 PubMed papers (past 30d), 0 preprints (past 14d), 0 RSS news items. No new adult or pediatric DMG-specific trials identified. ONC201 adult trials (ovarian, endometrial, colorectal prevention) are age-ineligible. CAR-T trials (GD2, multi-target) lack CNS DMG data and most are non-recruiting. No safety signals, regulatory updates, or access announcements detected.",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
