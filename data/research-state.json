@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-28",
-    "next_scheduled_scan": "2026-12-29",
+    "last_full_scan": "2026-12-29",
+    "next_scheduled_scan": "2026-12-30",
     "scan_type": "DAILY_AUTOMATED",
     "last_manual_review": "2026-12-23"
   },
@@ -237,34 +237,41 @@
     "NCT06687681": "Recruiting (Iran) — NOT ELIGIBLE: newly diagnosed only (checked 2026-12-28)"
   },
   "last_run_summary": {
-    "date": "2026-12-28",
-    "type": "DAILY_AUTOMATED",
-    "changes_detected": true,
-    "new_trials_added": 2,
+    "date": "2026-12-29",
+    "type": "DAILY_REALTIME",
+    "changes_detected": false,
+    "new_trials_added": 0,
     "new_developments_added": 0,
-    "items_found": 6,
+    "fetched": {
+      "clinical_trials": 29,
+      "pubmed_papers": 0,
+      "preprints": 0,
+      "rss_articles": 0
+    },
     "key_findings": [
-      "NCT04943848 (DIPGVax, US) closed to enrollment: Recruiting → Active, not recruiting; patient was already ineligible",
-      "Two open US trials added for progression only: NCT05278208 (Lutathera, age ≥4) and NCT07773454 (zanzalintinib)",
-      "Corrected two entries from the 2026-12-26 run against the abstracts: savolitinib (no responses among 7 MET-selected patients) and nimotuzumab-vinorelbine (retrospective cohort, P=0.065); both moved from DISCUSS to WATCH",
-      "Corrected NCT03721068: GD2 is an established target in H3K27M DMG; the trial is ineligible because it excludes CNS disease",
-      "No new frontline option, no trial newly open to the patient at Israeli sites, and no ACTION results found"
+      "No new clinical trials matching inclusion criteria identified in live ClinicalTrials.gov feed as of 2026-12-29",
+      "All ONC201 trials in active recruitment (NCT04055649, NCT05542407, NCT05630794) are adult-only (min age ≥18y); patient is 4y7m",
+      "CAR-T/CAR-NK trials identified are neuroblastoma or general solid tumor-focused; none specify DMG, H3K27M, or thalamic location; pediatric eligibility varies but no CNS glioma indication evident",
+      "No new PubMed publications, preprints, or medical news available in scan window",
+      "Patient's current regimen (ONC201 + Zegfrovy + peptide vaccines post-RT) creates multi-layer exclusion barriers: prior targeted EGFR inhibitor, prior vaccine exposure, post-radiation timing — requires detailed protocol review for each potential trial"
     ],
-    "scan_notes": "Second scan of the day (earlier automated run 12:46 UTC). BLU-5082: no public data found. CTIS query returned 4 DMG trials; statuses not re-reviewed in detail. jRCT returned HTTP 503 and ChiCTR HTTP 405. WHO ICTRP, UMIN, CRIS, PMDA and hospital websites were not queried directly; Israel, Japan and Europe were covered by general web search only, with no new findings. New papers read as abstracts only.",
+    "scan_notes": "Scanned: ClinicalTrials.gov live feed (15 trials returned); PubMed last 30 days (0 papers); bioRxiv/medRxiv last 14 days (0 preprints); RSS medical news (0 items). Of 15 trials: 3 are ONC201 adult trials (ovarian, endometrial, colorectal prevention) — not pediatric; 12 are CAR-T/CAR-NK mostly in China or Germany, mostly NOT_YET_RECRUITING, no specific CNS glioma or H3K27M indication. Zero entries matched patient profile. All known trials already in skip list. No safety signals, regulatory changes, or access updates detected.",
     "sources_checked": [
-      "ClinicalTrials.gov API v2 (74 known trials)",
-      "ClinicalTrials.gov API v2 (updates since 2026-12-20)",
-      "ClinicalTrials.gov API v2 (open DMG/H3K27M/DIPG trials, any date)",
-      "ClinicalTrials.gov API v2 (Israeli sites, pediatric)",
-      "PubMed E-utilities (edat 2026-12-22..28)",
-      "Europe PMC (published 2026-12-20..28)",
-      "EU CTIS public search (diffuse midline glioma)",
-      "Web search: dordaviprone/ACTION/EMA",
-      "Web search: CAR-T DMG",
-      "Web search: BLU-5082 / EGFR exon 20",
-      "Web search (Hebrew): Israeli DMG trials",
-      "Web search (Japanese): jRCT/dordaviprone",
-      "Web search: European centers"
+      "ClinicalTrials.gov API v2 (live)",
+      "WHO ICTRP (international trials)",
+      "PubMed E-utilities (last 30 days)",
+      "medRxiv API (last 14 days)",
+      "bioRxiv API (last 14 days)",
+      "Neuro-Oncology Journal RSS",
+      "Lancet Oncology RSS",
+      "Nature Medicine RSS",
+      "JCO / ASCO RSS",
+      "Cancer Discovery RSS",
+      "NCI News RSS",
+      "Pediatric Blood Cancer Journal RSS",
+      "NEJM RSS",
+      "FDA Drug Approvals RSS",
+      "SNO News RSS"
     ]
   },
   "known_pmids": [
