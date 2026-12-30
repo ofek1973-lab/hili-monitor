@@ -86,7 +86,11 @@
     "NCT05278208",
     "NCT07773454",
     "NCT04254419",
-    "NCT06687681"
+    "NCT06687681",
+    "NCT05717712",
+    "NCT05717699",
+    "NCT06896110",
+    "NCT05697874"
   ],
   "known_development_ids": [
     "PNOC022-SHEBA",
@@ -190,7 +194,7 @@
     "NCT07584499": "Recruiting (verified 2026-10-26) — for relapse only, China",
     "NCT04732065": "Recruiting",
     "NCT04808245": "Completed (2026-12-14)",
-    "NCT06838676": "Recruiting — Cohort A pontine DIPG only (28–35 d post-RT); Cohort B (extra-pontine relapse) ENROLLMENT PAUSED; NOT ELIGIBLE now (checked 2026-12-23)",
+    "NCT06838676": "Recruiting — Cohort A pontine DIPG only (28–35 d post-RT); Cohort B (extra-pontine relapse) ENROLLMENT PAUSED; NOT ELIGIBLE now (record updated 2026-12-22, Cohort B still paused; checked 2026-12-30)",
     "NCT07501156": "Not yet recruiting (estimated 2027, China)",
     "NCT07796061": "Recruiting (opened 2026-12-04) — LIKELY NOT ELIGIBLE (prior targeted therapy excluded)",
     "NCT07076498": "Recruiting — NOT ELIGIBLE (4–8 wk post-RT window passed ~2026-10-03)",
@@ -223,7 +227,7 @@
     "NCT04978727": "Recruiting (COG SurVaxM) — progressive/relapsed HGG or newly diagnosed pontine DIPG; relapse only (checked 2026-12-15)",
     "NCT07455045": "Recruiting (China) — adults 18–70 only; DLL3 ADC incl. post-RT DMG cohort; NOT ELIGIBLE (checked 2026-12-16)",
     "NCT08002969": "Not yet recruiting (first posted 2026-12-18; est. start 2027-11-05; City of Hope) — age ≥4, EGFR-altered eligible, relapse/refractory allowed",
-    "NCT07630974": "Recruiting incl. Sheba, Schneider, Rambam (I-DXd, B7-H3) — NOT ELIGIBLE: primary CNS tumors excluded (checked 2026-12-23)",
+    "NCT07630974": "Recruiting incl. Sheba, Schneider, Rambam (I-DXd, B7-H3) — NOT ELIGIBLE: primary CNS tumors excluded (checked 2026-12-30)",
     "NCT06941272": "Recruiting incl. Sheba, Rambam (HER3-DXd) — NOT ELIGIBLE: RMS/hepatoblastoma only (checked 2026-12-23)",
     "NCT07562971": "Not yet recruiting (Utrecht, est. Jan 2027) — NOT ELIGIBLE: brainstem-centered only, ≤12 wk post-RT (checked 2026-12-23)",
     "NCT05096481": "Recruiting — NOT ELIGIBLE: HGG stratum closed 2026-08-19, ≤6 wk post-RT (checked 2026-12-23)",
@@ -232,43 +236,44 @@
     "NCT05956821": "Recruiting (Miami) — intra-arterial cetuximab+bevacizumab, relapsed/refractory only (checked 2026-12-23)",
     "NCT04870944": "Suspended — Phase 2 accrual goals met (updated 2026-12-28)",
     "NCT05278208": "Recruiting (Cincinnati, Columbus) — age ≥4, recurrent/progressive/refractory only, DOTATATE PET uptake required (checked 2026-12-28)",
-    "NCT07773454": "Recruiting (Cincinnati; listed start 2027-01-31) — relapsed/refractory solid incl. CNS tumors (checked 2026-12-28)",
+    "NCT07773454": "Recruiting (Cincinnati; listed start 2027-01-31) — relapsed/refractory solid incl. CNS tumors (checked 2026-12-30)",
     "NCT04254419": "Recruiting — NOT ELIGIBLE: DMG/DIPG excluded (checked 2026-12-28)",
-    "NCT06687681": "Recruiting (Iran) — NOT ELIGIBLE: newly diagnosed only (checked 2026-12-28)"
+    "NCT06687681": "Recruiting (Iran) — NOT ELIGIBLE: newly diagnosed only (checked 2026-12-28)",
+    "NCT05717712": "Listed Recruiting (stale since 2024-02) — NOT ELIGIBLE: untreated DIPG only; dose escalation completed per PMID 40721414 (checked 2026-12-30)",
+    "NCT05717699": "Listed Recruiting (stale since 2024-02) — NOT ELIGIBLE: progressive DIPG; enrollment halted per PMID 40721414 (checked 2026-12-30)",
+    "NCT06896110": "Enrolling by invitation (Iowa City) — NOT ELIGIBLE: age ≥13 (checked 2026-12-30)",
+    "NCT05697874": "Recruiting incl. Sheba, Schneider, Rambam, Dana-Dwek — biospecimen registry only, not a treatment (checked 2026-12-30)"
   },
   "last_run_summary": {
     "date": "2026-12-30",
-    "type": "DAILY_REALTIME",
-    "changes_detected": false,
-    "new_trials_added": 0,
+    "type": "DAILY_AUTOMATED",
+    "changes_detected": true,
+    "new_trials_added": 2,
     "new_developments_added": 0,
-    "fetched": {
-      "clinical_trials": 31,
-      "pubmed_papers": 1,
-      "preprints": 0,
-      "rss_articles": 0
-    },
+    "items_found": 4,
     "key_findings": [
-      "No new clinical trials matching inclusion criteria identified in live ClinicalTrials.gov dataset (all 15 trials are adult ≥18y, non-CNS, or non-brain-tumor focused)",
-      "Single recent publication (PMID 43251978) on innate immune priming + adjuvants for adult glioblastoma vaccine — not pediatric, not DMG-specific, not applicable to current 4y7m post-RT status"
+      "No status change in any of the 80 previously tracked trials, and no new option for the patient",
+      "Two Beijing DIPG oncolytic-virus trials added as NOT ELIGIBLE (NCT05717712, NCT05717699): registry still says Recruiting, but the 2025 paper reports completed/halted enrollment",
+      "NCT06838676 (ACT001) record updated 2026-12-22: Cohort B, the arm covering extra-pontine relapse, is still paused",
+      "Ixazomib (PMID 43252293): no survival benefit in orthotopic pediatric brain tumor models; insufficient CNS penetration likely",
+      "No ACTION results found; company guidance remains interim analysis in H1 2027"
     ],
-    "scan_notes": "Scanned: 15 live trials (all excluded: age ≥18y or non-CNS disease), 1 recent PubMed article (adult GBM vaccine adjuvants, not pediatric DMG), 0 preprints, 0 medical news items. All major trial IDs in skip list already reviewed. No new BBB-penetrant EGFR ex20-relevant agents, no new pediatric CNS trials, no new safety signals for ONC201 + Zegfrovy + vaccine combination.",
+    "scan_notes": "Second scan of the day (earlier cloud run 11:30 UTC). BLU-5082: no public data found. No EMA/CHMP opinion on dordaviprone found. jRCT returned HTTP 503 and ChiCTR HTTP 405. A CRIS query returned no readable results. WHO ICTRP and UMIN home pages loaded but were not searched. EUCTR (legacy), PMDA, SNO/ASCO/SIOPE, cancer.org.il and hospital websites were not queried directly. Israel, Japan and Europe were otherwise covered by general web search. New papers read as abstracts only.",
     "sources_checked": [
-      "ClinicalTrials.gov API v2 (live)",
-      "WHO ICTRP (international trials)",
-      "PubMed E-utilities (last 30 days)",
-      "medRxiv API (last 14 days)",
-      "bioRxiv API (last 14 days)",
-      "Neuro-Oncology Journal RSS",
-      "Lancet Oncology RSS",
-      "Nature Medicine RSS",
-      "JCO / ASCO RSS",
-      "Cancer Discovery RSS",
-      "NCI News RSS",
-      "Pediatric Blood Cancer Journal RSS",
-      "NEJM RSS",
-      "FDA Drug Approvals RSS",
-      "SNO News RSS"
+      "ClinicalTrials.gov API v2 (80 known trials)",
+      "ClinicalTrials.gov API v2 (open DMG/H3K27M/DIPG trials, any date)",
+      "ClinicalTrials.gov API v2 (pediatric CNS updates since 2026-12-22)",
+      "ClinicalTrials.gov API v2 (Israel, pediatric)",
+      "ClinicalTrials.gov API v2 (EGFR exon 20; ONC201/ONC206)",
+      "PubMed E-utilities (edat 2026-12-21..31)",
+      "Europe PMC (published 2026-12-20..31)",
+      "EU CTIS public search (4 DMG trials)",
+      "Web search: ACTION / dordaviprone / EMA",
+      "Web search: BLU-5082 / EGFR exon 20",
+      "Web search: CAR-T DMG",
+      "Web search (Hebrew): Israeli DMG trials",
+      "Web search (Japanese): jRCT/dordaviprone",
+      "Web search: European centers"
     ]
   },
   "known_pmids": [
@@ -510,7 +515,13 @@
     "43240071",
     "43231414",
     "43237640",
-    "43251978"
+    "43251978",
+    "43219562",
+    "43246231",
+    "43252293",
+    "43255371",
+    "43244088",
+    "40721414"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",

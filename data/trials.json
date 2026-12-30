@@ -2410,6 +2410,81 @@
         "אתר יחיד; ארה\"ב"
       ],
       "verdict_source_url": "https://clinicaltrials.gov/study/NCT07773454"
+    },
+    {
+      "nct_id": "NCT05717712",
+      "phase": "Phase I",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
+      "age_eligible": true,
+      "location_he": "סין — בייג'ינג",
+      "egfr_note": null,
+      "bbb_note": "הווירוס מוזרק ישירות לגידול, ולכן אינו תלוי בחדירה ממחזור הדם.",
+      "verified_on": "2026-12-30",
+      "verdict": "not_eligible",
+      "verdict_site_he": "בייג'ינג, סין",
+      "verdict_status_en": "כנראה הסתיים",
+      "recruiting_status": "Listed as Recruiting, but not updated since 2024-02; published results indicate enrollment ended",
+      "date_detected": "2026-12-30",
+      "title_he": "וירוס אונקוליטי Ad-TD-nsIL12 ל-DIPG חדש בילדים",
+      "title_en": "Oncolytic Virus Ad-TD-nsIL12 for Primary Pediatric DIPG",
+      "score": 10,
+      "summary_he": "וירוס שמוזרק לגידול. התוצאות פורסמו ב-2025: 9 ילדים, 3 תגובות חלקיות, חציון הישרדות 11.3 חודשים מתחילת המחלה. ההשוואה היא לנתוני עבר של אותו מרכז, בלי קבוצת ביקורת.",
+      "key_inclusion": [
+        "Age 1–18 years",
+        "Newly diagnosed DIPG on MRI",
+        "No previous treatment for DIPG"
+      ],
+      "action_he": "אין פעולה.",
+      "verdict_title_he": "וירוס Ad-TD-nsIL12 ל-DIPG חדש",
+      "verdict_reason_he": "הניסוי דורש \"No previous treatment for DIPG\", ומיועד ל-DIPG (גידול בפונס). הרשומה עדיין מציגה גיוס פתוח, אבל לא עודכנה מפברואר 2024, ולפי המאמר שלב העלאת המינון הושלם.",
+      "verdict_blockers_he": [
+        "נדרש חולה שלא קיבל שום טיפול",
+        "DIPG בלבד",
+        "הגיוס כנראה הסתיים, למרות הרישום",
+        "סין"
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT05717712",
+      "results_url": "https://pubmed.ncbi.nlm.nih.gov/40721414/",
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT05717712"
+    },
+    {
+      "nct_id": "NCT05717699",
+      "phase": "Phase I",
+      "match_category": "not_eligible",
+      "priority": "MONITOR",
+      "age_eligible": true,
+      "location_he": "סין — בייג'ינג",
+      "egfr_note": null,
+      "bbb_note": "הווירוס מוזרק ישירות לגידול, ולכן אינו תלוי בחדירה ממחזור הדם.",
+      "verified_on": "2026-12-30",
+      "verdict": "not_eligible",
+      "verdict_site_he": "בייג'ינג, סין",
+      "verdict_status_en": "כנראה הסתיים",
+      "recruiting_status": "Listed as Recruiting, but not updated since 2024-02; published results indicate enrollment ended",
+      "date_detected": "2026-12-30",
+      "title_he": "וירוס אונקוליטי Ad-TD-nsIL12 ל-DIPG מתקדם בילדים",
+      "title_en": "Oncolytic Virus Ad-TD-nsIL12 for Progressive Pediatric DIPG",
+      "score": 15,
+      "summary_he": "אותו וירוס, לילדים שמחלתם התקדמה. התוצאות פורסמו ב-2025: 6 ילדים, ללא תגובות, 3 עם מחלה יציבה, חציון הישרדות 6.4 חודשים מהטיפול. הגיוס לקבוצה זו הופסק.",
+      "key_inclusion": [
+        "Age 1–18 years",
+        "Progression confirmed by MRI",
+        "Biopsy-confirmed DIPG"
+      ],
+      "action_he": "אין פעולה.",
+      "verdict_title_he": "וירוס Ad-TD-nsIL12 ל-DIPG מתקדם",
+      "verdict_reason_he": "מיועד ל-DIPG אחרי התקדמות. לפי המאמר \"Enrollment in Group B was halted\", אף שהרשומה עדיין מציגה גיוס פתוח ולא עודכנה מפברואר 2024.",
+      "verdict_blockers_he": [
+        "הגיוס הופסק לפי המאמר",
+        "DIPG בלבד, אחרי התקדמות",
+        "פוסל חיסון כלשהו ב-30 הימים שלפני הטיפול",
+        "פוסל גידול במספר מוקדים",
+        "סין"
+      ],
+      "source_url": "https://clinicaltrials.gov/study/NCT05717699",
+      "results_url": "https://pubmed.ncbi.nlm.nih.gov/40721414/",
+      "verdict_source_url": "https://clinicaltrials.gov/study/NCT05717699"
     }
   ]
 }
