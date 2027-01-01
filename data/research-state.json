@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2026-12-31",
-    "next_scheduled_scan": "2027-01-01",
+    "last_full_scan": "2027-01-01",
+    "next_scheduled_scan": "2027-01-02",
     "scan_type": "DAILY_AUTOMATED",
     "last_manual_review": "2026-12-23"
   },
@@ -245,25 +245,23 @@
     "NCT05697874": "Recruiting incl. Sheba, Schneider, Rambam, Dana-Dwek — biospecimen registry only, not a treatment (checked 2026-12-30)"
   },
   "last_run_summary": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "type": "DAILY_REALTIME",
     "changes_detected": false,
     "new_trials_added": 0,
     "new_developments_added": 0,
     "fetched": {
       "clinical_trials": 31,
-      "pubmed_papers": 5,
+      "pubmed_papers": 2,
       "preprints": 0,
       "rss_articles": 0
     },
     "key_findings": [
-      "אין משפטים קליניים פעילים חדשים התואמים לפרופיל של הילי (גיל 4y7m, DMG H3K27M + EGFR exon 20, post-RT, על ONC201 + Zegfrovy + vaccines)",
-      "כל המשפטים בחיפוש הנוכחי דורשים גיל ≥18 שנים או שנועדו לסוגי סרטן שונים (endometrial, colorectal, ovarian, neuroblastoma, lymphoma); אף אחד לא מכיל קריטריוני הכללה עבור DMG תלמוסי או H3K27M בגיל הילדות",
-      "5 מאמרים אחרונים ב-PubMed (תאריכים: 2026-12-31 עד 2027-05) עוסקים בנושאים כלליים של חדירת BBB וטיפול בגליומה, אך אף אחד לא מתייחס למוטציות ספציפיות של הילי או לממצאים קליניים חדשים על ONC201/Zegfrovy בהקשר של EGFR exon 20",
-      "אין preprints חדשים (ב-14 ימים אחרונים) המתייחסים לתחום זה",
-      "אין עדכוני חדשות רפואיות"
+      "No new trials identified that meet eligibility criteria for a 4y7m post-RT patient on active ONC201 + Zegfrovy + peptide vaccine therapy",
+      "All live ClinicalTrials.gov results returned are adult-only (≥18y) or non-brain-tumor focused; no pediatric DMG or H3K27M-specific trials in current scan",
+      "Two recent PubMed papers detected but neither addresses H3K27M, EGFR exon 20, thalamic glioma, or ONC201/Zegfrovy combination efficacy/resistance"
     ],
-    "scan_notes": "סרק כלל: 15 משפטים פעילים ב-ClinicalTrials.gov (recruting + not_yet_recruiting), 5 מאמרים ב-PubMed מ-30 היום האחרונים, 0 preprints ב-14 יום אחרונים, 0 עדכוני RSS. התוצאה: אף משפט או פיתוח חדש לא עומד לקריטריוני הסינון למטופלת בגיל 4y7m עם DMG תלמוסי H3K27M + EGFR exon 20 insertion, post-RT, על targeted therapy מרובה + vaccines. מאמרים ב-PubMed הם כלליים (BBB delivery, glioma therapeutics) ללא הערות על המוטציה הספציפית או החוסר יעילות של ONC201 כאשר EGFR exon 20 קיים.",
+    "scan_notes": "Scanned: 15 live ClinicalTrials.gov results (all age ≥18y or non-oncology focus), 2 recent PubMed papers (glioblastoma biomarkers & macrophage immunophenotype — not mutation-specific or treatment-focused), 0 preprints, 0 medical news items. No new pediatric DMG, H3K27M vaccine, EGFR exon 20 inhibitor combination, or ONC201 CNS efficacy trials identified. No safety signals, regulatory updates, or access pathways detected.",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
@@ -532,7 +530,9 @@
     "42523098",
     "41992448",
     "43256953",
-    "43257375"
+    "43257375",
+    "42379463",
+    "41582518"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",
