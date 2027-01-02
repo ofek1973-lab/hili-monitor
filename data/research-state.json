@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "Tracks what has been seen before — used for change detection in daily runs",
-    "last_full_scan": "2027-01-01",
-    "next_scheduled_scan": "2027-01-02",
+    "last_full_scan": "2027-01-02",
+    "next_scheduled_scan": "2027-01-03",
     "scan_type": "DAILY_AUTOMATED",
     "last_manual_review": "2026-12-23"
   },
@@ -177,7 +177,9 @@
     "ACT-US-CART-DECISION",
     "ACT-PROGRESSION-PLAN",
     "SAVOLITINIB-MET-DMG-20261224",
-    "NIMOTUZUMAB-VINORELBINE-PONTINE-DMG-20261224"
+    "NIMOTUZUMAB-VINORELBINE-PONTINE-DMG-20261224",
+    "ONC201-H3K27M-MECHANISMS-20270102",
+    "FERROPTOSIS-DMG-THALAMIC-20270102"
   ],
   "trial_statuses": {
     "NCT05009992": "Recruiting — frontline window closed; Cohort 6 is now DNX-2401; NOT ELIGIBLE for new enrollment (checked 2026-12-14)",
@@ -245,11 +247,11 @@
     "NCT05697874": "Recruiting incl. Sheba, Schneider, Rambam, Dana-Dwek — biospecimen registry only, not a treatment (checked 2026-12-30)"
   },
   "last_run_summary": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "type": "DAILY_REALTIME",
-    "changes_detected": false,
+    "changes_detected": true,
     "new_trials_added": 0,
-    "new_developments_added": 0,
+    "new_developments_added": 2,
     "fetched": {
       "clinical_trials": 31,
       "pubmed_papers": 2,
@@ -257,11 +259,9 @@
       "rss_articles": 0
     },
     "key_findings": [
-      "No new trials identified that meet eligibility criteria for a 4y7m post-RT patient on active ONC201 + Zegfrovy + peptide vaccine therapy",
-      "All live ClinicalTrials.gov results returned are adult-only (≥18y) or non-brain-tumor focused; no pediatric DMG or H3K27M-specific trials in current scan",
-      "Two recent PubMed papers detected but neither addresses H3K27M, EGFR exon 20, thalamic glioma, or ONC201/Zegfrovy combination efficacy/resistance"
+      "סקירה ינואר 2027 בתוך Genes & Diseases על מנגנונים ONC201 ב-H3K27M — רלוונטי ישיר ליומידי טיפול הילי. צוות רפואי צריך לעיין כדי להבין מנגנונים צפויים ו-biomarkers."
     ],
-    "scan_notes": "Scanned: 15 live ClinicalTrials.gov results (all age ≥18y or non-oncology focus), 2 recent PubMed papers (glioblastoma biomarkers & macrophage immunophenotype — not mutation-specific or treatment-focused), 0 preprints, 0 medical news items. No new pediatric DMG, H3K27M vaccine, EGFR exon 20 inhibitor combination, or ONC201 CNS efficacy trials identified. No safety signals, regulatory updates, or access pathways detected.",
+    "scan_notes": "סריקה: ClinicalTrials.gov (15 טיפולים פעיל לא רלוונטי עבור גיל או אינדיקציה או קודם טיפול הדרישות), PubMed (30 ימים אחרונים = 2 מאמרים רלוונטיים גבוהים על ONC201-H3K27M ופרופטוזיס DMG). medRxiv/bioRxiv: אין טהור לא מדווח 14 ימים. RSS רפואי: אין מהדורה שוטפת. תוצאה: 2 מאמרים חדשים גבוהי-רלוונטיות, לא טיפולים חדשים ישירים משהו וזיהומי לקונטקסט.",
     "sources_checked": [
       "ClinicalTrials.gov API v2 (live)",
       "WHO ICTRP (international trials)",
@@ -532,7 +532,9 @@
     "43256953",
     "43257375",
     "42379463",
-    "41582518"
+    "41582518",
+    "42751161",
+    "43261365"
   ],
   "known_preprint_ids": [
     "biorxiv:10.64898/2025.12.12.693809",
